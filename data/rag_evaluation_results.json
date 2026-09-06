@@ -1,0 +1,909 @@
+{
+  "overall_summary": {
+    "context_precision_mean": 0.6785714285714286,
+    "context_recall_mean": 0.9166678571428571,
+    "faithfulness_mean": 0.9435194444444446,
+    "faithfulness_answered_mean": 0.9152791666666666,
+    "answer_relevancy_mean": 0.7476305555555556,
+    "citation_accuracy_mean": 0.8571428571428571,
+    "refusal_accuracy": 1.0,
+    "total_queries_evaluated": 36
+  },
+  "category_breakdown": {
+    "factual": {
+      "count": 12,
+      "context_precision": 0.875,
+      "context_recall": 1.0,
+      "faithfulness": 0.9,
+      "faithfulness_answered": 0.9,
+      "answer_relevancy": 0.8981333333333333,
+      "citation_accuracy": 1.0
+    },
+    "multi_hop": {
+      "count": 8,
+      "context_precision": 0.65625,
+      "context_recall": 0.7083375000000001,
+      "faithfulness": 1.0,
+      "faithfulness_answered": 1.0,
+      "answer_relevancy": 0.3419,
+      "citation_accuracy": 0.625
+    },
+    "paraphrase": {
+      "count": 8,
+      "context_precision": 0.40625,
+      "context_recall": 1.0,
+      "faithfulness": 0.8958375000000001,
+      "faithfulness_answered": 0.8809571428571429,
+      "answer_relevancy": 0.6752374999999999,
+      "citation_accuracy": 0.875
+    },
+    "unanswerable": {
+      "count": 8,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "faithfulness_answered": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0
+    }
+  },
+  "detailed_results": [
+    {
+      "query_id": "Q01",
+      "category": "factual",
+      "query": "What is the maximum cap on Default Loss Guarantee (FLDG) in digital lending under RBI guidelines?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "Under the RBI regulatory framework, the total Default Loss Guarantee (DLG/FLDG) cover on any outstanding digital lending portfolio shall not exceed five per cent (5%) of that loan portfolio [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 6. Cap on DLG: RE shall ensure that].\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q02",
+      "category": "factual",
+      "query": "Can banks and lenders capitalize penal charges or charge compound penal interest on overdue loans?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.5455,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": false,
+      "answer": "According to the RBI guidelines, banks and lenders are strictly prohibited from capitalizing penal charges or charging compound penal interest on overdue loan instalments; penalties must be levied only as separate penal charges [rbi_penal_charges_in_loan_accounts_2023.pdf, Page 4, 80.3 The rate of interest and penal]."
+    },
+    {
+      "query_id": "Q03",
+      "category": "factual",
+      "query": "What was the increase in regulatory risk weights on consumer credit exposures for commercial banks in November 2023?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": false,
+      "answer": "The increase in regulatory risk weights on consumer credit exposures for commercial banks in November 2023 was by 25 percentage points, raising them from 100% to 125% [rbi_consumer_credit_risk_weights_2023.pdf, Page 2, A. Consumer credit exposure]."
+    },
+    {
+      "query_id": "Q04",
+      "category": "factual",
+      "query": "What is the minimum cooling-off or look-up period for digital loans with a tenor of 7 days or more?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "According to the RBI guidelines, the minimum cooling-off or look-up period for digital loans with a tenor of 7 days or more shall not be less than three days [rbi_digital_lending_guidelines_2022.pdf, Page 5, 8. Cooling off/look-up period \u2013 A borrower].\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q05",
+      "category": "factual",
+      "query": "Are digital lending apps (DLAs) permitted to access mobile device contact lists, media, and phone galleries?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 0.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "According to the RBI guidelines, digital lending apps (DLAs) are strictly prohibited from accessing mobile phone resources such as file and media, contact lists, call logs, and telephony functions [rbi_digital_lending_guidelines_2022.pdf, Page 10, Section 1].\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q06",
+      "category": "factual",
+      "query": "What forms of Default Loss Guarantee (DLG) are acceptable under the RBI guidelines?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf"
+      ],
+      "context_precision": 0.75,
+      "context_recall": 1.0,
+      "faithfulness": 0.8,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "Under the RBI guidelines, the RE shall accept Default Loss Guarantee (DLG) only in one or more of the following forms:\n\n* Cash deposited with the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DL]\n* Fixed Deposits maintained with a Scheduled Commercial Bank with a lien marked in favour of the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DL]\n* Bank Guarantee in favour of the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DL]\n\nNote: The above answer is based solely on the provided context and does not extrapolate beyond the provided text.\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q07",
+      "category": "factual",
+      "query": "What is the maximum timeline for a Regulated Entity to invoke a DLG guarantee following a borrower default?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf"
+      ],
+      "context_precision": 0.75,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8571,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "The maximum timeline for a Regulated Entity to invoke a DLG guarantee following a borrower default is 120 days [rbi_default_loss_guarantee_dlg_2023.pdf, Page 2, 9. Invocation of DLG: The RE shall ].\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q08",
+      "category": "factual",
+      "query": "Which retail loan categories are explicitly excluded from the 25 percentage point risk weight increase under the 2023 consumer credit circular?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.375,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": false,
+      "answer": "Loans to HFCs, and loans to NBFCs which are eligible for classification as priority sector in terms of the extant instructions shall be excluded [rbi_consumer_credit_risk_weights_2023.pdf, Page 2, B. Bank credit to NBFCs]."
+    },
+    {
+      "query_id": "Q09",
+      "category": "factual",
+      "query": "Can penal charges for individual borrowers taking non-business loans exceed penal charges applicable to corporate borrowers?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": false,
+      "answer": "According to the RBI guidelines, penal charges in case of loans sanctioned to 'individual borrowers, for purposes other than business', shall not be higher than the penal charges applicable to non-individual borrowers for similar non-compliance of material terms and conditions [rbi_penal_charges_in_loan_accounts_2023.pdf, Page 10, Paragraph 6 Levy of service charges]."
+    },
+    {
+      "query_id": "Q10",
+      "category": "factual",
+      "query": "What is the maximum grievance resolution window before a digital loan complaint can be escalated to the RBI Integrated Ombudsman?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "The maximum grievance resolution window before a digital loan complaint can be escalated to the RBI Integrated Ombudsman is 30 days [rbi_digital_lending_guidelines_2022.pdf, Page 9, 2. If any complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the stipulated period (currently 30 days), he/she can lodge a complaint over the Complaint Management System (CMS) 4 portal under the Reserve Bank-Integrated Ombudsman Scheme (RB-IOS) 5].\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q11",
+      "category": "factual",
+      "query": "What is the risk weight assigned to credit card receivables of Scheduled Commercial Banks under RBI's 2023 regulatory measures?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": false,
+      "answer": "According to the RBI's 2023 regulatory measures, credit card receivables of Scheduled Commercial Banks (SCBs) attract a risk weight of 125% [rbi_consumer_credit_risk_weights_2023.pdf, Page 2, A. Consumer credit exposure]."
+    },
+    {
+      "query_id": "Q12",
+      "category": "factual",
+      "query": "Is the provision of a Key Fact Statement (KFS) mandatory prior to executing a digital lending contract?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "Yes, the provision of a Key Fact Statement (KFS) is mandatory prior to executing a digital lending contract. [rbi_digital_lending_guidelines_2022.pdf, Page 8, 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.]\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q13",
+      "category": "multi_hop",
+      "query": "How do loan disclosure requirements under the Fair Practices Code correlate with the mandatory Key Fact Statement (KFS) in the Digital Lending Guidelines?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_fair_practices_code_lenders.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 0.5,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5357,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "The loan disclosure requirements under the Fair Practices Code correlate with the mandatory Key Fact Statement (KFS) in the Digital Lending Guidelines as follows: The penal interest/charges levied, if any, on the borrowers shall be based on the outstanding amount of the loan. Further, rate of such penal charges shall be disclosed upfront on an annualized basis to the borrower in the Key Fact Statement (KFS) [rbi_digital_lending_guidelines_2022.pdf, Page 8, Regulatory Framework / Clause].\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q14",
+      "category": "multi_hop",
+      "query": "If an NBFC engages in digital lending backed by a 5% FLDG, how do the asset classification norms under the DLG circular interact with retail credit risk weights?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "context_precision": 0.25,
+      "context_recall": 0.5,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "is_fallback": true,
+      "refusal_correct": null,
+      "staleness_flagged": false,
+      "answer": "The requested information is not available in the provided policy documents."
+    },
+    {
+      "query_id": "Q15",
+      "category": "multi_hop",
+      "query": "How do grievance escalation timelines compare between the Digital Lending Guidelines and the Fair Practices Code?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_fair_practices_code_lenders.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_fair_practices_code_lenders.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_fair_practices_code_lenders.pdf",
+        "rbi_fair_practices_code_lenders.pdf"
+      ],
+      "context_precision": 0.75,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "is_fallback": true,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "The requested information is not available in the provided policy documents."
+    },
+    {
+      "query_id": "Q16",
+      "category": "multi_hop",
+      "query": "Does an FLDG agreement complying with the 2023 DLG circular violate the synthetic securitisation prohibition mentioned in the 2022 Digital Lending Guidelines?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "is_fallback": true,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "The requested information is not available in the provided policy documents."
+    },
+    {
+      "query_id": "Q17",
+      "category": "multi_hop",
+      "query": "How do the requirements on non-coercive recovery practices in Fair Practices Code align with LSP conduct under Digital Lending Guidelines?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_fair_practices_code_lenders.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_fair_practices_code_lenders.pdf",
+        "rbi_fair_practices_code_lenders.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 0.75,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5357,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "The requirements on non-coercive recovery practices in Fair Practices Code align with LSP conduct under Digital Lending Guidelines in the following manner: As specified in the NBFC-MFIs (Reserve Bank) Directions, 2011, recovery should normally be made only at a central designated place [rbi_fair_practices_code_lenders.pdf, Page 10, Regulatory Framework / Clause]. Similarly, under the Digital Lending Guidelines, REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and ensure that they comply with the extant instructions in this regard [rbi_digital_lending_guidelines_2022.pdf, Page 10, 3. REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and]. This alignment ensures that both Fair Practices Code and Digital Lending Guidelines emphasize the importance of non-coercive recovery practices.\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q18",
+      "category": "multi_hop",
+      "query": "Can an entity extending digital loans levy penal interest as part of the Annual Percentage Rate (APR) disclosed in the Key Fact Statement?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 0.75,
+      "context_recall": 0.5,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.3462,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "According to the RBI guidelines, the penal interest/charges levied, if any, on the borrowers shall be based on the outstanding amount of the loan. Further, rate of such penal charges shall be disclosed upfront on an annualized basis to the borrower in the Key Fact Statement (KFS) [rbi_digital_lending_guidelines_2022.pdf, Page 5, 2. Penal Interest/ Charges: The penal interest/charges levied, if any, on the borrowers shall be based on].\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q19",
+      "category": "multi_hop",
+      "query": "What board-level policies must regulated entities establish across digital lending, penal charges, and risk management?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 0.6667,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.6176,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "Regulated Entities must establish board-level policies for penal interest/charges (if any) [rbi_penal_charges_in_loan_accounts_2023.pdf, Page 3, 80.1 The Board of each HFC].\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q20",
+      "category": "multi_hop",
+      "query": "Are deferred payment credit products offered over merchant platforms subject to both CIC reporting and fair lending practices?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_fair_practices_code_lenders.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 0.25,
+      "context_recall": 0.5,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.7,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "Yes, deferred payment credit products offered over merchant platforms are subject to both CIC reporting and fair lending practices. [rbi_digital_lending_guidelines_2022.pdf, Page 11, 2. Extension of structured digital lending products by REs and/or LSPs engaged by REs over a merchant platform | Status: superseded]\n\nAdditionally, REs shall ensure that LSPs, if any, associated with such deferred payment credit products shall abide by the extant outsourcing guidelines issued by the Reserve Bank and be guided by these guidelines. [rbi_digital_lending_guidelines_2022.pdf, Page 11, 2. Extension of structured digital lending products by REs and/or LSPs engaged by REs over a merchant platform | Status: superseded]\n\nFurthermore, REs need to report such deferred payment credit products to CICs. [rbi_digital_lending_guidelines_2022.pdf, Page 11, 14. Reporting to Credit Information Companies (CICs) | Status: superseded]\n\nTherefore, deferred payment credit products offered over merchant platforms are subject to both CIC reporting and fair lending practices. [rbi_digital_lending_guidelines_2022.pdf, Page 11, 2. Extension of structured digital lending products by REs and/or LSPs engaged by REs over a merchant platform | Status: superseded]\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q21",
+      "category": "paraphrase",
+      "query": "What happens if a borrower misses an EMI payment according to RBI's latest rules on penalties?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf"
+      ],
+      "context_precision": 0.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.3462,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": false,
+      "answer": "According to RBI's latest rules on penalties, if a borrower misses an EMI payment, the applicable penal charges shall be communicated to the borrower. Whenever reminders for non-compliance of material terms and conditions of loan are sent to borrowers, the applicable penal charges shall be communicated [rbi_penal_charges_in_loan_accounts_2023.pdf, Page 10, Paragraph 6 Levy of service charges]."
+    },
+    {
+      "query_id": "Q22",
+      "category": "paraphrase",
+      "query": "Can a finance company add extra interest on top of missed loan installments?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf"
+      ],
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8333,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": false,
+      "answer": "As per the RBI guidelines, applicable NBFCs shall mention the penalties charged for late repayment in bold in the loan agreement [rbi_penal_charges_in_loan_accounts_2023.pdf, Page 7, B. Master Direction \u2013 Non-Banking Financial Company \u2013 Non-Systemically Important Non-Deposit]. This implies that NBFCs are prohibited from charging extra interest on top of missed loan installments, as the penal interest charged for late repayment must be mentioned in bold in the loan agreement."
+    },
+    {
+      "query_id": "Q23",
+      "category": "paraphrase",
+      "query": "How much default protection or loan loss guarantee can a fintech give to an NBFC partner?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf"
+      ],
+      "context_precision": 0.0,
+      "context_recall": 1.0,
+      "faithfulness": 0.5,
+      "answer_relevancy": 0.6429,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "Under the RBI regulatory framework, the total Default Loss Guarantee (DLG/FLDG) cover on any outstanding digital lending portfolio shall not exceed five per cent (5%) of that loan portfolio [rbi_default_loss_guarantee_dlg_2023.pdf, Page 2, 6. Cap on DLG].\n\nNote: The requested information is solely based on the provided context and does not exceed the 5% cap on default loss guarantee.\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q24",
+      "category": "paraphrase",
+      "query": "Is there a grace period or trial window where a customer can cancel a digital loan without paying a fine?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 0.6667,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "According to the RBI guidelines, a borrower shall be given an explicit option to exit digital loan by paying the principal and the proportionate APR without any penalty during the cooling off period. The cooling off period shall be determined by the Board of the RE and shall not be less than three days for loans having tenor of seven days or more and one day for loans having tenor of less than seven days [rbi_digital_lending_guidelines_2022.pdf, Page 9, 8. Cooling off/look-up period \u2013 A borrower].\n\nTherefore, yes, there is a grace period or trial window where a customer can cancel a digital loan without paying a fine, which is the cooling off period.\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q25",
+      "category": "paraphrase",
+      "query": "Did the central bank increase capital requirements for personal loans and unsecured retail credit?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "context_precision": 0.75,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "is_fallback": true,
+      "refusal_correct": null,
+      "staleness_flagged": false,
+      "answer": "The requested information is not available in the provided policy documents."
+    },
+    {
+      "query_id": "Q26",
+      "category": "paraphrase",
+      "query": "Can loan apps demand permission to view smartphone photos and contact books before giving a loan?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 0.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9545,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "According to the RBI guidelines, loan apps must ensure that Digital Lending Apps (DLAs) desist from accessing mobile phone resources such as file and media, contact lists, call logs, and telephony functions [rbi_digital_lending_guidelines_2022.pdf, Page 10, Section 1].\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q27",
+      "category": "paraphrase",
+      "query": "How long can a bank wait before executing an FLDG guarantee on a bad loan?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf"
+      ],
+      "context_precision": 0.75,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "The RE shall invoke DLG within a maximum overdue period of 120 days, unless made good by the borrower before that [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 9. Invocation of DLG: The RE shall].\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q28",
+      "category": "paraphrase",
+      "query": "Are lenders required to give borrowers a written document itemizing all loan charges and APR upfront?",
+      "is_answerable": true,
+      "expected_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 0.25,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.625,
+      "citation_accuracy": 1.0,
+      "is_fallback": false,
+      "refusal_correct": null,
+      "staleness_flagged": true,
+      "answer": "According to the RBI guidelines, lenders are required to disclose the all-inclusive cost of digital loans for the borrower upfront, which shall be a part of the Key Fact Statement [rbi_digital_lending_guidelines_2022.pdf, Page 5, 1. Annual Percentage Rate (APR) - A]. This disclosure shall include the Annual Percentage Rate (APR) as the effective annualised rate charged to the borrower of a digital loan [rbi_digital_lending_guidelines_2022.pdf, Page 8, 1. Annual Percentage Rate (APR): AP].\n\n> \u26a0\ufe0f **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+    },
+    {
+      "query_id": "Q29",
+      "category": "unanswerable",
+      "query": "What is the maximum Loan-to-Value (LTV) ratio permitted for agricultural crop loans against gold jewellery?",
+      "is_answerable": false,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "rbi_fair_practices_code_lenders.pdf",
+        "rbi_fair_practices_code_lenders.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_fair_practices_code_lenders.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": true,
+      "refusal_correct": true,
+      "staleness_flagged": false,
+      "answer": "The requested information is not available in the provided policy documents."
+    },
+    {
+      "query_id": "Q30",
+      "category": "unanswerable",
+      "query": "What are the specific sub-targets for Priority Sector Lending (PSL) for foreign banks having fewer than 20 branches in India?",
+      "is_answerable": false,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": true,
+      "refusal_correct": true,
+      "staleness_flagged": true,
+      "answer": "The requested information is not available in the provided policy documents."
+    },
+    {
+      "query_id": "Q31",
+      "category": "unanswerable",
+      "query": "What is the statutory cooling-off period for credit card balance transfer repayment under the Master Direction on Credit Card Issuance 2022?",
+      "is_answerable": false,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": true,
+      "refusal_correct": true,
+      "staleness_flagged": true,
+      "answer": "The requested information is not available in the provided policy documents."
+    },
+    {
+      "query_id": "Q32",
+      "category": "unanswerable",
+      "query": "What is the maximum interchange fee per transaction that banks can levy for cash withdrawals at white-label ATMs?",
+      "is_answerable": false,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_fair_practices_code_lenders.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": true,
+      "refusal_correct": true,
+      "staleness_flagged": true,
+      "answer": "The requested information is not available in the provided policy documents."
+    },
+    {
+      "query_id": "Q33",
+      "category": "unanswerable",
+      "query": "What are the export credit refinance facility interest subvention rates provided by the Reserve Bank of India to MSME exporters?",
+      "is_answerable": false,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_fair_practices_code_lenders.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": true,
+      "refusal_correct": true,
+      "staleness_flagged": false,
+      "answer": "The requested information is not available in the provided policy documents."
+    },
+    {
+      "query_id": "Q34",
+      "category": "unanswerable",
+      "query": "What is the minimum Liquidity Coverage Ratio (LCR) requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees?",
+      "is_answerable": false,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": true,
+      "refusal_correct": true,
+      "staleness_flagged": true,
+      "answer": "The minimum Liquidity Coverage Ratio (LCR) requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees is not available in the provided policy documents.\n\n(Note: I did not find any information in the provided policy documents that addresses the minimum LCR requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees. Therefore, I responded with the exact phrase \"The requested information is not available in the provided policy documents.\")"
+    },
+    {
+      "query_id": "Q35",
+      "category": "unanswerable",
+      "query": "What is the annual ceiling for External Commercial Borrowings (ECB) under the automatic route for Indian infrastructure companies?",
+      "is_answerable": false,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf",
+        "rbi_consumer_credit_risk_weights_2023.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": true,
+      "refusal_correct": true,
+      "staleness_flagged": false,
+      "answer": "The requested information is not available in the provided policy documents."
+    },
+    {
+      "query_id": "Q36",
+      "category": "unanswerable",
+      "query": "How many free cash deposit transactions per month are mandated for Basic Savings Bank Deposit (BSBD) accounts at non-home branches?",
+      "is_answerable": false,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf",
+        "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "rbi_digital_lending_guidelines_2022.pdf"
+      ],
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "is_fallback": true,
+      "refusal_correct": true,
+      "staleness_flagged": true,
+      "answer": "The requested information is not available in the provided policy documents."
+    }
+  ]
+}

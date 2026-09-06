@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Caches and logs
+*.log
+.pytest_cache/
+
+# Local environments & credentials
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# IDE and Editor configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Scratch and exploratory scripts
+scratch_*.py

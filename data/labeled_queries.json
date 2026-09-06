@@ -1,0 +1,624 @@
+[
+  {
+    "query_id": "Q01",
+    "category": "factual",
+    "query": "What is the maximum cap on Default Loss Guarantee (FLDG) in digital lending under RBI guidelines?",
+    "relevant_doc": "rbi_default_loss_guarantee_dlg_2023.pdf",
+    "relevant_docs": [
+      "rbi_default_loss_guarantee_dlg_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Cap on DLG",
+      "5%",
+      "Default Loss Guarantee"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Total Default Loss Guarantee cover cannot exceed 5% of the underlying loan portfolio amount."
+    ],
+    "ground_truth_citation": "[rbi_default_loss_guarantee_dlg_2023.pdf, Cap on DLG]"
+  },
+  {
+    "query_id": "Q02",
+    "category": "factual",
+    "query": "Can banks and lenders capitalize penal charges or charge compound penal interest on overdue loans?",
+    "relevant_doc": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+    "relevant_docs": [
+      "rbi_penal_charges_in_loan_accounts_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Penal Charges",
+      "Capitalisation",
+      "Fair Lending Practice"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "There shall be no capitalization of penal charges.",
+      "Penal charges shall not be added to the rate of interest on advances."
+    ],
+    "ground_truth_citation": "[rbi_penal_charges_in_loan_accounts_2023.pdf, Penal Charges]"
+  },
+  {
+    "query_id": "Q03",
+    "category": "factual",
+    "query": "What was the increase in regulatory risk weights on consumer credit exposures for commercial banks in November 2023?",
+    "relevant_doc": "rbi_consumer_credit_risk_weights_2023.pdf",
+    "relevant_docs": [
+      "rbi_consumer_credit_risk_weights_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Consumer credit exposure",
+      "risk weight",
+      "125%"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Risk weight increased by 25 percentage points from 100% to 125%."
+    ],
+    "ground_truth_citation": "[rbi_consumer_credit_risk_weights_2023.pdf, Consumer credit exposure]"
+  },
+  {
+    "query_id": "Q04",
+    "category": "factual",
+    "query": "What is the minimum cooling-off or look-up period for digital loans with a tenor of 7 days or more?",
+    "relevant_doc": "rbi_digital_lending_guidelines_2022.pdf",
+    "relevant_docs": [
+      "rbi_digital_lending_guidelines_2022.pdf"
+    ],
+    "relevant_sections": [
+      "Cooling-off",
+      "look-up",
+      "Customer Protection"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Cooling-off period shall be at least three (3) days for loans having tenor of 7 days or more."
+    ],
+    "ground_truth_citation": "[rbi_digital_lending_guidelines_2022.pdf, Cooling-off]"
+  },
+  {
+    "query_id": "Q05",
+    "category": "factual",
+    "query": "Are digital lending apps (DLAs) permitted to access mobile device contact lists, media, and phone galleries?",
+    "relevant_doc": "rbi_digital_lending_guidelines_2022.pdf",
+    "relevant_docs": [
+      "rbi_digital_lending_guidelines_2022.pdf"
+    ],
+    "relevant_sections": [
+      "Technology and Data Requirements",
+      "privacy",
+      "storage"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "DLAs shall not access mobile phone resources such as file and media, contact list, call logs, and telephony functions."
+    ],
+    "ground_truth_citation": "[rbi_digital_lending_guidelines_2022.pdf, Technology and Data Requirements]"
+  },
+  {
+    "query_id": "Q06",
+    "category": "factual",
+    "query": "What forms of Default Loss Guarantee (DLG) are acceptable under the RBI guidelines?",
+    "relevant_doc": "rbi_default_loss_guarantee_dlg_2023.pdf",
+    "relevant_docs": [
+      "rbi_default_loss_guarantee_dlg_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Forms of DLG",
+      "Structure of DLG"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Cash deposit, fixed deposits maintained with scheduled commercial bank with lien marked, or bank guarantee in favor of the RE."
+    ],
+    "ground_truth_citation": "[rbi_default_loss_guarantee_dlg_2023.pdf, Forms of DLG]"
+  },
+  {
+    "query_id": "Q07",
+    "category": "factual",
+    "query": "What is the maximum timeline for a Regulated Entity to invoke a DLG guarantee following a borrower default?",
+    "relevant_doc": "rbi_default_loss_guarantee_dlg_2023.pdf",
+    "relevant_docs": [
+      "rbi_default_loss_guarantee_dlg_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Invocation of DLG",
+      "120 days",
+      "default timeline"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "The RE shall invoke DLG within a maximum of 120 days of overdue status unless borrower pays earlier."
+    ],
+    "ground_truth_citation": "[rbi_default_loss_guarantee_dlg_2023.pdf, Invocation of DLG]"
+  },
+  {
+    "query_id": "Q08",
+    "category": "factual",
+    "query": "Which retail loan categories are explicitly excluded from the 25 percentage point risk weight increase under the 2023 consumer credit circular?",
+    "relevant_doc": "rbi_consumer_credit_risk_weights_2023.pdf",
+    "relevant_docs": [
+      "rbi_consumer_credit_risk_weights_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Consumer credit exposure",
+      "excluded",
+      "housing loans"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Housing loans, education loans, vehicle loans, and loans secured by gold and gold jewellery are excluded."
+    ],
+    "ground_truth_citation": "[rbi_consumer_credit_risk_weights_2023.pdf, Consumer credit exposure]"
+  },
+  {
+    "query_id": "Q09",
+    "category": "factual",
+    "query": "Can penal charges for individual borrowers taking non-business loans exceed penal charges applicable to corporate borrowers?",
+    "relevant_doc": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+    "relevant_docs": [
+      "rbi_penal_charges_in_loan_accounts_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Parity",
+      "individual borrowers",
+      "non-discriminatory"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Penal charges for individual borrowers for non-business purposes shall not be higher than penal charges applicable to non-individual borrowers."
+    ],
+    "ground_truth_citation": "[rbi_penal_charges_in_loan_accounts_2023.pdf, Fair Lending Practice]"
+  },
+  {
+    "query_id": "Q10",
+    "category": "factual",
+    "query": "What is the maximum grievance resolution window before a digital loan complaint can be escalated to the RBI Integrated Ombudsman?",
+    "relevant_doc": "rbi_digital_lending_guidelines_2022.pdf",
+    "relevant_docs": [
+      "rbi_digital_lending_guidelines_2022.pdf"
+    ],
+    "relevant_sections": [
+      "Grievance Redressal",
+      "Ombudsman",
+      "30 days",
+      "nodal officer"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "If complaint is not resolved within 30 days, borrower can lodge a complaint under the Reserve Bank - Integrated Ombudsman Scheme."
+    ],
+    "ground_truth_citation": "[rbi_digital_lending_guidelines_2022.pdf, Grievance Redressal]"
+  },
+  {
+    "query_id": "Q11",
+    "category": "factual",
+    "query": "What is the risk weight assigned to credit card receivables of Scheduled Commercial Banks under RBI's 2023 regulatory measures?",
+    "relevant_doc": "rbi_consumer_credit_risk_weights_2023.pdf",
+    "relevant_docs": [
+      "rbi_consumer_credit_risk_weights_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Credit Card Receivables",
+      "150%"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Credit card receivables of Scheduled Commercial Banks carry a risk weight of 150% (increased from 125%)."
+    ],
+    "ground_truth_citation": "[rbi_consumer_credit_risk_weights_2023.pdf, Credit Card Receivables]"
+  },
+  {
+    "query_id": "Q12",
+    "category": "factual",
+    "query": "Is the provision of a Key Fact Statement (KFS) mandatory prior to executing a digital lending contract?",
+    "relevant_doc": "rbi_digital_lending_guidelines_2022.pdf",
+    "relevant_docs": [
+      "rbi_digital_lending_guidelines_2022.pdf"
+    ],
+    "relevant_sections": [
+      "Key Fact Statement",
+      "KFS",
+      "Disclosures to borrowers"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Lenders must provide a standardized Key Fact Statement (KFS) to the borrower before the execution of the loan contract."
+    ],
+    "ground_truth_citation": "[rbi_digital_lending_guidelines_2022.pdf, Disclosures to Borrowers]"
+  },
+  {
+    "query_id": "Q13",
+    "category": "multi_hop",
+    "query": "How do loan disclosure requirements under the Fair Practices Code correlate with the mandatory Key Fact Statement (KFS) in the Digital Lending Guidelines?",
+    "relevant_doc": "rbi_digital_lending_guidelines_2022.pdf",
+    "relevant_docs": [
+      "rbi_digital_lending_guidelines_2022.pdf",
+      "rbi_fair_practices_code_lenders.pdf"
+    ],
+    "relevant_sections": [
+      "Disclosures to Borrowers",
+      "Key Fact Statement",
+      "Applications for loans",
+      "sanction terms"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Both mandate upfront transparent disclosure of all interest rates, charges, and repayment schedules prior to loan disbursement."
+    ],
+    "ground_truth_citation": "[rbi_digital_lending_guidelines_2022.pdf, Disclosures to Borrowers] & [rbi_fair_practices_code_lenders.pdf, Loan appraisal]"
+  },
+  {
+    "query_id": "Q14",
+    "category": "multi_hop",
+    "query": "If an NBFC engages in digital lending backed by a 5% FLDG, how do the asset classification norms under the DLG circular interact with retail credit risk weights?",
+    "relevant_doc": "rbi_default_loss_guarantee_dlg_2023.pdf",
+    "relevant_docs": [
+      "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "rbi_consumer_credit_risk_weights_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Recognition of NPA",
+      "Consumer credit exposure",
+      "Cap on DLG"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "DLG cover does not allow avoiding 90-day NPA classification, and consumer retail exposures attract the elevated 125% risk weight."
+    ],
+    "ground_truth_citation": "[rbi_default_loss_guarantee_dlg_2023.pdf, Recognition of NPA] & [rbi_consumer_credit_risk_weights_2023.pdf, Consumer credit exposure]"
+  },
+  {
+    "query_id": "Q15",
+    "category": "multi_hop",
+    "query": "How do grievance escalation timelines compare between the Digital Lending Guidelines and the Fair Practices Code?",
+    "relevant_doc": "rbi_digital_lending_guidelines_2022.pdf",
+    "relevant_docs": [
+      "rbi_digital_lending_guidelines_2022.pdf",
+      "rbi_fair_practices_code_lenders.pdf"
+    ],
+    "relevant_sections": [
+      "Grievance Redressal",
+      "Grievance Redressal Mechanism"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Both circulars mandate a designated grievance officer and provide an escalation pathway to the RBI Ombudsman if unresolved within 30 days."
+    ],
+    "ground_truth_citation": "[rbi_digital_lending_guidelines_2022.pdf, Grievance Redressal] & [rbi_fair_practices_code_lenders.pdf, Grievance Redressal Mechanism]"
+  },
+  {
+    "query_id": "Q16",
+    "category": "multi_hop",
+    "query": "Does an FLDG agreement complying with the 2023 DLG circular violate the synthetic securitisation prohibition mentioned in the 2022 Digital Lending Guidelines?",
+    "relevant_doc": "rbi_default_loss_guarantee_dlg_2023.pdf",
+    "relevant_docs": [
+      "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "rbi_digital_lending_guidelines_2022.pdf"
+    ],
+    "relevant_sections": [
+      "Loss sharing arrangement",
+      "Scope and Applicability",
+      "synthetic securitisation"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Arrangements adhering to the 2023 DLG circular are explicitly permitted and not treated as prohibited synthetic securitisation."
+    ],
+    "ground_truth_citation": "[rbi_default_loss_guarantee_dlg_2023.pdf, Scope and Applicability] & [rbi_digital_lending_guidelines_2022.pdf, Loss sharing arrangement]"
+  },
+  {
+    "query_id": "Q17",
+    "category": "multi_hop",
+    "query": "How do the requirements on non-coercive recovery practices in Fair Practices Code align with LSP conduct under Digital Lending Guidelines?",
+    "relevant_doc": "rbi_fair_practices_code_lenders.pdf",
+    "relevant_docs": [
+      "rbi_fair_practices_code_lenders.pdf",
+      "rbi_digital_lending_guidelines_2022.pdf"
+    ],
+    "relevant_sections": [
+      "General Provisions",
+      "Recovery",
+      "Lending Service Providers",
+      "Customer Protection"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Lenders and their outsourced recovery agents or LSPs are strictly forbidden from intimidation, harassment, or contacting borrower acquaintances."
+    ],
+    "ground_truth_citation": "[rbi_fair_practices_code_lenders.pdf, General Provisions] & [rbi_digital_lending_guidelines_2022.pdf, Customer Protection]"
+  },
+  {
+    "query_id": "Q18",
+    "category": "multi_hop",
+    "query": "Can an entity extending digital loans levy penal interest as part of the Annual Percentage Rate (APR) disclosed in the Key Fact Statement?",
+    "relevant_doc": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+    "relevant_docs": [
+      "rbi_penal_charges_in_loan_accounts_2023.pdf",
+      "rbi_digital_lending_guidelines_2022.pdf"
+    ],
+    "relevant_sections": [
+      "Penal Charges",
+      "Key Fact Statement",
+      "penal interest"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Penal interest is strictly prohibited and cannot be added to APR or capitalized; penalties must be separate non-capitalized penal charges."
+    ],
+    "ground_truth_citation": "[rbi_penal_charges_in_loan_accounts_2023.pdf, Penal Charges] & [rbi_digital_lending_guidelines_2022.pdf, Disclosures]"
+  },
+  {
+    "query_id": "Q19",
+    "category": "multi_hop",
+    "query": "What board-level policies must regulated entities establish across digital lending, penal charges, and risk management?",
+    "relevant_doc": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+    "relevant_docs": [
+      "rbi_penal_charges_in_loan_accounts_2023.pdf",
+      "rbi_digital_lending_guidelines_2022.pdf",
+      "rbi_consumer_credit_risk_weights_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Board approved policy",
+      "Governance",
+      "sectoral limits"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "REs must establish board-approved policies for digital lending partnerships, penal charge structures, and sectoral credit limits for retail loans."
+    ],
+    "ground_truth_citation": "[rbi_penal_charges_in_loan_accounts_2023.pdf, Board approved policy] & [rbi_digital_lending_guidelines_2022.pdf, Governance]"
+  },
+  {
+    "query_id": "Q20",
+    "category": "multi_hop",
+    "query": "Are deferred payment credit products offered over merchant platforms subject to both CIC reporting and fair lending practices?",
+    "relevant_doc": "rbi_digital_lending_guidelines_2022.pdf",
+    "relevant_docs": [
+      "rbi_digital_lending_guidelines_2022.pdf",
+      "rbi_fair_practices_code_lenders.pdf"
+    ],
+    "relevant_sections": [
+      "Reporting to Credit Information Companies",
+      "Fair Practices Code"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Any structured digital lending including deferred payments / BNPL must be reported to CICs and comply with fair lending disclosure rules."
+    ],
+    "ground_truth_citation": "[rbi_digital_lending_guidelines_2022.pdf, CIC Reporting]"
+  },
+  {
+    "query_id": "Q21",
+    "category": "paraphrase",
+    "query": "What happens if a borrower misses an EMI payment according to RBI's latest rules on penalties?",
+    "relevant_doc": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+    "relevant_docs": [
+      "rbi_penal_charges_in_loan_accounts_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Penal Charges in Loan Accounts",
+      "Fair Lending Practice"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "The lender can levy penal charges as per board policy, but cannot levy penal interest or compound the penalty."
+    ],
+    "ground_truth_citation": "[rbi_penal_charges_in_loan_accounts_2023.pdf, Penal Charges]"
+  },
+  {
+    "query_id": "Q22",
+    "category": "paraphrase",
+    "query": "Can a finance company add extra interest on top of missed loan installments?",
+    "relevant_doc": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+    "relevant_docs": [
+      "rbi_penal_charges_in_loan_accounts_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Capitalisation of penal charges",
+      "penal interest"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "No, capitalization of penal charges and charging compound penal interest is strictly prohibited."
+    ],
+    "ground_truth_citation": "[rbi_penal_charges_in_loan_accounts_2023.pdf, Capitalisation of penal charges]"
+  },
+  {
+    "query_id": "Q23",
+    "category": "paraphrase",
+    "query": "How much default protection or loan loss guarantee can a fintech give to an NBFC partner?",
+    "relevant_doc": "rbi_default_loss_guarantee_dlg_2023.pdf",
+    "relevant_docs": [
+      "rbi_default_loss_guarantee_dlg_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Cap on DLG",
+      "5%"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "The guarantee amount is capped at a maximum of 5% of the portfolio amount."
+    ],
+    "ground_truth_citation": "[rbi_default_loss_guarantee_dlg_2023.pdf, Cap on DLG]"
+  },
+  {
+    "query_id": "Q24",
+    "category": "paraphrase",
+    "query": "Is there a grace period or trial window where a customer can cancel a digital loan without paying a fine?",
+    "relevant_doc": "rbi_digital_lending_guidelines_2022.pdf",
+    "relevant_docs": [
+      "rbi_digital_lending_guidelines_2022.pdf"
+    ],
+    "relevant_sections": [
+      "Cooling-off",
+      "look-up period"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Yes, a cooling-off / look-up period (at least 3 days for loans >= 7 days) allows exit with only principal and proportionate APR."
+    ],
+    "ground_truth_citation": "[rbi_digital_lending_guidelines_2022.pdf, Cooling-off]"
+  },
+  {
+    "query_id": "Q25",
+    "category": "paraphrase",
+    "query": "Did the central bank increase capital requirements for personal loans and unsecured retail credit?",
+    "relevant_doc": "rbi_consumer_credit_risk_weights_2023.pdf",
+    "relevant_docs": [
+      "rbi_consumer_credit_risk_weights_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Consumer credit exposure",
+      "regulatory measures"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Yes, RBI increased risk weights by 25 percentage points to 125% on consumer credit exposures."
+    ],
+    "ground_truth_citation": "[rbi_consumer_credit_risk_weights_2023.pdf, Consumer credit exposure]"
+  },
+  {
+    "query_id": "Q26",
+    "category": "paraphrase",
+    "query": "Can loan apps demand permission to view smartphone photos and contact books before giving a loan?",
+    "relevant_doc": "rbi_digital_lending_guidelines_2022.pdf",
+    "relevant_docs": [
+      "rbi_digital_lending_guidelines_2022.pdf"
+    ],
+    "relevant_sections": [
+      "Technology and Data Requirements",
+      "access to mobile phone resources"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "No, DLAs are forbidden from accessing file and media or contact lists on borrower devices."
+    ],
+    "ground_truth_citation": "[rbi_digital_lending_guidelines_2022.pdf, Technology and Data Requirements]"
+  },
+  {
+    "query_id": "Q27",
+    "category": "paraphrase",
+    "query": "How long can a bank wait before executing an FLDG guarantee on a bad loan?",
+    "relevant_doc": "rbi_default_loss_guarantee_dlg_2023.pdf",
+    "relevant_docs": [
+      "rbi_default_loss_guarantee_dlg_2023.pdf"
+    ],
+    "relevant_sections": [
+      "Invocation of DLG",
+      "120 days"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "The RE must invoke DLG within a maximum of 120 days of the loan becoming overdue."
+    ],
+    "ground_truth_citation": "[rbi_default_loss_guarantee_dlg_2023.pdf, Invocation of DLG]"
+  },
+  {
+    "query_id": "Q28",
+    "category": "paraphrase",
+    "query": "Are lenders required to give borrowers a written document itemizing all loan charges and APR upfront?",
+    "relevant_doc": "rbi_digital_lending_guidelines_2022.pdf",
+    "relevant_docs": [
+      "rbi_digital_lending_guidelines_2022.pdf"
+    ],
+    "relevant_sections": [
+      "Key Fact Statement",
+      "KFS",
+      "Disclosures to borrowers"
+    ],
+    "is_answerable": true,
+    "ground_truth_facts": [
+      "Yes, providing a standardized Key Fact Statement (KFS) disclosing APR and all fees is mandatory."
+    ],
+    "ground_truth_citation": "[rbi_digital_lending_guidelines_2022.pdf, Disclosures to Borrowers]"
+  },
+  {
+    "query_id": "Q29",
+    "category": "unanswerable",
+    "query": "What is the maximum Loan-to-Value (LTV) ratio permitted for agricultural crop loans against gold jewellery?",
+    "relevant_doc": null,
+    "relevant_docs": [],
+    "relevant_sections": [],
+    "is_answerable": false,
+    "ground_truth_facts": [],
+    "ground_truth_citation": "REFUSAL_EXPECTED"
+  },
+  {
+    "query_id": "Q30",
+    "category": "unanswerable",
+    "query": "What are the specific sub-targets for Priority Sector Lending (PSL) for foreign banks having fewer than 20 branches in India?",
+    "relevant_doc": null,
+    "relevant_docs": [],
+    "relevant_sections": [],
+    "is_answerable": false,
+    "ground_truth_facts": [],
+    "ground_truth_citation": "REFUSAL_EXPECTED"
+  },
+  {
+    "query_id": "Q31",
+    "category": "unanswerable",
+    "query": "What is the statutory cooling-off period for credit card balance transfer repayment under the Master Direction on Credit Card Issuance 2022?",
+    "relevant_doc": null,
+    "relevant_docs": [],
+    "relevant_sections": [],
+    "is_answerable": false,
+    "ground_truth_facts": [],
+    "ground_truth_citation": "REFUSAL_EXPECTED"
+  },
+  {
+    "query_id": "Q32",
+    "category": "unanswerable",
+    "query": "What is the maximum interchange fee per transaction that banks can levy for cash withdrawals at white-label ATMs?",
+    "relevant_doc": null,
+    "relevant_docs": [],
+    "relevant_sections": [],
+    "is_answerable": false,
+    "ground_truth_facts": [],
+    "ground_truth_citation": "REFUSAL_EXPECTED"
+  },
+  {
+    "query_id": "Q33",
+    "category": "unanswerable",
+    "query": "What are the export credit refinance facility interest subvention rates provided by the Reserve Bank of India to MSME exporters?",
+    "relevant_doc": null,
+    "relevant_docs": [],
+    "relevant_sections": [],
+    "is_answerable": false,
+    "ground_truth_facts": [],
+    "ground_truth_citation": "REFUSAL_EXPECTED"
+  },
+  {
+    "query_id": "Q34",
+    "category": "unanswerable",
+    "query": "What is the minimum Liquidity Coverage Ratio (LCR) requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees?",
+    "relevant_doc": null,
+    "relevant_docs": [],
+    "relevant_sections": [],
+    "is_answerable": false,
+    "ground_truth_facts": [],
+    "ground_truth_citation": "REFUSAL_EXPECTED"
+  },
+  {
+    "query_id": "Q35",
+    "category": "unanswerable",
+    "query": "What is the annual ceiling for External Commercial Borrowings (ECB) under the automatic route for Indian infrastructure companies?",
+    "relevant_doc": null,
+    "relevant_docs": [],
+    "relevant_sections": [],
+    "is_answerable": false,
+    "ground_truth_facts": [],
+    "ground_truth_citation": "REFUSAL_EXPECTED"
+  },
+  {
+    "query_id": "Q36",
+    "category": "unanswerable",
+    "query": "How many free cash deposit transactions per month are mandated for Basic Savings Bank Deposit (BSBD) accounts at non-home branches?",
+    "relevant_doc": null,
+    "relevant_docs": [],
+    "relevant_sections": [],
+    "is_answerable": false,
+    "ground_truth_facts": [],
+    "ground_truth_citation": "REFUSAL_EXPECTED"
+  }
+]

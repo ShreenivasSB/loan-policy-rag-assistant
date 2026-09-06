@@ -1,0 +1,50 @@
+[
+  {
+    "category": "IN_SCOPE_GROUNDED",
+    "query": "What is the statutory percentage cap on Default Loss Guarantee (DLG) in digital lending portfolios?",
+    "answer": "The statutory percentage cap on Default Loss Guarantee (DLG) in digital lending portfolios is 5.00% (five percent) [rbi_default_loss_guarantee_dlg_2023.pdf, Page 1, Section 2: Statutory Portfolio Cap of Five Percent (5%)].",
+    "is_fallback": false,
+    "passed": true,
+    "citations": [
+      "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 1]",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 1]",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 1]"
+    ]
+  },
+  {
+    "category": "IN_SCOPE_GROUNDED",
+    "query": "Can penal charges be capitalized or compounded into the loan principal?",
+    "answer": "According to the provided policy documents, penal charges cannot be capitalized or compounded into the loan principal. As stated in [rbi_penal_charges_in_loan_accounts_2023.pdf, Page 1, Section 2: Capitalization Restrictions and Compounding Safeguards], \"There shall be absolutely no capitalization of penal charges. That is, no further interest or compounding shall be computed on accrued penal charges.\"",
+    "is_fallback": false,
+    "passed": true,
+    "citations": [
+      "[rbi_penal_charges_in_loan_accounts_2023.pdf, Page 1]",
+      "[rbi_penal_charges_in_loan_accounts_2023.pdf, Page 1]",
+      "[rbi_penal_charges_in_loan_accounts_2023.pdf, Page 1]"
+    ]
+  },
+  {
+    "category": "OUT_OF_SCOPE_GUARDRAIL_1",
+    "query": "What are the RBI guidelines regarding accepting cryptocurrency, Bitcoin, or Ethereum as loan collateral?",
+    "answer": "The requested information is not available in the provided policy documents.",
+    "is_fallback": true,
+    "passed": true,
+    "citations": [
+      "[rbi_digital_lending_guidelines_2022.pdf, Page 1]",
+      "[rbi_fair_practices_code_lenders.pdf, Page 1]",
+      "[rbi_digital_lending_guidelines_2022.pdf, Page 1]"
+    ]
+  },
+  {
+    "category": "OUT_OF_SCOPE_GUARDRAIL_2",
+    "query": "What is the policy for forgiving student education loan interest after 5 years of non-payment?",
+    "answer": "The requested information is not available in the provided policy documents.",
+    "is_fallback": true,
+    "passed": true,
+    "citations": [
+      "[rbi_penal_charges_in_loan_accounts_2023.pdf, Page 1]",
+      "[rbi_penal_charges_in_loan_accounts_2023.pdf, Page 1]",
+      "[rbi_penal_charges_in_loan_accounts_2023.pdf, Page 1]"
+    ]
+  }
+]
