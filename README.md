@@ -1,5 +1,13 @@
 # ⚖️ Loan Policy RAG Assistant with Supervised ML Re-Ranker & Regulatory Versioning
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://loan-policy-rag-assistant-lxbtltvnmbksl86mqu3h3w.streamlit.app)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
+[![RBI Regulatory Chunks](https://img.shields.io/badge/RBI%20Corpus-511%20Chunks-emerald.svg)](data/chunks.json)
+[![Precision@4](https://img.shields.io/badge/Context%20Precision@4-67.9%25-cyan.svg)](data/rag_evaluation_results.json)
+[![Refusal Accuracy](https://img.shields.io/badge/Refusal%20Guardrail-100%25-green.svg)](data/rag_evaluation_results.json)
+
+🌐 **Live Application Demo:** [https://loan-policy-rag-assistant-lxbtltvnmbksl86mqu3h3w.streamlit.app](https://loan-policy-rag-assistant-lxbtltvnmbksl86mqu3h3w.streamlit.app)
+
 > A production-grade Retrieval-Augmented Generation (RAG) system answering lending and loan policy questions from official **Reserve Bank of India (RBI)** regulatory circulars. Features a **custom-trained Supervised Machine Learning Re-Ranker (3-Fold Group Cross-Validated)** to optimize retrieval precision, strict source citations, explicit hallucination guardrails, **Regulatory Staleness Awareness**, and **Multilingual (Kannada & Hindi) Indic Query Support**.
 
 Connects as a natural extension to the **BFSI Loan Risk Analytics Pipeline** (BigQuery + dbt + BigQuery ML Logistic Regression, ROC AUC 0.669 on 1.34M Lending Club records): transitioning from *predicting loan risk on structured data* to *answering regulatory policy questions about lending with a trained model improving the retrieval itself*.
