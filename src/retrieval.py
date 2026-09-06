@@ -58,8 +58,12 @@ class HybridRetriever:
         self.bm25_retriever = BM25Retriever(self.chunks) if self.chunks else None
 
     def dense_search(self, query: str, top_k: int = 10) -> List[Dict[str, Any]]:
-        query_emb = get_embedding(query)
-        return self.vector_store.search(query_emb, top_k=top_k)
+        try:
+            query_emb = get_embedding(query)
+            return self.vector_store.search(query_emb, top_k=top_k)
+        except Exception as e:
+            print(f"[WARN] Dense search unavailable (Ollama offline?): {e}. Falling back to BM25 search.")
+            return []
 
     def bm25_search(self, query: str, top_k: int = 10) -> List[Dict[str, Any]]:
         if not self.bm25_retriever:
