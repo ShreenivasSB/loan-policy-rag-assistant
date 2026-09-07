@@ -276,8 +276,124 @@ Loan Policy RAG Assistant/
 │   ├── generation.py                  # Grounded generation, staleness detection, Kannada/Hindi translation
 │   └── evaluation.py                  # 36-query full pipeline RAG evaluation layer
 ├── app.py                             # Streamlit Web Application (Multilingual, Diagnostics, Chat)
-├── requirements.txt                   # Python dependencies
+├── api.py                             # FastAPI Production REST API (Validation, Health, Citations)
+├── Dockerfile                         # Container specification (App Layer -> Host Ollama)
+├── docker-compose.yml                 # Multi-service compose config (FastAPI :8000 + Streamlit :8501)
+├── .dockerignore                      # Build context exclusion rules
+├── requirements.txt                   # Python dependencies (Streamlit, FastAPI, Uvicorn, Scikit-learn)
 └── README.md                          # System documentation
+```
+
+---
+
+## 🔌 REST API (FastAPI) & Machine-to-Machine Integration
+
+While the Streamlit UI provides an interactive dashboard for human compliance officers and underwriters, enterprise banking architectures require programmatic consumption. The **FastAPI REST API** (`api.py`) decouples the retrieval-generation engine, making it consumable by **Core Banking Systems (CBS)**, **Loan Origination Systems (LOS)**, and automated underwriting microservices.
+
+### Endpoints Overview
+
+| Method | Endpoint | Description | Sample Use Case |
+|:---|:---|:---|:---|
+| `POST` | `/query` | Submit regulatory questions in English, Kannada, or Hindi. Returns grounded answers, bracket citations, and staleness alerts. | Automated credit policy validation in an LOS pipeline |
+| `GET` | `/health` | Health check verifying 511 corpus chunks, trained ML re-ranker status, and live Ollama connectivity. | Kubernetes / ECS liveness and readiness probes |
+| `GET` | `/documents` | Metadata catalog of indexed RBI circulars with regulatory status (`current` vs `superseded`). | Compliance audit and policy version synchronization |
+| `GET` | `/docs` | Interactive OpenAPI Swagger UI with test sandbox. | Developer testing and API schema exploration |
+| `GET` | `/redoc` | ReDoc API documentation viewer. | Technical API specification review |
+
+### Example Request (`POST /query`)
+
+```bash
+curl -X POST "http://localhost:8000/query" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "Can banks and lenders capitalize penal charges or charge compound penal interest on overdue loans?",
+    "top_k": 4,
+    "enable_reranker": true,
+    "model": "llama3:latest"
+  }'
+```
+
+### Verified Live Response Payload
+
+```json
+{
+  "query": "Can banks and lenders capitalize penal charges or charge compound penal interest on overdue loans?",
+  "detected_language": "english",
+  "translated_query": null,
+  "answer": "According to the RBI guidelines, banks and lenders are strictly prohibited from capitalizing penal charges or charging compound penal interest on overdue loan instalments; penalties must be levied only as separate penal charges [rbi_penal_charges_in_loan_accounts_2023.pdf, Page 4, 80.3 The rate of interest and penal].",
+  "english_answer": "According to the RBI guidelines, banks and lenders are strictly prohibited from capitalizing penal charges or charging compound penal interest on overdue loan instalments; penalties must be levied only as separate penal charges [rbi_penal_charges_in_loan_accounts_2023.pdf, Page 4, 80.3 The rate of interest and penal].",
+  "is_fallback": false,
+  "citations": [
+    {
+      "doc_name": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+      "page_number": 4,
+      "section": "80.3 The rate of interest and penal interest (if any) must be annualised rate so that the borrower is",
+      "status": "current",
+      "is_superseded": false,
+      "citation_label": "[rbi_penal_charges_in_loan_accounts_2023.pdf, Page 4]"
+    }
+  ],
+  "staleness_notices": [],
+  "retrieval_count": 4
+}
+```
+
+### Python Client Integration
+
+```python
+import requests
+
+payload = {
+    "query": "What is the maximum cap on Default Loss Guarantee (FLDG) in digital lending under RBI guidelines?",
+    "top_k": 4,
+    "enable_reranker": True,
+    "model": "llama3:latest"
+}
+response = requests.post("http://localhost:8000/query", json=payload)
+data = response.json()
+
+print(f"Compliant Answer:\n{data['answer']}")
+for notice in data["staleness_notices"]:
+    print(f"⚠️ Regulatory Alert: {notice['note']}")
+```
+
+---
+
+## 🐳 Docker Containerization
+
+### Architectural Design: Decoupled Application Layer
+
+The containerization strategy packages the lightweight application layer (FastAPI REST service, Streamlit UI, 511-chunk BM25 corpus, and the trained scikit-learn re-ranking model) into a clean, portable image (`python:3.11-slim`), connecting over the network to Ollama via `OLLAMA_BASE_URL`:
+
+- **Why not bundle Ollama inside the container?** Packaging the Ollama daemon, the 8B LLM weights (~4.7 GB), and embedding model weights (~274 MB) within the application image would produce a bloated 10 GB+ container. This slows CI/CD deployments, consumes unnecessary memory, and complicates GPU/Metal hardware passthrough across different host operating systems.
+- **Decoupled Microservice Architecture:** In enterprise production (e.g. AWS ECS, GCP Cloud Run, Kubernetes), application containers are stateless and horizontally scaled independently from dedicated inference infrastructure (vLLM, Ollama, or Triton inference servers).
+
+> [!IMPORTANT]
+> **Environment Verification Status:**  
+> Dockerfile and docker-compose.yml are provided and reviewed, but have not been build-verified in this environment (Docker Desktop not yet installed on the development machine). To verify: `docker build -t loan-policy-rag . && docker run -p 8000:8000 loan-policy-rag`
+
+### Container Build & Run Instructions
+
+#### Standalone Docker Run
+```bash
+# 1. Build application container image
+docker build -t loan-policy-rag .
+
+# 2. Run container connecting to Ollama running on the host
+docker run -d \
+  -p 8000:8000 \
+  -p 8501:8501 \
+  -e OLLAMA_BASE_URL="http://host.docker.internal:11434" \
+  -e LLM_MODEL="llama3:latest" \
+  --add-host host.docker.internal:host-gateway \
+  --name loan-policy-rag-svc \
+  loan-policy-rag
+```
+
+#### Multi-Service Docker Compose
+To launch both the FastAPI REST API (port 8000) and the Streamlit UI (port 8501) simultaneously:
+```bash
+docker-compose up --build
 ```
 
 ---
@@ -297,7 +413,14 @@ Loan Policy RAG Assistant/
 pip install -r requirements.txt
 ```
 
-### 3. Launch Streamlit Application
+### 3. Launch FastAPI REST Server (API Mode)
+```bash
+uvicorn api:app --host 0.0.0.0 --port 8000 --reload
+# Access Swagger UI documentation at: http://localhost:8000/docs
+```
+
+### 4. Launch Streamlit Application (UI Mode)
 ```bash
 streamlit run app.py
+# Access Web Dashboard at: http://localhost:8501
 ```
