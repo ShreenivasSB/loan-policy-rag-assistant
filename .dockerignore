@@ -5,6 +5,7 @@
 
 # Python artifacts and virtual environments
 __pycache__
+**/__pycache__
 *.pyc
 *.pyo
 *.pyd
@@ -27,10 +28,11 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+.pytest_cache
 
 # Secrets and local environment files
 .env
-.env.local
+.env.*
 .streamlit/secrets.toml
 
 # Scratch files and temporary test scripts
@@ -38,6 +40,10 @@ scratch_*.py
 test_api_verification.py
 *.log
 *.tmp
+data/evaluations
+**/*.sqlite
+**/*.sqlite-shm
+**/*.sqlite-wal
 
 # IDE metadata
 .vscode

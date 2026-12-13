@@ -57,9 +57,11 @@ class HybridRetriever:
             
         self.bm25_retriever = BM25Retriever(self.chunks) if self.chunks else None
 
-    def dense_search(self, query: str, top_k: int = 10) -> List[Dict[str, Any]]:
+    def dense_search(self, query: str, top_k: int = 10, filter_doc=None) -> List[Dict[str, Any]]:
         try:
             query_emb = get_embedding(query)
+            if filter_doc:
+                return self.vector_store.search(query_emb, top_k=top_k, filter_doc=filter_doc)
             return self.vector_store.search(query_emb, top_k=top_k)
         except Exception as e:
             print(f"[WARN] Dense search unavailable (Ollama offline?): {e}. Falling back to BM25 search.")
@@ -76,13 +78,19 @@ class HybridRetriever:
         top_k: int = 10,
         rrf_k: int = 60,
         dense_weight: float = 0.6,
-        bm25_weight: float = 0.4
+        bm25_weight: float = 0.4,
+        filter_doc: Optional[str] = None,
     ) -> List[Dict[str, Any]]:
         """
         Executes hybrid retrieval with Reciprocal Rank Fusion and normalized score blending.
         """
-        dense_results = self.dense_search(query, top_k=top_k * 2)
-        bm25_results = self.bm25_search(query, top_k=top_k * 2)
+        if filter_doc:
+            dense_results = self.dense_search(query, top_k=top_k * 2, filter_doc=filter_doc)
+            bm25_results = [c for c in self.bm25_search(query, top_k=len(self.chunks))
+                            if c["doc_name"] == filter_doc][:top_k * 2]
+        else:
+            dense_results = self.dense_search(query, top_k=top_k * 2)
+            bm25_results = self.bm25_search(query, top_k=top_k * 2)
 
         # Build candidate map
         candidates: Dict[int, Dict[str, Any]] = {}

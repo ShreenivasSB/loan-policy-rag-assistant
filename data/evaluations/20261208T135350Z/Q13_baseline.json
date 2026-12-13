@@ -1,0 +1,163 @@
+{
+  "id": "Q13",
+  "mode": "baseline",
+  "query": "How do loan disclosure requirements under the Fair Practices Code correlate with the mandatory Key Fact Statement (KFS) in the Digital Lending Guidelines?",
+  "category": "multi_hop",
+  "is_answerable": true,
+  "answer": {
+    "query": "How do loan disclosure requirements under the Fair Practices Code correlate with the mandatory Key Fact Statement (KFS) in the Digital Lending Guidelines?",
+    "detected_language": "english",
+    "translated_query": "How do loan disclosure requirements under the Fair Practices Code correlate with the mandatory Key Fact Statement (KFS) in the Digital Lending Guidelines?",
+    "answer": "The loan disclosure requirements under the Fair Practices Code correlate with the mandatory Key Fact Statement (KFS) in the Digital Lending Guidelines as follows: The penal interest/charges levied, if any, on the borrowers shall be based on the outstanding amount of the loan. Further, rate of such penal charges shall be disclosed upfront on an annualized basis to the borrower in the Key Fact Statement (KFS) [rbi_digital_lending_guidelines_2022.pdf, Page 8, Regulatory Framework / Clause].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "The loan disclosure requirements under the Fair Practices Code correlate with the mandatory Key Fact Statement (KFS) in the Digital Lending Guidelines as follows: The penal interest/charges levied, if any, on the borrowers shall be based on the outstanding amount of the loan. Further, rate of such penal charges shall be disclosed upfront on an annualized basis to the borrower in the Key Fact Statement (KFS) [rbi_digital_lending_guidelines_2022.pdf, Page 8, Regulatory Framework / Clause].",
+    "english_answer": "The loan disclosure requirements under the Fair Practices Code correlate with the mandatory Key Fact Statement (KFS) in the Digital Lending Guidelines as follows: The penal interest/charges levied, if any, on the borrowers shall be based on the outstanding amount of the loan. Further, rate of such penal charges shall be disclosed upfront on an annualized basis to the borrower in the Key Fact Statement (KFS) [rbi_digital_lending_guidelines_2022.pdf, Page 8, Regulatory Framework / Clause].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 8,
+        "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 8]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 5,
+        "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 5]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 2,
+        "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 2]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 8,
+        "section": "Regulatory Framework / Clause",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 8]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized | Status: superseded]\nformat for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 5 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the | Status: superseded]\nexecution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 2 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the | Status: superseded]\nexecution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | Regulatory Framework / Clause | Status: superseded]\n2. Penal Interest/ Charges: The penal interest/charges levied, if any, on the borrowers shall be based on the outstanding\namount of the loan. Further, rate of such penal charges shall be disclosed upfront on an annualized basis to the borrower in\nthe Key Fact Statement (KFS)."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 8,
+      "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized | Status: superseded]\nformat for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "char_length": 282,
+      "word_count": 45,
+      "chunk_id": 274,
+      "chunk_index": 146,
+      "similarity": 0.8117799758911133,
+      "score": 0.8870679855346679,
+      "dense_rank": 1,
+      "bm25_rank": 3,
+      "dense_similarity": 0.8117799758911133,
+      "bm25_score": 1.0,
+      "rrf_score": 0.032266458495966696,
+      "blended_score": 0.8870679855346679,
+      "reranker_score": 0.8292316188164844
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 5,
+      "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 5 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the | Status: superseded]\nexecution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "char_length": 282,
+      "word_count": 45,
+      "chunk_id": 210,
+      "chunk_index": 82,
+      "similarity": 0.8113765716552734,
+      "score": 0.8868259429931641,
+      "dense_rank": 2,
+      "bm25_rank": 2,
+      "dense_similarity": 0.8113765716552734,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03225806451612903,
+      "blended_score": 0.8868259429931641,
+      "reranker_score": 0.8154015259135933
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 2,
+      "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 2 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the | Status: superseded]\nexecution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "char_length": 282,
+      "word_count": 45,
+      "chunk_id": 149,
+      "chunk_index": 21,
+      "similarity": 0.8102794885635376,
+      "score": 0.8861676931381226,
+      "dense_rank": 3,
+      "bm25_rank": 1,
+      "dense_similarity": 0.8102794885635376,
+      "bm25_score": 1.0,
+      "rrf_score": 0.032266458495966696,
+      "blended_score": 0.8861676931381226,
+      "reranker_score": 0.7992471624577031
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 8,
+      "section": "Regulatory Framework / Clause",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | Regulatory Framework / Clause | Status: superseded]\n2. Penal Interest/ Charges: The penal interest/charges levied, if any, on the borrowers shall be based on the outstanding\namount of the loan. Further, rate of such penal charges shall be disclosed upfront on an annualized basis to the borrower in\nthe Key Fact Statement (KFS).",
+      "char_length": 380,
+      "word_count": 58,
+      "chunk_id": 270,
+      "chunk_index": 142,
+      "similarity": 0.7320622205734253,
+      "score": 0.7947367477845731,
+      "dense_rank": 15,
+      "bm25_rank": 8,
+      "dense_similarity": 0.7320622205734253,
+      "bm25_score": 0.8887485386012949,
+      "rrf_score": 0.02803921568627451,
+      "blended_score": 0.7947367477845731,
+      "reranker_score": 0.5894392200060439
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 27.891980500076897,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

@@ -1,0 +1,163 @@
+{
+  "id": "Q32",
+  "mode": "baseline",
+  "query": "What is the maximum interchange fee per transaction that banks can levy for cash withdrawals at white-label ATMs?",
+  "category": "unanswerable",
+  "is_answerable": false,
+  "answer": {
+    "query": "What is the maximum interchange fee per transaction that banks can levy for cash withdrawals at white-label ATMs?",
+    "detected_language": "english",
+    "translated_query": "What is the maximum interchange fee per transaction that banks can levy for cash withdrawals at white-label ATMs?",
+    "answer": "The requested information is not available in the provided policy documents.",
+    "raw_model_answer": "The requested information is not available in the provided policy documents.",
+    "english_answer": "The requested information is not available in the provided policy documents.",
+    "is_fallback": true,
+    "citations": [
+      {
+        "doc_name": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "page_number": 5,
+        "section": "2.5 Guidelines on Fair Practices Code for Lenders The quantum and reason for penal",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_penal_charges_in_loan_accounts_2023.pdf, Page 5]"
+      },
+      {
+        "doc_name": "rbi_fair_practices_code_lenders.pdf",
+        "page_number": 10,
+        "section": "Regulatory Framework / Clause",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_fair_practices_code_lenders.pdf, Page 10]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 6,
+        "section": "9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days,",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 6]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 3,
+        "section": "9. Invocation of DLG: The RE shall invoke DLG within a",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 3]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_penal_charges_in_loan_accounts_2023.pdf | Page 5 | 2.5 Guidelines on Fair Practices Code for Lenders The quantum and reason for penal | Status: current]\n. Further, any instance of levy of penal charges and the reason therefor\nshall also be communicated. RBI/2023-24/53 DoR.MCS.REC.28/01.01.001/2023-24\nAugust 18, 2023\nAll Commercial Banks (including Small Finance Banks, Local Area Banks and Regional Rural Banks, excluding Payments\nBanks) All Primary (Urban) Co-operative Banks All NBFCs (including HFCs) and All India Financial Institutions (EXIM Bank,",
+      "[rbi_fair_practices_code_lenders.pdf | Page 10 | Regulatory Framework / Clause | Status: current]\nfull consent of the borrowers and \nfee structure shall be communicated in the loan card itself, \nvi. All entries in the Loan Card should be in the vernacular language. (iii) Non-Coercive Methods of Recovery \nAs specified in the NBFC-MFIs (Reserve Bank) Directions, 2011, recovery should \nnormally be made only at a central designated place. Field staff shall be allowed to \nmake recovery at the place of residence or work of the borrower only if borrower fails \nto appear at central designated place on two or more successive occasions.",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 6 | 9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days, | Status: superseded]\nunless made good by the borrower before that.",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 9. Invocation of DLG: The RE shall invoke DLG within a | Status: superseded]\nmaximum overdue period of 120 days, unless made good by the borrower before that."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+      "page_number": 5,
+      "section": "2.5 Guidelines on Fair Practices Code for Lenders The quantum and reason for penal",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2024-04-01",
+      "circular_no": "RBI/2023-24/53 DoR.MCS.REC.28/01.01.001/2023-24",
+      "text": "[rbi_penal_charges_in_loan_accounts_2023.pdf | Page 5 | 2.5 Guidelines on Fair Practices Code for Lenders The quantum and reason for penal | Status: current]\n. Further, any instance of levy of penal charges and the reason therefor\nshall also be communicated. RBI/2023-24/53 DoR.MCS.REC.28/01.01.001/2023-24\nAugust 18, 2023\nAll Commercial Banks (including Small Finance Banks, Local Area Banks and Regional Rural Banks, excluding Payments\nBanks) All Primary (Urban) Co-operative Banks All NBFCs (including HFCs) and All India Financial Institutions (EXIM Bank,",
+      "char_length": 559,
+      "word_count": 77,
+      "chunk_id": 452,
+      "chunk_index": 73,
+      "similarity": 0.5969254374504089,
+      "score": 0.7242124190009853,
+      "dense_rank": 1,
+      "bm25_rank": 8,
+      "dense_similarity": 0.5969254374504089,
+      "bm25_score": 0.9151428913268497,
+      "rrf_score": 0.031099324975891997,
+      "blended_score": 0.7242124190009853,
+      "reranker_score": 0.1586423929925484
+    },
+    {
+      "doc_name": "rbi_fair_practices_code_lenders.pdf",
+      "page_number": 10,
+      "section": "Regulatory Framework / Clause",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2015-07-01",
+      "circular_no": "RBI/2015-16/16 DNBR (PD) CC.No.054/03.10.119/2015-16",
+      "text": "[rbi_fair_practices_code_lenders.pdf | Page 10 | Regulatory Framework / Clause | Status: current]\nfull consent of the borrowers and \nfee structure shall be communicated in the loan card itself, \nvi. All entries in the Loan Card should be in the vernacular language. (iii) Non-Coercive Methods of Recovery \nAs specified in the NBFC-MFIs (Reserve Bank) Directions, 2011, recovery should \nnormally be made only at a central designated place. Field staff shall be allowed to \nmake recovery at the place of residence or work of the borrower only if borrower fails \nto appear at central designated place on two or more successive occasions.",
+      "char_length": 634,
+      "word_count": 100,
+      "chunk_id": 362,
+      "chunk_index": 42,
+      "similarity": 0.5829969644546509,
+      "score": 0.7071046353592028,
+      "dense_rank": 9,
+      "bm25_rank": 13,
+      "dense_similarity": 0.5829969644546509,
+      "bm25_score": 0.8932661417160306,
+      "rrf_score": 0.02819138376017471,
+      "blended_score": 0.7071046353592028,
+      "reranker_score": 0.14346206546157295
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 6,
+      "section": "9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days,",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 6 | 9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days, | Status: superseded]\nunless made good by the borrower before that.",
+      "char_length": 210,
+      "word_count": 33,
+      "chunk_id": 113,
+      "chunk_index": 81,
+      "bm25_raw": 9.272898405261516,
+      "bm25_score": 0.96430396980762,
+      "score": 0.385721587923048,
+      "dense_rank": 999,
+      "bm25_rank": 7,
+      "dense_similarity": 0.0,
+      "rrf_score": 0.01586966019759559,
+      "blended_score": 0.385721587923048,
+      "reranker_score": 9.981803419279516e-05
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 3,
+      "section": "9. Invocation of DLG: The RE shall invoke DLG within a",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 9. Invocation of DLG: The RE shall invoke DLG within a | Status: superseded]\nmaximum overdue period of 120 days, unless made good by the borrower before that.",
+      "char_length": 210,
+      "word_count": 33,
+      "chunk_id": 82,
+      "chunk_index": 50,
+      "bm25_raw": 9.272898405261516,
+      "bm25_score": 0.96430396980762,
+      "score": 0.385721587923048,
+      "dense_rank": 999,
+      "bm25_rank": 6,
+      "dense_similarity": 0.0,
+      "rrf_score": 0.016095802214782386,
+      "blended_score": 0.385721587923048,
+      "reranker_score": 9.12879267150314e-05
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 27.350357400020584,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

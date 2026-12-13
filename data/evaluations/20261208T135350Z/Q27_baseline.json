@@ -1,0 +1,163 @@
+{
+  "id": "Q27",
+  "mode": "baseline",
+  "query": "How long can a bank wait before executing an FLDG guarantee on a bad loan?",
+  "category": "paraphrase",
+  "is_answerable": true,
+  "answer": {
+    "query": "How long can a bank wait before executing an FLDG guarantee on a bad loan?",
+    "detected_language": "english",
+    "translated_query": "How long can a bank wait before executing an FLDG guarantee on a bad loan?",
+    "answer": "The RE shall invoke DLG within a maximum overdue period of 120 days, unless made good by the borrower before that [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 9. Invocation of DLG: The RE shall].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "The RE shall invoke DLG within a maximum overdue period of 120 days, unless made good by the borrower before that [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 9. Invocation of DLG: The RE shall].",
+    "english_answer": "The RE shall invoke DLG within a maximum overdue period of 120 days, unless made good by the borrower before that [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 9. Invocation of DLG: The RE shall].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 6,
+        "section": "9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days,",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 6]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 3,
+        "section": "9. Invocation of DLG: The RE shall invoke DLG within a",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 3]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 2,
+        "section": "9. Invocation of DLG: The RE shall invoke DLG within a",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 2]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 3,
+        "section": "Regulatory Framework / Clause",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 3]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 6 | 9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days, | Status: superseded]\nunless made good by the borrower before that.",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 9. Invocation of DLG: The RE shall invoke DLG within a | Status: superseded]\nmaximum overdue period of 120 days, unless made good by the borrower before that.",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 2 | 9. Invocation of DLG: The RE shall invoke DLG within a | Status: superseded]\nmaximum overdue period of 120 days, unless made good by the borrower before that.",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | Regulatory Framework / Clause | Status: superseded]\nFinancial Companies (including Housing Finance Companies) Madam/ Dear Sir, Guidelines on Default Loss Guarantee\n(DLG) in Digital Lending A reference is invited to Para (3.4.3.1) of Section C of Annex-II to the RBI Press Release\n“Recommendations of the Working group on Digital Lending – Implementation” dated August 10, 2022 in terms of which it\nwas stated that the recommendation pertaining to First Loss Default Guarantee (FLDG) was under examination with the\nReserve Bank."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 6,
+      "section": "9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days,",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 6 | 9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days, | Status: superseded]\nunless made good by the borrower before that.",
+      "char_length": 210,
+      "word_count": 33,
+      "chunk_id": 113,
+      "chunk_index": 81,
+      "similarity": 0.6958799958229065,
+      "score": 0.7679384419465601,
+      "dense_rank": 1,
+      "bm25_rank": 7,
+      "dense_similarity": 0.6958799958229065,
+      "bm25_score": 0.8760261111320407,
+      "rrf_score": 0.03131881575727918,
+      "blended_score": 0.7679384419465601,
+      "reranker_score": 0.49227411708369495
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 3,
+      "section": "9. Invocation of DLG: The RE shall invoke DLG within a",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 9. Invocation of DLG: The RE shall invoke DLG within a | Status: superseded]\nmaximum overdue period of 120 days, unless made good by the borrower before that.",
+      "char_length": 210,
+      "word_count": 33,
+      "chunk_id": 82,
+      "chunk_index": 50,
+      "similarity": 0.6914361715316772,
+      "score": 0.7652721473718226,
+      "dense_rank": 2,
+      "bm25_rank": 6,
+      "dense_similarity": 0.6914361715316772,
+      "bm25_score": 0.8760261111320407,
+      "rrf_score": 0.03128054740957967,
+      "blended_score": 0.7652721473718226,
+      "reranker_score": 0.45531120783520684
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 2,
+      "section": "9. Invocation of DLG: The RE shall invoke DLG within a",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 2 | 9. Invocation of DLG: The RE shall invoke DLG within a | Status: superseded]\nmaximum overdue period of 120 days, unless made good by the borrower before that.",
+      "char_length": 210,
+      "word_count": 33,
+      "chunk_id": 51,
+      "chunk_index": 19,
+      "similarity": 0.6911430358886719,
+      "score": 0.7650962659860194,
+      "dense_rank": 3,
+      "bm25_rank": 5,
+      "dense_similarity": 0.6911430358886719,
+      "bm25_score": 0.8760261111320407,
+      "rrf_score": 0.03125763125763126,
+      "blended_score": 0.7650962659860194,
+      "reranker_score": 0.4469740872930027
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 3,
+      "section": "Regulatory Framework / Clause",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | Regulatory Framework / Clause | Status: superseded]\nFinancial Companies (including Housing Finance Companies) Madam/ Dear Sir, Guidelines on Default Loss Guarantee\n(DLG) in Digital Lending A reference is invited to Para (3.4.3.1) of Section C of Annex-II to the RBI Press Release\n“Recommendations of the Working group on Digital Lending – Implementation” dated August 10, 2022 in terms of which it\nwas stated that the recommendation pertaining to First Loss Default Guarantee (FLDG) was under examination with the\nReserve Bank.",
+      "char_length": 579,
+      "word_count": 85,
+      "chunk_id": 65,
+      "chunk_index": 33,
+      "similarity": 0.6744732856750488,
+      "score": 0.8046839714050293,
+      "dense_rank": 10,
+      "bm25_rank": 1,
+      "dense_similarity": 0.6744732856750488,
+      "bm25_score": 1.0,
+      "rrf_score": 0.030679156908665108,
+      "blended_score": 0.8046839714050293,
+      "reranker_score": 0.340103354908853
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 33.179880600073375,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

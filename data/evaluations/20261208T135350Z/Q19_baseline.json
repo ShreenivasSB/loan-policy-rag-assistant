@@ -1,0 +1,163 @@
+{
+  "id": "Q19",
+  "mode": "baseline",
+  "query": "What board-level policies must regulated entities establish across digital lending, penal charges, and risk management?",
+  "category": "multi_hop",
+  "is_answerable": true,
+  "answer": {
+    "query": "What board-level policies must regulated entities establish across digital lending, penal charges, and risk management?",
+    "detected_language": "english",
+    "translated_query": "What board-level policies must regulated entities establish across digital lending, penal charges, and risk management?",
+    "answer": "Regulated Entities must establish board-level policies for penal interest/charges (if any) [rbi_penal_charges_in_loan_accounts_2023.pdf, Page 3, 80.1 The Board of each HFC].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "Regulated Entities must establish board-level policies for penal interest/charges (if any) [rbi_penal_charges_in_loan_accounts_2023.pdf, Page 3, 80.1 The Board of each HFC].",
+    "english_answer": "Regulated Entities must establish board-level policies for penal interest/charges (if any) [rbi_penal_charges_in_loan_accounts_2023.pdf, Page 3, 80.1 The Board of each HFC].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "page_number": 1,
+        "section": "Regulatory Framework / Clause",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_penal_charges_in_loan_accounts_2023.pdf, Page 1]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 10,
+        "section": "Regulatory Framework / Clause",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 10]"
+      },
+      {
+        "doc_name": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "page_number": 3,
+        "section": "80.1 The Board of each HFC",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_penal_charges_in_loan_accounts_2023.pdf, Page 3]"
+      },
+      {
+        "doc_name": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+        "page_number": 6,
+        "section": "Regulatory Framework / Clause",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_penal_charges_in_loan_accounts_2023.pdf, Page 6]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_penal_charges_in_loan_accounts_2023.pdf | Page 1 | Regulatory Framework / Clause | Status: current]\nRegulated Entities (REs) to ensure reasonableness and transparency in disclosure of penal interest. Under the extant\nguidelines, lending institutions have the operational autonomy to formulate Board approved policy for levy of penal rates of\ninterest. It has been observed that many REs use penal rates of interest, over and above the applicable interest rates, in\ncase of defaults / non-compliance by the borrower with the terms on which credit facilities were sanctioned.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 10 | Regulatory Framework / Clause | Status: superseded]\n1. REs must conduct enhanced due diligence before entering into a partnership with a LSP for digital lending, taking into\naccount its technical abilities, data privacy policies and storage systems, fairness in conduct with borrowers and ability to\ncomply with regulations and statutes. 9.",
+      "[rbi_penal_charges_in_loan_accounts_2023.pdf | Page 3 | 80.1 The Board of each HFC | Status: current]\nThe Board of the HFC shall also have\nclearly laid down policy for penal interest/ charges (if any). The Board of each HFC shall adopt an interest rate model taking\ninto account relevant factors such as cost of funds, margin and risk premium and determine the rate of interest to be",
+      "[rbi_penal_charges_in_loan_accounts_2023.pdf | Page 6 | Regulatory Framework / Clause | Status: current]\nNABARD, NHB, SIDBI and NaBFID)\nMadam / Dear Sir,\nReserve Bank has issued various guidelines to the Regulated Entities (REs) to ensure reasonableness and transparency in\ndisclosure of penal interest. Under the extant guidelines, lending institutions have the operational autonomy to formulate\nBoard approved policy for levy of penal rates of interest. It has been observed that many REs use penal rates of interest,\nover and above the applicable interest rates, in case of defaults / non-compliance by the borrower with the terms on which\ncredit facilities were sanctioned."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+      "page_number": 1,
+      "section": "Regulatory Framework / Clause",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2024-04-01",
+      "circular_no": "RBI/2023-24/53 DoR.MCS.REC.28/01.01.001/2023-24",
+      "text": "[rbi_penal_charges_in_loan_accounts_2023.pdf | Page 1 | Regulatory Framework / Clause | Status: current]\nRegulated Entities (REs) to ensure reasonableness and transparency in disclosure of penal interest. Under the extant\nguidelines, lending institutions have the operational autonomy to formulate Board approved policy for levy of penal rates of\ninterest. It has been observed that many REs use penal rates of interest, over and above the applicable interest rates, in\ncase of defaults / non-compliance by the borrower with the terms on which credit facilities were sanctioned.",
+      "char_length": 578,
+      "word_count": 84,
+      "chunk_id": 380,
+      "chunk_index": 1,
+      "similarity": 0.7304695844650269,
+      "score": 0.7955571192283811,
+      "dense_rank": 1,
+      "bm25_rank": 6,
+      "dense_similarity": 0.7304695844650269,
+      "bm25_score": 0.8931884213734126,
+      "rrf_score": 0.031544957774465976,
+      "blended_score": 0.7955571192283811,
+      "reranker_score": 0.4884739804275523
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 10,
+      "section": "Regulatory Framework / Clause",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 10 | Regulatory Framework / Clause | Status: superseded]\n1. REs must conduct enhanced due diligence before entering into a partnership with a LSP for digital lending, taking into\naccount its technical abilities, data privacy policies and storage systems, fairness in conduct with borrowers and ability to\ncomply with regulations and statutes. 9.",
+      "char_length": 393,
+      "word_count": 56,
+      "chunk_id": 292,
+      "chunk_index": 164,
+      "similarity": 0.6942594051361084,
+      "score": 0.7496288521453018,
+      "dense_rank": 9,
+      "bm25_rank": 11,
+      "dense_similarity": 0.6942594051361084,
+      "bm25_score": 0.8326830226590919,
+      "rrf_score": 0.028577260665441927,
+      "blended_score": 0.7496288521453018,
+      "reranker_score": 0.4680073919443635
+    },
+    {
+      "doc_name": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+      "page_number": 3,
+      "section": "80.1 The Board of each HFC",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2024-04-01",
+      "circular_no": "RBI/2023-24/53 DoR.MCS.REC.28/01.01.001/2023-24",
+      "text": "[rbi_penal_charges_in_loan_accounts_2023.pdf | Page 3 | 80.1 The Board of each HFC | Status: current]\nThe Board of the HFC shall also have\nclearly laid down policy for penal interest/ charges (if any). The Board of each HFC shall adopt an interest rate model taking\ninto account relevant factors such as cost of funds, margin and risk premium and determine the rate of interest to be",
+      "char_length": 383,
+      "word_count": 65,
+      "chunk_id": 422,
+      "chunk_index": 43,
+      "similarity": 0.6994151473045349,
+      "score": 0.7445829323477242,
+      "dense_rank": 6,
+      "bm25_rank": 12,
+      "dense_similarity": 0.6994151473045349,
+      "bm25_score": 0.812334609912508,
+      "rrf_score": 0.02904040404040404,
+      "blended_score": 0.7445829323477242,
+      "reranker_score": 0.4324241990550294
+    },
+    {
+      "doc_name": "rbi_penal_charges_in_loan_accounts_2023.pdf",
+      "page_number": 6,
+      "section": "Regulatory Framework / Clause",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2024-04-01",
+      "circular_no": "RBI/2023-24/53 DoR.MCS.REC.28/01.01.001/2023-24",
+      "text": "[rbi_penal_charges_in_loan_accounts_2023.pdf | Page 6 | Regulatory Framework / Clause | Status: current]\nNABARD, NHB, SIDBI and NaBFID)\nMadam / Dear Sir,\nReserve Bank has issued various guidelines to the Regulated Entities (REs) to ensure reasonableness and transparency in\ndisclosure of penal interest. Under the extant guidelines, lending institutions have the operational autonomy to formulate\nBoard approved policy for levy of penal rates of interest. It has been observed that many REs use penal rates of interest,\nover and above the applicable interest rates, in case of defaults / non-compliance by the borrower with the terms on which\ncredit facilities were sanctioned.",
+      "char_length": 677,
+      "word_count": 101,
+      "chunk_id": 453,
+      "chunk_index": 74,
+      "similarity": 0.7085238099098206,
+      "score": 0.7640204683143824,
+      "dense_rank": 3,
+      "bm25_rank": 9,
+      "dense_similarity": 0.7085238099098206,
+      "bm25_score": 0.8472654559212252,
+      "rrf_score": 0.03036576949620428,
+      "blended_score": 0.7640204683143824,
+      "reranker_score": 0.423545920343704
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 72.22303590003867,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

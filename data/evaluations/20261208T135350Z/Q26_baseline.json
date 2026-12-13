@@ -1,0 +1,163 @@
+{
+  "id": "Q26",
+  "mode": "baseline",
+  "query": "Can loan apps demand permission to view smartphone photos and contact books before giving a loan?",
+  "category": "paraphrase",
+  "is_answerable": true,
+  "answer": {
+    "query": "Can loan apps demand permission to view smartphone photos and contact books before giving a loan?",
+    "detected_language": "english",
+    "translated_query": "Can loan apps demand permission to view smartphone photos and contact books before giving a loan?",
+    "answer": "According to the RBI guidelines, loan apps must ensure that Digital Lending Apps (DLAs) desist from accessing mobile phone resources such as file and media, contact lists, call logs, and telephony functions [rbi_digital_lending_guidelines_2022.pdf, Page 10, Section 1].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "According to the RBI guidelines, loan apps must ensure that Digital Lending Apps (DLAs) desist from accessing mobile phone resources such as file and media, contact lists, call logs, and telephony functions [rbi_digital_lending_guidelines_2022.pdf, Page 10, Section 1].",
+    "english_answer": "According to the RBI guidelines, loan apps must ensure that Digital Lending Apps (DLAs) desist from accessing mobile phone resources such as file and media, contact lists, call logs, and telephony functions [rbi_digital_lending_guidelines_2022.pdf, Page 10, Section 1].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 6,
+        "section": "2. The borrower shall be provided with an option to give or deny consent",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 6]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 3,
+        "section": "2. The borrower shall be provided with an option to give or deny consent",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 3]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 10,
+        "section": "1. REs shall ensure that any collection of data by their DLAs and DLAs of their LSPs is need-based and with prior and",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 10]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 10,
+        "section": "Regulatory Framework / Clause",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 10]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 6 | 2. The borrower shall be provided with an option to give or deny consent | Status: superseded]\nfor use of specific data, restrict disclosure to third parties, data retention, revoke consent already granted to collect personal\ndata and if required, make the app delete/ forget the data. 10.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 3 | 2. The borrower shall be provided with an option to give or deny consent | Status: superseded]\nfor use of specific data, restrict disclosure to third parties, data retention, revoke consent already granted to collect personal\ndata and if required, make the app delete/ forget the data. 10.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 10 | 1. REs shall ensure that any collection of data by their DLAs and DLAs of their LSPs is need-based and with prior and | Status: superseded]\nexplicit consent of the borrower having audit trail. In any case, REs shall also ensure that DLAs desist from accessing\nmobile phone resources like file and media, contact list, call logs, telephony functions, etc. A one-time access can be taken\nfor camera, microphone, location or any other facility necessary for the purpose of on-boarding/ KYC requirements only,\nwith the explicit consent of the borrower. 10.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 10 | Regulatory Framework / Clause | Status: superseded]\n2. The borrower shall be provided with an option to give or deny consent for use of specific data, restrict disclosure to\nthird parties, data retention, revoke consent already granted to collect personal data and if required, make the app delete/\nforget the data. 10."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 6,
+      "section": "2. The borrower shall be provided with an option to give or deny consent",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 6 | 2. The borrower shall be provided with an option to give or deny consent | Status: superseded]\nfor use of specific data, restrict disclosure to third parties, data retention, revoke consent already granted to collect personal\ndata and if required, make the app delete/ forget the data. 10.",
+      "char_length": 341,
+      "word_count": 53,
+      "chunk_id": 230,
+      "chunk_index": 102,
+      "similarity": 0.7433029413223267,
+      "score": 0.44598176479339596,
+      "dense_rank": 1,
+      "bm25_rank": 999,
+      "dense_similarity": 0.7433029413223267,
+      "bm25_score": 0.0,
+      "rrf_score": 0.017337729686218054,
+      "blended_score": 0.44598176479339596,
+      "reranker_score": 0.48041109652574454
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 3,
+      "section": "2. The borrower shall be provided with an option to give or deny consent",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 3 | 2. The borrower shall be provided with an option to give or deny consent | Status: superseded]\nfor use of specific data, restrict disclosure to third parties, data retention, revoke consent already granted to collect personal\ndata and if required, make the app delete/ forget the data. 10.",
+      "char_length": 341,
+      "word_count": 53,
+      "chunk_id": 169,
+      "chunk_index": 41,
+      "similarity": 0.7429014444351196,
+      "score": 0.44574086666107177,
+      "dense_rank": 2,
+      "bm25_rank": 999,
+      "dense_similarity": 0.7429014444351196,
+      "bm25_score": 0.0,
+      "rrf_score": 0.01707331932133175,
+      "blended_score": 0.44574086666107177,
+      "reranker_score": 0.45684162050752947
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 10,
+      "section": "1. REs shall ensure that any collection of data by their DLAs and DLAs of their LSPs is need-based and with prior and",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 10 | 1. REs shall ensure that any collection of data by their DLAs and DLAs of their LSPs is need-based and with prior and | Status: superseded]\nexplicit consent of the borrower having audit trail. In any case, REs shall also ensure that DLAs desist from accessing\nmobile phone resources like file and media, contact list, call logs, telephony functions, etc. A one-time access can be taken\nfor camera, microphone, location or any other facility necessary for the purpose of on-boarding/ KYC requirements only,\nwith the explicit consent of the borrower. 10.",
+      "char_length": 605,
+      "word_count": 96,
+      "chunk_id": 296,
+      "chunk_index": 168,
+      "similarity": 0.704618513584137,
+      "score": 0.6662101440715293,
+      "dense_rank": 5,
+      "bm25_rank": 20,
+      "dense_similarity": 0.704618513584137,
+      "bm25_score": 0.608597589802618,
+      "rrf_score": 0.027884615384615386,
+      "blended_score": 0.6662101440715293,
+      "reranker_score": 0.41897993158555075
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 10,
+      "section": "Regulatory Framework / Clause",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 10 | Regulatory Framework / Clause | Status: superseded]\n2. The borrower shall be provided with an option to give or deny consent for use of specific data, restrict disclosure to\nthird parties, data retention, revoke consent already granted to collect personal data and if required, make the app delete/\nforget the data. 10.",
+      "char_length": 372,
+      "word_count": 57,
+      "chunk_id": 297,
+      "chunk_index": 169,
+      "similarity": 0.7123282551765442,
+      "score": 0.4273969531059265,
+      "dense_rank": 3,
+      "bm25_rank": 999,
+      "dense_similarity": 0.7123282551765442,
+      "bm25_score": 0.0,
+      "rrf_score": 0.016817302936283106,
+      "blended_score": 0.4273969531059265,
+      "reranker_score": 0.40160542760433293
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 65.39796510001179,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

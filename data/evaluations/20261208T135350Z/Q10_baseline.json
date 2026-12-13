@@ -1,0 +1,163 @@
+{
+  "id": "Q10",
+  "mode": "baseline",
+  "query": "What is the maximum grievance resolution window before a digital loan complaint can be escalated to the RBI Integrated Ombudsman?",
+  "category": "factual",
+  "is_answerable": true,
+  "answer": {
+    "query": "What is the maximum grievance resolution window before a digital loan complaint can be escalated to the RBI Integrated Ombudsman?",
+    "detected_language": "english",
+    "translated_query": "What is the maximum grievance resolution window before a digital loan complaint can be escalated to the RBI Integrated Ombudsman?",
+    "answer": "The maximum grievance resolution window before a digital loan complaint can be escalated to the RBI Integrated Ombudsman is 30 days [rbi_digital_lending_guidelines_2022.pdf, Page 9, 2. If any complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the stipulated period (currently 30 days), he/she can lodge a complaint over the Complaint Management System (CMS) 4 portal under the Reserve Bank-Integrated Ombudsman Scheme (RB-IOS) 5].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "The maximum grievance resolution window before a digital loan complaint can be escalated to the RBI Integrated Ombudsman is 30 days [rbi_digital_lending_guidelines_2022.pdf, Page 9, 2. If any complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the stipulated period (currently 30 days), he/she can lodge a complaint over the Complaint Management System (CMS) 4 portal under the Reserve Bank-Integrated Ombudsman Scheme (RB-IOS) 5].",
+    "english_answer": "The maximum grievance resolution window before a digital loan complaint can be escalated to the RBI Integrated Ombudsman is 30 days [rbi_digital_lending_guidelines_2022.pdf, Page 9, 2. If any complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the stipulated period (currently 30 days), he/she can lodge a complaint over the Complaint Management System (CMS) 4 portal under the Reserve Bank-Integrated Ombudsman Scheme (RB-IOS) 5].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 9,
+        "section": "2. If any complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 9]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 5,
+        "section": "2. If",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 5]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 2,
+        "section": "2. If",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 2]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 9,
+        "section": "1. Nodal grievance redressal officer - REs shall ensure that they and the LSPs engaged by them shall have a suitable",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 9]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 9 | 2. If any complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the | Status: superseded]\nstipulated period (currently 30 days), he/she can lodge a complaint over the Complaint Management System (CMS) 4 portal\nunder the Reserve Bank-Integrated Ombudsman Scheme (RB-IOS) 5 . For entities currently not covered under RB-IOS,\ncomplaint may be lodged as per the grievance redressal mechanism prescribed by the Reserve Bank.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 5 | 2. If | Status: superseded]\nany complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the\nstipulated period (currently 30 days), he/she can lodge a complaint over the Complaint Management System (CMS) 4 portal\nunder the Reserve Bank-Integrated Ombudsman Scheme (RB-IOS) 5 . For entities currently not covered under RB-IOS,\ncomplaint may be lodged as per the grievance redressal mechanism prescribed by the Reserve Bank.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 2 | 2. If | Status: superseded]\nany complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the\nstipulated period (currently 30 days), he/she can lodge a complaint over the Complaint Management System (CMS) 4 portal\nunder the Reserve Bank-Integrated Ombudsman Scheme (RB-IOS) 5 . For entities currently not covered under RB-IOS,\ncomplaint may be lodged as per the grievance redressal mechanism prescribed by the Reserve Bank.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 9 | 1. Nodal grievance redressal officer - REs shall ensure that they and the LSPs engaged by them shall have a suitable | Status: superseded]\nity of lodging complaint shall also be made available on the DLA and on the\nwebsite as stated above. It is reiterated that responsibility of grievance redressal shall continue to remain with the RE. 6."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 9,
+      "section": "2. If any complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 9 | 2. If any complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the | Status: superseded]\nstipulated period (currently 30 days), he/she can lodge a complaint over the Complaint Management System (CMS) 4 portal\nunder the Reserve Bank-Integrated Ombudsman Scheme (RB-IOS) 5 . For entities currently not covered under RB-IOS,\ncomplaint may be lodged as per the grievance redressal mechanism prescribed by the Reserve Bank.",
+      "char_length": 523,
+      "word_count": 82,
+      "chunk_id": 286,
+      "chunk_index": 158,
+      "similarity": 0.7902031540870667,
+      "score": 0.87412189245224,
+      "dense_rank": 1,
+      "bm25_rank": 3,
+      "dense_similarity": 0.7902031540870667,
+      "bm25_score": 1.0,
+      "rrf_score": 0.032266458495966696,
+      "blended_score": 0.87412189245224,
+      "reranker_score": 0.7508710676353642
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 5,
+      "section": "2. If",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 5 | 2. If | Status: superseded]\nany complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the\nstipulated period (currently 30 days), he/she can lodge a complaint over the Complaint Management System (CMS) 4 portal\nunder the Reserve Bank-Integrated Ombudsman Scheme (RB-IOS) 5 . For entities currently not covered under RB-IOS,\ncomplaint may be lodged as per the grievance redressal mechanism prescribed by the Reserve Bank.",
+      "char_length": 523,
+      "word_count": 82,
+      "chunk_id": 220,
+      "chunk_index": 92,
+      "similarity": 0.7872564792633057,
+      "score": 0.8723538875579834,
+      "dense_rank": 3,
+      "bm25_rank": 2,
+      "dense_similarity": 0.7872564792633057,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03200204813108039,
+      "blended_score": 0.8723538875579834,
+      "reranker_score": 0.7201145544547838
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 2,
+      "section": "2. If",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 2 | 2. If | Status: superseded]\nany complaint lodged by the borrower against RE or the LSP engaged by the RE is not resolved by the RE within the\nstipulated period (currently 30 days), he/she can lodge a complaint over the Complaint Management System (CMS) 4 portal\nunder the Reserve Bank-Integrated Ombudsman Scheme (RB-IOS) 5 . For entities currently not covered under RB-IOS,\ncomplaint may be lodged as per the grievance redressal mechanism prescribed by the Reserve Bank.",
+      "char_length": 523,
+      "word_count": 82,
+      "chunk_id": 159,
+      "chunk_index": 31,
+      "similarity": 0.7885434031486511,
+      "score": 0.8731260418891906,
+      "dense_rank": 2,
+      "bm25_rank": 1,
+      "dense_similarity": 0.7885434031486511,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03252247488101534,
+      "blended_score": 0.8731260418891906,
+      "reranker_score": 0.7053225906599003
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 9,
+      "section": "1. Nodal grievance redressal officer - REs shall ensure that they and the LSPs engaged by them shall have a suitable",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 9 | 1. Nodal grievance redressal officer - REs shall ensure that they and the LSPs engaged by them shall have a suitable | Status: superseded]\nity of lodging complaint shall also be made available on the DLA and on the\nwebsite as stated above. It is reiterated that responsibility of grievance redressal shall continue to remain with the RE. 6.",
+      "char_length": 392,
+      "word_count": 64,
+      "chunk_id": 285,
+      "chunk_index": 157,
+      "similarity": 0.7589658498764038,
+      "score": 0.6897122852355475,
+      "dense_rank": 5,
+      "bm25_rank": 6,
+      "dense_similarity": 0.7589658498764038,
+      "bm25_score": 0.5858319382742629,
+      "rrf_score": 0.030536130536130537,
+      "blended_score": 0.6897122852355475,
+      "reranker_score": 0.6329504813094066
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 73.09357270004693,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

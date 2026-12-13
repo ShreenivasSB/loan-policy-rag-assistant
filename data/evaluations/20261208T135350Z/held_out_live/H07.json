@@ -1,0 +1,18 @@
+{
+  "id": "H07",
+  "output": {
+    "relevant_ids": [
+      1,
+      2
+    ],
+    "sufficient": true,
+    "contradictions": [
+      "Clause 1: The limit for Product A is 5 percent.",
+      "Clause 2: The limit for Product A is 15 percent."
+    ],
+    "missing_information": []
+  },
+  "passed": false,
+  "latency_seconds": 67.09102149994578,
+  "token_count": 262
+}

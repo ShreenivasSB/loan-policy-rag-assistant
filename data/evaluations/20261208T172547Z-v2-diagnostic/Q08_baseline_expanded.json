@@ -1,0 +1,182 @@
+{
+  "id": "Q08",
+  "mode": "baseline_expanded",
+  "query": "Which retail loan categories are explicitly excluded from the 25 percentage point risk weight increase under the 2023 consumer credit circular?",
+  "category": "factual",
+  "is_answerable": true,
+  "status": "completed",
+  "answer": {
+    "query": "Which retail loan categories are explicitly excluded from the 25 percentage point risk weight increase under the 2023 consumer credit circular?",
+    "detected_language": "english",
+    "translated_query": "Which retail loan categories are explicitly excluded from the 25 percentage point risk weight increase under the 2023 consumer credit circular?",
+    "answer": "The retail loan categories explicitly excluded from the 25 percentage point risk weight increase under the 2023 consumer credit circular are:\n\n* Housing loans [rbi_consumer_credit_risk_weights_2023.pdf, Page 1, A. Consumer credit exposure (a) Consumer credit exposure of commercial banks As per extant instructions | Status: current]\n* Microfinance/SHG loans [rbi_consumer_credit_risk_weights_2023.pdf, Page 2, A. Consumer credit exposure]\n\nThese loan categories are excluded from the risk weight increase, and therefore, will continue to attract the original risk weights.\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by RBI (Digital Lending) Directions, 2025 - verify current applicability]",
+    "raw_model_answer": "The retail loan categories explicitly excluded from the 25 percentage point risk weight increase under the 2023 consumer credit circular are:\n\n* Housing loans [rbi_consumer_credit_risk_weights_2023.pdf, Page 1, A. Consumer credit exposure (a) Consumer credit exposure of commercial banks As per extant instructions | Status: current]\n* Microfinance/SHG loans [rbi_consumer_credit_risk_weights_2023.pdf, Page 2, A. Consumer credit exposure]\n\nThese loan categories are excluded from the risk weight increase, and therefore, will continue to attract the original risk weights.",
+    "generation_tokens": 1666,
+    "english_answer": "The retail loan categories explicitly excluded from the 25 percentage point risk weight increase under the 2023 consumer credit circular are:\n\n* Housing loans [rbi_consumer_credit_risk_weights_2023.pdf, Page 1, A. Consumer credit exposure (a) Consumer credit exposure of commercial banks As per extant instructions | Status: current]\n* Microfinance/SHG loans [rbi_consumer_credit_risk_weights_2023.pdf, Page 2, A. Consumer credit exposure]\n\nThese loan categories are excluded from the risk weight increase, and therefore, will continue to attract the original risk weights.\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by RBI (Digital Lending) Directions, 2025 - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "151md.pdf",
+        "page_number": 113,
+        "section": "71. Consumer credit exposure, including personal loans, but excluding housing",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[151md.pdf, Page 113]"
+      },
+      {
+        "doc_name": "rbi_consumer_credit_risk_weights_2023.pdf",
+        "page_number": 2,
+        "section": "A. Consumer credit exposure",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_consumer_credit_risk_weights_2023.pdf, Page 2]"
+      },
+      {
+        "doc_name": "rbi_consumer_credit_risk_weights_2023.pdf",
+        "page_number": 1,
+        "section": "A. Consumer credit exposure (a) Consumer credit exposure of commercial banks As per extant instructions",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_consumer_credit_risk_weights_2023.pdf, Page 1]"
+      },
+      {
+        "doc_name": "rbi_consumer_credit_risk_weights_2023.pdf",
+        "page_number": 1,
+        "section": "B. Bank credit to NBFCs In terms",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_consumer_credit_risk_weights_2023.pdf, Page 1]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_consumer_credit_risk_weights_2023.pdf",
+        "status": "superseded",
+        "superseded_by": "RBI (Digital Lending) Directions, 2025",
+        "note": "[Note: this circular was superseded by RBI (Digital Lending) Directions, 2025 - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "Consumer credit risk weights | commercial bank\nloans, education loans, vehicle loans and loans secured by gold and gold \njewellery, shall attract a risk weight of 125 per cent. Microfinance loans that are \nin the nature of consumer credit and are not eligible for classification under \nregulatory retail under paragraphs 50 to 54 shall be risk weighted at 100 per cent. Credit card receivables shall attract a higher risk weight of 150 per cent or higher, \nif warranted by the external rating (or the lack of it) of the counterparty. As gold \nand gold jewellery are eligible financial collateral, the counterparty exposure in \nrespect of personal loans secured by gold and gold jewellery shall be worked out \nunder the comprehensive approach as per paragraph",
+      "[rbi_consumer_credit_risk_weights_2023.pdf | Page 2 | A. Consumer credit exposure | Status: current]\nloans, loans against gold jewellery and microfinance/SHG loans, shall attract a\nrisk weight of 125%. (c) Credit card receivables\nAs per extant instructions, credit card receivables of scheduled commercial banks (SCBs) attract a risk weight of 125% 3\nwhile that of NBFCs attract a risk weight of 100% 4 . On a review, it has been decided to increase the risk weights on such\nexposures by 25 percentage points to 150% and 125% for SCBs and NBFCs respectively.",
+      "[rbi_consumer_credit_risk_weights_2023.pdf | Page 1 | A. Consumer credit exposure (a) Consumer credit exposure of commercial banks As per extant instructions | Status: current]\nl banks (SCBs) attract a risk weight of 125% 3 while\nthat of NBFCs attract a risk weight of 100% 4 . On a review, it has been decided to increase the risk weights on such\nexposures by 25 percentage points to 150% and 125% for SCBs and NBFCs respectively.",
+      "[rbi_consumer_credit_risk_weights_2023.pdf | Page 1 | B. Bank credit to NBFCs In terms | Status: current]\nnal rating) in all cases where the extant risk weight as per external rating of NBFCs is below 100%. For this purpose,\nloans to HFCs, and loans to NBFCs which are eligible for classification as priority sector in terms of the extant instructions\nshall be excluded."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "151md.pdf",
+      "page_number": 113,
+      "section": "71. Consumer credit exposure, including personal loans, but excluding housing",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2025-11-28",
+      "circular_no": "RBI/DOR/2025-26/151",
+      "text": "Consumer credit risk weights | commercial bank\nloans, education loans, vehicle loans and loans secured by gold and gold \njewellery, shall attract a risk weight of 125 per cent. Microfinance loans that are \nin the nature of consumer credit and are not eligible for classification under \nregulatory retail under paragraphs 50 to 54 shall be risk weighted at 100 per cent. Credit card receivables shall attract a higher risk weight of 150 per cent or higher, \nif warranted by the external rating (or the lack of it) of the counterparty. As gold \nand gold jewellery are eligible financial collateral, the counterparty exposure in \nrespect of personal loans secured by gold and gold jewellery shall be worked out \nunder the comprehensive approach as per paragraph",
+      "char_length": 758,
+      "word_count": 124,
+      "verified_from": "2026-10-07",
+      "entity": "commercial bank",
+      "source_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/151MD.PDF",
+      "source_sha256": "206b2dc8d970b002282f7e6e9b544bdb4bea76d25a1a69ae7d8a7051b0dbb548",
+      "chunk_id": 626,
+      "chunk_index": 7,
+      "similarity": 0.7396312952041626,
+      "score": 0.7633889202925028,
+      "dense_rank": 15,
+      "bm25_rank": 11,
+      "dense_similarity": 0.7396312952041626,
+      "bm25_score": 0.7990253579250134,
+      "rrf_score": 0.027417840375586856,
+      "blended_score": 0.7633889202925028,
+      "reranker_score": 0.9603188640211644
+    },
+    {
+      "doc_name": "rbi_consumer_credit_risk_weights_2023.pdf",
+      "page_number": 2,
+      "section": "A. Consumer credit exposure",
+      "status": "superseded",
+      "superseded_by": null,
+      "effective_date": "2023-11-16",
+      "circular_no": "RBI/2023-24/85 DOR.STR.REC.57/21.06.001/2023-24",
+      "text": "[rbi_consumer_credit_risk_weights_2023.pdf | Page 2 | A. Consumer credit exposure | Status: current]\nloans, loans against gold jewellery and microfinance/SHG loans, shall attract a\nrisk weight of 125%. (c) Credit card receivables\nAs per extant instructions, credit card receivables of scheduled commercial banks (SCBs) attract a risk weight of 125% 3\nwhile that of NBFCs attract a risk weight of 100% 4 . On a review, it has been decided to increase the risk weights on such\nexposures by 25 percentage points to 150% and 125% for SCBs and NBFCs respectively.",
+      "char_length": 558,
+      "word_count": 90,
+      "chunk_id": 20,
+      "chunk_index": 20,
+      "withdrawal_date": "2025-11-28",
+      "successor_docs": [
+        "151md.pdf",
+        "345mdab71ef5b2d534d7b92c654742bdf9a77.pdf"
+      ],
+      "similarity": 0.7839825749397278,
+      "score": 0.8263254458856581,
+      "dense_rank": 1,
+      "bm25_rank": 6,
+      "dense_similarity": 0.7839825749397278,
+      "bm25_score": 0.8898397523045535,
+      "rrf_score": 0.031544957774465976,
+      "blended_score": 0.8263254458856581,
+      "reranker_score": 0.6704377072531404
+    },
+    {
+      "doc_name": "rbi_consumer_credit_risk_weights_2023.pdf",
+      "page_number": 1,
+      "section": "A. Consumer credit exposure (a) Consumer credit exposure of commercial banks As per extant instructions",
+      "status": "superseded",
+      "superseded_by": null,
+      "effective_date": "2023-11-16",
+      "circular_no": "RBI/2023-24/85 DOR.STR.REC.57/21.06.001/2023-24",
+      "text": "[rbi_consumer_credit_risk_weights_2023.pdf | Page 1 | A. Consumer credit exposure (a) Consumer credit exposure of commercial banks As per extant instructions | Status: current]\nl banks (SCBs) attract a risk weight of 125% 3 while\nthat of NBFCs attract a risk weight of 100% 4 . On a review, it has been decided to increase the risk weights on such\nexposures by 25 percentage points to 150% and 125% for SCBs and NBFCs respectively.",
+      "char_length": 431,
+      "word_count": 73,
+      "chunk_id": 5,
+      "chunk_index": 5,
+      "withdrawal_date": "2025-11-28",
+      "successor_docs": [
+        "151md.pdf",
+        "345mdab71ef5b2d534d7b92c654742bdf9a77.pdf"
+      ],
+      "similarity": 0.7684294581413269,
+      "score": 0.8374620459658009,
+      "dense_rank": 5,
+      "bm25_rank": 2,
+      "dense_similarity": 0.7684294581413269,
+      "bm25_score": 0.9410109277025117,
+      "rrf_score": 0.0315136476426799,
+      "blended_score": 0.8374620459658009,
+      "reranker_score": 0.6508020881114773
+    },
+    {
+      "doc_name": "rbi_consumer_credit_risk_weights_2023.pdf",
+      "page_number": 1,
+      "section": "B. Bank credit to NBFCs In terms",
+      "status": "superseded",
+      "superseded_by": null,
+      "effective_date": "2023-11-16",
+      "circular_no": "RBI/2023-24/85 DOR.STR.REC.57/21.06.001/2023-24",
+      "text": "[rbi_consumer_credit_risk_weights_2023.pdf | Page 1 | B. Bank credit to NBFCs In terms | Status: current]\nnal rating) in all cases where the extant risk weight as per external rating of NBFCs is below 100%. For this purpose,\nloans to HFCs, and loans to NBFCs which are eligible for classification as priority sector in terms of the extant instructions\nshall be excluded.",
+      "char_length": 370,
+      "word_count": 61,
+      "chunk_id": 7,
+      "chunk_index": 7,
+      "withdrawal_date": "2025-11-28",
+      "successor_docs": [
+        "151md.pdf",
+        "345mdab71ef5b2d534d7b92c654742bdf9a77.pdf"
+      ],
+      "similarity": 0.7688939571380615,
+      "score": 0.7843003662553412,
+      "dense_rank": 4,
+      "bm25_rank": 10,
+      "dense_similarity": 0.7688939571380615,
+      "bm25_score": 0.8074099799312604,
+      "rrf_score": 0.029910714285714284,
+      "blended_score": 0.7843003662553412,
+      "reranker_score": 0.6455431462422812
+    }
+  ],
+  "retrieval_attempts": 1,
+  "token_count": 1666,
+  "latency_seconds": 71.67291600001045
+}

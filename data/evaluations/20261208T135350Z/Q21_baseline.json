@@ -1,0 +1,12 @@
+{
+  "id": "Q21",
+  "mode": "baseline",
+  "query": "What happens if a borrower misses an EMI payment according to RBI's latest rules on penalties?",
+  "category": "paraphrase",
+  "is_answerable": true,
+  "status": "error",
+  "error": "RuntimeError",
+  "latency_seconds": 124.17452560004313,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

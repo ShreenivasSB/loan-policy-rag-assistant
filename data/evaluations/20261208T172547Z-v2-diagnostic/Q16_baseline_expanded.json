@@ -1,0 +1,182 @@
+{
+  "id": "Q16",
+  "mode": "baseline_expanded",
+  "query": "Does an FLDG agreement complying with the 2023 DLG circular violate the synthetic securitisation prohibition mentioned in the 2022 Digital Lending Guidelines?",
+  "category": "multi_hop",
+  "is_answerable": true,
+  "status": "completed",
+  "answer": {
+    "query": "Does an FLDG agreement complying with the 2023 DLG circular violate the synthetic securitisation prohibition mentioned in the 2022 Digital Lending Guidelines?",
+    "detected_language": "english",
+    "translated_query": "Does an FLDG agreement complying with the 2023 DLG circular violate the synthetic securitisation prohibition mentioned in the 2022 Digital Lending Guidelines?",
+    "answer": "The requested information is not available in the provided policy documents.",
+    "raw_model_answer": "The requested information is not available in the provided policy documents.",
+    "generation_tokens": 1740,
+    "english_answer": "The requested information is not available in the provided policy documents.",
+    "is_fallback": true,
+    "citations": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 4,
+        "section": "2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 4]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 3,
+        "section": "2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 3]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 1,
+        "section": "2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 1]"
+      },
+      {
+        "doc_name": "347md5cc21d3597c04354b67a42a1a4cb439c.pdf",
+        "page_number": 28,
+        "section": "2025. Such transactions shall not be covered under",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[347md5cc21d3597c04354b67a42a1a4cb439c.pdf, Page 28]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 4 | 2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or | Status: superseded]\nbetween two REs involving default loss guarantee (DLG), commonly known as FLDG, has since\nbeen examined by the Bank and it has been decided to permit such arrangements subject to the\nguidelines laid down in the Annex to this circular. DLG arrangements conforming to these\nguidelines shall not be treated as ‘synthetic securitisation’ 1 and/or shall also not attract the\nprovisions of ‘loan participation’ 2 .",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two | Status: superseded]\nREs involving default loss guarantee (DLG), commonly known as FLDG, has since been examined by the Bank and it has\nbeen decided to permit such arrangements subject to the guidelines laid down in the Annex to this circular. DLG\narrangements conforming to these guidelines shall not be treated as ‘synthetic securitisation’ 1 and/or shall also not attract\nthe provisions of ‘loan participation’ 2 .",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 1 | 2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two | Status: superseded]\nREs involving default loss guarantee (DLG), commonly known as FLDG, has since been examined by the Bank and it has\nbeen decided to permit such arrangements subject to the guidelines laid down in the Annex to this circular. DLG\narrangements conforming to these guidelines shall not be treated as ‘synthetic securitisation’ 1 and/or shall also not attract\nthe provisions of ‘loan participation’ 2 .",
+      "Digital lending | NBFC\nthese Directions. However other loan products offered on Credit Cards which \nare not covered / envisaged under the aforesaid Master Direction shall be \ngoverned by the stipulations laid down under this Chapter on Digital Lending.. (2) DLG arrangements entered between an NBFC and their LSP conforming to \nthe instructions laid down in this Chapter shall neither be treated as “synthetic \nsecuritisation” as defined under the Reserve Bank of India (Non-Banking \nFinancial Companies – Securitisation Transactions) Directions, 2025, nor \nattract the provisions of ‘loan participation’ as defined under the Reserve Bank \nof India (Non-Banking Financial Companies – Transfer and Distribution of \nCredit Risk) Directions, 2025."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 4,
+      "section": "2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 4 | 2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or | Status: superseded]\nbetween two REs involving default loss guarantee (DLG), commonly known as FLDG, has since\nbeen examined by the Bank and it has been decided to permit such arrangements subject to the\nguidelines laid down in the Annex to this circular. DLG arrangements conforming to these\nguidelines shall not be treated as ‘synthetic securitisation’ 1 and/or shall also not attract the\nprovisions of ‘loan participation’ 2 .",
+      "char_length": 571,
+      "word_count": 86,
+      "chunk_id": 96,
+      "chunk_index": 64,
+      "withdrawal_date": "2025-05-08",
+      "successor_docs": [
+        "154md.pdf",
+        "347md5cc21d3597c04354b67a42a1a4cb439c.pdf"
+      ],
+      "similarity": 0.8207693099975586,
+      "score": 0.8924615859985352,
+      "dense_rank": 1,
+      "bm25_rank": 3,
+      "dense_similarity": 0.8207693099975586,
+      "bm25_score": 1.0,
+      "rrf_score": 0.032266458495966696,
+      "blended_score": 0.8924615859985352,
+      "reranker_score": 0.7885544419571462
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 3,
+      "section": "2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two | Status: superseded]\nREs involving default loss guarantee (DLG), commonly known as FLDG, has since been examined by the Bank and it has\nbeen decided to permit such arrangements subject to the guidelines laid down in the Annex to this circular. DLG\narrangements conforming to these guidelines shall not be treated as ‘synthetic securitisation’ 1 and/or shall also not attract\nthe provisions of ‘loan participation’ 2 .",
+      "char_length": 571,
+      "word_count": 86,
+      "chunk_id": 66,
+      "chunk_index": 34,
+      "withdrawal_date": "2025-05-08",
+      "successor_docs": [
+        "154md.pdf",
+        "347md5cc21d3597c04354b67a42a1a4cb439c.pdf"
+      ],
+      "similarity": 0.819563090801239,
+      "score": 0.8917378544807434,
+      "dense_rank": 2,
+      "bm25_rank": 2,
+      "dense_similarity": 0.819563090801239,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03225806451612903,
+      "blended_score": 0.8917378544807434,
+      "reranker_score": 0.7808184996765154
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 1,
+      "section": "2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 1 | 2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two | Status: superseded]\nREs involving default loss guarantee (DLG), commonly known as FLDG, has since been examined by the Bank and it has\nbeen decided to permit such arrangements subject to the guidelines laid down in the Annex to this circular. DLG\narrangements conforming to these guidelines shall not be treated as ‘synthetic securitisation’ 1 and/or shall also not attract\nthe provisions of ‘loan participation’ 2 .",
+      "char_length": 571,
+      "word_count": 86,
+      "chunk_id": 34,
+      "chunk_index": 2,
+      "withdrawal_date": "2025-05-08",
+      "successor_docs": [
+        "154md.pdf",
+        "347md5cc21d3597c04354b67a42a1a4cb439c.pdf"
+      ],
+      "similarity": 0.8189449310302734,
+      "score": 0.8913669586181641,
+      "dense_rank": 3,
+      "bm25_rank": 1,
+      "dense_similarity": 0.8189449310302734,
+      "bm25_score": 1.0,
+      "rrf_score": 0.032266458495966696,
+      "blended_score": 0.8913669586181641,
+      "reranker_score": 0.7690007894008924
+    },
+    {
+      "doc_name": "347md5cc21d3597c04354b67a42a1a4cb439c.pdf",
+      "page_number": 28,
+      "section": "2025. Such transactions shall not be covered under",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2025-11-28",
+      "circular_no": "RBI/DOR/2025-26/347",
+      "text": "Digital lending | NBFC\nthese Directions. However other loan products offered on Credit Cards which \nare not covered / envisaged under the aforesaid Master Direction shall be \ngoverned by the stipulations laid down under this Chapter on Digital Lending.. (2) DLG arrangements entered between an NBFC and their LSP conforming to \nthe instructions laid down in this Chapter shall neither be treated as “synthetic \nsecuritisation” as defined under the Reserve Bank of India (Non-Banking \nFinancial Companies – Securitisation Transactions) Directions, 2025, nor \nattract the provisions of ‘loan participation’ as defined under the Reserve Bank \nof India (Non-Banking Financial Companies – Transfer and Distribution of \nCredit Risk) Directions, 2025.",
+      "char_length": 744,
+      "word_count": 108,
+      "verified_from": "2026-07-15",
+      "entity": "NBFC",
+      "source_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/347MD5CC21D3597C04354B67A42A1A4CB439C.PDF",
+      "source_sha256": "0b5f49f8de6cc832e17de1298fd705764c907b819d9e2db97b4af3b909b5ccb7",
+      "chunk_id": 618,
+      "chunk_index": 53,
+      "similarity": 0.7697286009788513,
+      "score": 0.7830953107540555,
+      "dense_rank": 10,
+      "bm25_rank": 10,
+      "dense_similarity": 0.7697286009788513,
+      "bm25_score": 0.8031453754168615,
+      "rrf_score": 0.02857142857142857,
+      "blended_score": 0.7830953107540555,
+      "reranker_score": 0.7446082898994345
+    }
+  ],
+  "retrieval_attempts": 1,
+  "token_count": 1740,
+  "latency_seconds": 62.52078140003141
+}

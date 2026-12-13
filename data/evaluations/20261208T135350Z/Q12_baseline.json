@@ -1,0 +1,163 @@
+{
+  "id": "Q12",
+  "mode": "baseline",
+  "query": "Is the provision of a Key Fact Statement (KFS) mandatory prior to executing a digital lending contract?",
+  "category": "factual",
+  "is_answerable": true,
+  "answer": {
+    "query": "Is the provision of a Key Fact Statement (KFS) mandatory prior to executing a digital lending contract?",
+    "detected_language": "english",
+    "translated_query": "Is the provision of a Key Fact Statement (KFS) mandatory prior to executing a digital lending contract?",
+    "answer": "Yes, the provision of a Key Fact Statement (KFS) is mandatory prior to executing a digital lending contract. [rbi_digital_lending_guidelines_2022.pdf, Page 8, 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.]\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "Yes, the provision of a Key Fact Statement (KFS) is mandatory prior to executing a digital lending contract. [rbi_digital_lending_guidelines_2022.pdf, Page 8, 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.]",
+    "english_answer": "Yes, the provision of a Key Fact Statement (KFS) is mandatory prior to executing a digital lending contract. [rbi_digital_lending_guidelines_2022.pdf, Page 8, 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.]\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 8,
+        "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 8]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 5,
+        "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 5]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 2,
+        "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 2]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 8,
+        "section": "2. Key Fact Statement",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 8]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized | Status: superseded]\nformat for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 5 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the | Status: superseded]\nexecution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 2 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the | Status: superseded]\nexecution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | 2. Key Fact Statement | Status: superseded]\n5.2."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 8,
+      "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the execution of the contract in a standardized | Status: superseded]\nformat for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "char_length": 282,
+      "word_count": 45,
+      "chunk_id": 274,
+      "chunk_index": 146,
+      "similarity": 0.8407981395721436,
+      "score": 0.9044788837432861,
+      "dense_rank": 3,
+      "bm25_rank": 3,
+      "dense_similarity": 0.8407981395721436,
+      "bm25_score": 1.0,
+      "rrf_score": 0.031746031746031744,
+      "blended_score": 0.9044788837432861,
+      "reranker_score": 0.8771147459342314
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 5,
+      "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 5 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the | Status: superseded]\nexecution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "char_length": 282,
+      "word_count": 45,
+      "chunk_id": 210,
+      "chunk_index": 82,
+      "similarity": 0.8445221185684204,
+      "score": 0.9067132711410523,
+      "dense_rank": 1,
+      "bm25_rank": 2,
+      "dense_similarity": 0.8445221185684204,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03252247488101534,
+      "blended_score": 0.9067132711410523,
+      "reranker_score": 0.8727484020540912
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 2,
+      "section": "1. REs shall provide a Key Fact Statement (KFS) to the borrower before the",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 2 | 1. REs shall provide a Key Fact Statement (KFS) to the borrower before the | Status: superseded]\nexecution of the contract in a standardized format for all digital lending products. The format of KFS is provided in Annex-II . 5.2.",
+      "char_length": 282,
+      "word_count": 45,
+      "chunk_id": 149,
+      "chunk_index": 21,
+      "similarity": 0.8419402837753296,
+      "score": 0.9051641702651978,
+      "dense_rank": 2,
+      "bm25_rank": 1,
+      "dense_similarity": 0.8419402837753296,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03252247488101534,
+      "blended_score": 0.9051641702651978,
+      "reranker_score": 0.858376444106377
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 8,
+      "section": "2. Key Fact Statement",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | 2. Key Fact Statement | Status: superseded]\n5.2.",
+      "char_length": 100,
+      "word_count": 13,
+      "chunk_id": 273,
+      "chunk_index": 145,
+      "similarity": 0.7057499885559082,
+      "score": 0.6450665385608667,
+      "dense_rank": 7,
+      "bm25_rank": 19,
+      "dense_similarity": 0.7057499885559082,
+      "bm25_score": 0.5540413635683045,
+      "rrf_score": 0.027583600982429624,
+      "blended_score": 0.6450665385608667,
+      "reranker_score": 0.5138462017925485
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 37.88776339998003,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

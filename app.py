@@ -6,6 +6,7 @@ multilingual (Kannada/Hindi) query support, and evaluation analytics.
 """
 
 import os
+import hmac
 import json
 import re
 import numpy as np
@@ -21,6 +22,7 @@ from src.generation import (
     EXPLICIT_FALLBACK_PHRASE,
     SUPERSEDED_CATALOG
 )
+from src.agentic import get_agentic_workflow
 
 st.set_page_config(
     page_title="Loan Policy RAG Assistant | RBI Compliance",
@@ -157,6 +159,7 @@ with st.sidebar:
     top_k = st.slider("Context Chunks (top-k)", min_value=2, max_value=6, value=4)
     model_name = st.selectbox("Generator LLM", ["llama3:latest", "deepseek-r1:8b"], index=0)
     enable_reranker = st.toggle("Enable Trained ML Re-Ranker", value=True)
+    rag_mode = st.radio("Workflow mode", ["Baseline RAG", "Agentic RAG"], help="Agentic mode plans, verifies evidence, performs bounded corrective retrieval, and can pause for review.")
     
     is_ollama_online = check_ollama_status()
     if is_ollama_online:
@@ -222,7 +225,39 @@ with tab_chat:
     user_query = st.text_area("Enter your regulatory policy question:", value=initial_val, height=85)
     ask_button = st.button("Submit Query", type="primary")
 
-    if ask_button and user_query.strip():
+    if ask_button and user_query.strip() and rag_mode == "Agentic RAG":
+        with st.spinner("Planning, researching, and verifying regulatory evidence..."):
+            workflow_result = get_agentic_workflow().run(user_query.strip())
+        st.session_state["agentic_workflow_id"] = workflow_result["workflow_id"]
+        st.session_state["agentic_workflow_result"] = workflow_result
+
+    workflow_result = st.session_state.get("agentic_workflow_result")
+    if workflow_result and rag_mode == "Agentic RAG":
+        if workflow_result["status"] == "awaiting_human_review":
+            st.warning("Human review is required before this high-risk or ambiguous workflow can continue.")
+            reviewer_choice = st.selectbox("Authorized reviewer decision", ["approve", "reject", "research_more"])
+            reviewer_token = st.text_input("Reviewer token", type="password")
+            if st.button("Submit review decision"):
+                expected_token = os.getenv("REVIEWER_TOKEN")
+                if not expected_token or not hmac.compare_digest(reviewer_token.encode(), expected_token.encode()):
+                    st.error("Reviewer authorization failed or review is not configured.")
+                    st.stop()
+                workflow_result = get_agentic_workflow().resume(workflow_result["workflow_id"], {"decision": reviewer_choice})
+                st.session_state["agentic_workflow_result"] = workflow_result
+        if workflow_result["status"] == "completed":
+            agent_state = workflow_result
+            response = agent_state.get("final_response", {})
+            st.markdown("### Verified Agentic Response")
+            st.write(response.get("answer", EXPLICIT_FALLBACK_PHRASE))
+            st.caption(f"Workflow: `{workflow_result['workflow_id']}`")
+            with st.expander("Agent execution trace"):
+                st.json(agent_state.get("execution_metrics", {}))
+            with st.expander("Verified evidence"):
+                st.json(agent_state.get("verified_evidence", []))
+            if agent_state.get("regulatory_warnings"):
+                st.warning("One or more retrieved sources are superseded; verify applicability before operational use.")
+
+    if ask_button and user_query.strip() and rag_mode == "Baseline RAG":
         detected_lang = detect_language(user_query)
         effective_query = user_query
         

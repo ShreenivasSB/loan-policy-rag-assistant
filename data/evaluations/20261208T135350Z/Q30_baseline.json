@@ -1,0 +1,163 @@
+{
+  "id": "Q30",
+  "mode": "baseline",
+  "query": "What are the specific sub-targets for Priority Sector Lending (PSL) for foreign banks having fewer than 20 branches in India?",
+  "category": "unanswerable",
+  "is_answerable": false,
+  "answer": {
+    "query": "What are the specific sub-targets for Priority Sector Lending (PSL) for foreign banks having fewer than 20 branches in India?",
+    "detected_language": "english",
+    "translated_query": "What are the specific sub-targets for Priority Sector Lending (PSL) for foreign banks having fewer than 20 branches in India?",
+    "answer": "The requested information is not available in the provided policy documents.",
+    "raw_model_answer": "The requested information is not available in the provided policy documents.",
+    "english_answer": "The requested information is not available in the provided policy documents.",
+    "is_fallback": true,
+    "citations": [
+      {
+        "doc_name": "rbi_consumer_credit_risk_weights_2023.pdf",
+        "page_number": 2,
+        "section": "B. Bank credit to NBFCs",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_consumer_credit_risk_weights_2023.pdf, Page 2]"
+      },
+      {
+        "doc_name": "rbi_consumer_credit_risk_weights_2023.pdf",
+        "page_number": 1,
+        "section": "B. Bank credit to NBFCs In terms",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_consumer_credit_risk_weights_2023.pdf, Page 1]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 7,
+        "section": "1. All Commercial Banks,",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 7]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 7,
+        "section": "2. Primary (Urban) Co-operative Banks, State Co-operative Banks, District Central Co-operative Banks; and",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 7]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_consumer_credit_risk_weights_2023.pdf | Page 2 | B. Bank credit to NBFCs | Status: current]\nnal rating) in all cases where the extant risk weight as per external rating of NBFCs is below 100%. For\nthis purpose, loans to HFCs, and loans to NBFCs which are eligible for classification as priority sector in terms of the extant\ninstructions shall be excluded.",
+      "[rbi_consumer_credit_risk_weights_2023.pdf | Page 1 | B. Bank credit to NBFCs In terms | Status: current]\nnal rating) in all cases where the extant risk weight as per external rating of NBFCs is below 100%. For this purpose,\nloans to HFCs, and loans to NBFCs which are eligible for classification as priority sector in terms of the extant instructions\nshall be excluded.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 7 | 1. All Commercial Banks, | Status: superseded]\n1.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 7 | 2. Primary (Urban) Co-operative Banks, State Co-operative Banks, District Central Co-operative Banks; and | Status: superseded]\n1."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_consumer_credit_risk_weights_2023.pdf",
+      "page_number": 2,
+      "section": "B. Bank credit to NBFCs",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2023-11-16",
+      "circular_no": "RBI/2023-24/85 DOR.STR.REC.57/21.06.001/2023-24",
+      "text": "[rbi_consumer_credit_risk_weights_2023.pdf | Page 2 | B. Bank credit to NBFCs | Status: current]\nnal rating) in all cases where the extant risk weight as per external rating of NBFCs is below 100%. For\nthis purpose, loans to HFCs, and loans to NBFCs which are eligible for classification as priority sector in terms of the extant\ninstructions shall be excluded.",
+      "char_length": 361,
+      "word_count": 59,
+      "chunk_id": 22,
+      "chunk_index": 22,
+      "similarity": 0.7183108925819397,
+      "score": 0.7733967045449632,
+      "dense_rank": 1,
+      "bm25_rank": 3,
+      "dense_similarity": 0.7183108925819397,
+      "bm25_score": 0.8560254224894984,
+      "rrf_score": 0.032266458495966696,
+      "blended_score": 0.7733967045449632,
+      "reranker_score": 0.49924563059408666
+    },
+    {
+      "doc_name": "rbi_consumer_credit_risk_weights_2023.pdf",
+      "page_number": 1,
+      "section": "B. Bank credit to NBFCs In terms",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2023-11-16",
+      "circular_no": "RBI/2023-24/85 DOR.STR.REC.57/21.06.001/2023-24",
+      "text": "[rbi_consumer_credit_risk_weights_2023.pdf | Page 1 | B. Bank credit to NBFCs In terms | Status: current]\nnal rating) in all cases where the extant risk weight as per external rating of NBFCs is below 100%. For this purpose,\nloans to HFCs, and loans to NBFCs which are eligible for classification as priority sector in terms of the extant instructions\nshall be excluded.",
+      "char_length": 370,
+      "word_count": 61,
+      "chunk_id": 7,
+      "chunk_index": 7,
+      "similarity": 0.7150959968566895,
+      "score": 0.773031502011069,
+      "dense_rank": 2,
+      "bm25_rank": 2,
+      "dense_similarity": 0.7150959968566895,
+      "bm25_score": 0.8599347597426383,
+      "rrf_score": 0.03225806451612903,
+      "blended_score": 0.773031502011069,
+      "reranker_score": 0.47970805504766223
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 7,
+      "section": "1. All Commercial Banks,",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 7 | 1. All Commercial Banks, | Status: superseded]\n1.",
+      "char_length": 101,
+      "word_count": 13,
+      "chunk_id": 258,
+      "chunk_index": 130,
+      "similarity": 0.6916950941085815,
+      "score": 0.4150170564651489,
+      "dense_rank": 4,
+      "bm25_rank": 999,
+      "dense_similarity": 0.6916950941085815,
+      "bm25_score": 0.0,
+      "rrf_score": 0.016569287063267234,
+      "blended_score": 0.4150170564651489,
+      "reranker_score": 0.37418677792088473
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 7,
+      "section": "2. Primary (Urban) Co-operative Banks, State Co-operative Banks, District Central Co-operative Banks; and",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 7 | 2. Primary (Urban) Co-operative Banks, State Co-operative Banks, District Central Co-operative Banks; and | Status: superseded]\n1.",
+      "char_length": 182,
+      "word_count": 22,
+      "chunk_id": 259,
+      "chunk_index": 131,
+      "similarity": 0.6911611557006836,
+      "score": 0.41469669342041016,
+      "dense_rank": 5,
+      "bm25_rank": 999,
+      "dense_similarity": 0.6911611557006836,
+      "bm25_score": 0.0,
+      "rrf_score": 0.01632890244788262,
+      "blended_score": 0.41469669342041016,
+      "reranker_score": 0.35539127565159917
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 26.798371299984865,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

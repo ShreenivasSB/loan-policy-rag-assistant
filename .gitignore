@@ -16,6 +16,7 @@ __pycache__/
 *.pem
 *.key
 credentials.json
+.streamlit/secrets.toml
 
 # Virtual environments
 env/
@@ -35,3 +36,7 @@ Thumbs.db
 
 # Scratch and exploratory scripts
 scratch_*.py
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+data/evaluations/**/*.tmp

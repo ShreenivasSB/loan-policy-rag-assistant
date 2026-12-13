@@ -307,7 +307,8 @@ def generate_grounded_answer(
     try:
         resp = requests.post(OLLAMA_GEN_URL, json=payload, timeout=120)
         resp.raise_for_status()
-        raw_answer = resp.json().get("response", "").strip()
+        completion = resp.json()
+        raw_answer = completion.get("response", "").strip()
     except Exception as e:
         raise RuntimeError(f"Ollama generation failed for {model}: {e}")
 
@@ -360,6 +361,10 @@ def generate_grounded_answer(
         "translated_query": effective_query,
         "answer": final_answer,
         "raw_model_answer": raw_answer,
+        "generation_tokens": (
+            completion["prompt_eval_count"] + completion["eval_count"]
+            if "prompt_eval_count" in completion and "eval_count" in completion else None
+        ),
         "english_answer": english_answer,
         "is_fallback": is_fallback,
         "citations": citations,

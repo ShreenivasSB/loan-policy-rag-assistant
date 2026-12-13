@@ -1,0 +1,163 @@
+{
+  "id": "Q15",
+  "mode": "baseline",
+  "query": "How do grievance escalation timelines compare between the Digital Lending Guidelines and the Fair Practices Code?",
+  "category": "multi_hop",
+  "is_answerable": true,
+  "answer": {
+    "query": "How do grievance escalation timelines compare between the Digital Lending Guidelines and the Fair Practices Code?",
+    "detected_language": "english",
+    "translated_query": "How do grievance escalation timelines compare between the Digital Lending Guidelines and the Fair Practices Code?",
+    "answer": "The requested information is not available in the provided policy documents.",
+    "raw_model_answer": "The requested information is not available in the provided policy documents.",
+    "english_answer": "The requested information is not available in the provided policy documents.",
+    "is_fallback": true,
+    "citations": [
+      {
+        "doc_name": "rbi_fair_practices_code_lenders.pdf",
+        "page_number": 6,
+        "section": "Regulatory Framework / Clause",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_fair_practices_code_lenders.pdf, Page 6]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 9,
+        "section": "6. Grievance Redressal",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 9]"
+      },
+      {
+        "doc_name": "rbi_fair_practices_code_lenders.pdf",
+        "page_number": 9,
+        "section": "Regulatory Framework / Clause",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_fair_practices_code_lenders.pdf, Page 9]"
+      },
+      {
+        "doc_name": "rbi_fair_practices_code_lenders.pdf",
+        "page_number": 5,
+        "section": "Regulatory Framework / Clause",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_fair_practices_code_lenders.pdf, Page 5]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_fair_practices_code_lenders.pdf | Page 6 | Regulatory Framework / Clause | Status: current]\ny, \ntogether with details of the grievance redressal officer and of the Regional Office \nof the RBI. (vii) Language and mode of communicating Fair Practice Code \nFair Practices Code (which should preferably in the vernacular language or a \nlanguage as understood by the borrower) based on the guidelines outlined \nhereinabove should be put in place by all NBFCs with the approval of their Boards \nwithin one month from the date of issue of this circular.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 9 | 6. Grievance Redressal | Status: superseded]\n6.",
+      "[rbi_fair_practices_code_lenders.pdf | Page 9 | Regulatory Framework / Clause | Status: current]\n(e) The effective rate of interest charged and the grievance redressal system set \nup by the NBFC-MFI should be prominently displayed in all its offices and in the \nliterature issued by it (in vernacular language) and on its website, \n(f) A declaration that the MFI will be accountable for preventing inappropriate staff \nbehaviour and timely grievance redressal shall be made in the loan agreement \nand also in the FPC displayed in its office/branch premises, \n(g) The KYC Guidelines of RBI shall be complied with.",
+      "[rbi_fair_practices_code_lenders.pdf | Page 5 | Regulatory Framework / Clause | Status: current]\nof lending institutions' functionaries \nare heard and disposed of at least at the next higher level. The Board of Directors \nshould also provide for periodical review of the compliance of the Fair Practices \nCode and the functioning of the grievances redressal mechanism at various levels \nof management. A consolidated report of such reviews may be submitted to the \nBoard at regular intervals, as may be prescribed by it. 2 Inserted vide DNBS(PD).CC. No. 399/03.10.42 /2014-15 dated July 14, 2014"
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_fair_practices_code_lenders.pdf",
+      "page_number": 6,
+      "section": "Regulatory Framework / Clause",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2015-07-01",
+      "circular_no": "RBI/2015-16/16 DNBR (PD) CC.No.054/03.10.119/2015-16",
+      "text": "[rbi_fair_practices_code_lenders.pdf | Page 6 | Regulatory Framework / Clause | Status: current]\ny, \ntogether with details of the grievance redressal officer and of the Regional Office \nof the RBI. (vii) Language and mode of communicating Fair Practice Code \nFair Practices Code (which should preferably in the vernacular language or a \nlanguage as understood by the borrower) based on the guidelines outlined \nhereinabove should be put in place by all NBFCs with the approval of their Boards \nwithin one month from the date of issue of this circular.",
+      "char_length": 551,
+      "word_count": 87,
+      "chunk_id": 343,
+      "chunk_index": 23,
+      "similarity": 0.7143834829330444,
+      "score": 0.8286300897598267,
+      "dense_rank": 2,
+      "bm25_rank": 1,
+      "dense_similarity": 0.7143834829330444,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03252247488101534,
+      "blended_score": 0.8286300897598267,
+      "reranker_score": 0.49546975761292855
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 9,
+      "section": "6. Grievance Redressal",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 9 | 6. Grievance Redressal | Status: superseded]\n6.",
+      "char_length": 99,
+      "word_count": 12,
+      "chunk_id": 283,
+      "chunk_index": 155,
+      "similarity": 0.7194863557815552,
+      "score": 0.4316918134689331,
+      "dense_rank": 1,
+      "bm25_rank": 999,
+      "dense_similarity": 0.7194863557815552,
+      "bm25_score": 0.0,
+      "rrf_score": 0.017337729686218054,
+      "blended_score": 0.4316918134689331,
+      "reranker_score": 0.4790122585379583
+    },
+    {
+      "doc_name": "rbi_fair_practices_code_lenders.pdf",
+      "page_number": 9,
+      "section": "Regulatory Framework / Clause",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2015-07-01",
+      "circular_no": "RBI/2015-16/16 DNBR (PD) CC.No.054/03.10.119/2015-16",
+      "text": "[rbi_fair_practices_code_lenders.pdf | Page 9 | Regulatory Framework / Clause | Status: current]\n(e) The effective rate of interest charged and the grievance redressal system set \nup by the NBFC-MFI should be prominently displayed in all its offices and in the \nliterature issued by it (in vernacular language) and on its website, \n(f) A declaration that the MFI will be accountable for preventing inappropriate staff \nbehaviour and timely grievance redressal shall be made in the loan agreement \nand also in the FPC displayed in its office/branch premises, \n(g) The KYC Guidelines of RBI shall be complied with.",
+      "char_length": 612,
+      "word_count": 96,
+      "chunk_id": 355,
+      "chunk_index": 35,
+      "similarity": 0.6967483758926392,
+      "score": 0.7688388583586973,
+      "dense_rank": 8,
+      "bm25_rank": 4,
+      "dense_similarity": 0.6967483758926392,
+      "bm25_score": 0.8769745820577843,
+      "rrf_score": 0.030330882352941176,
+      "blended_score": 0.7688388583586973,
+      "reranker_score": 0.4263173163336662
+    },
+    {
+      "doc_name": "rbi_fair_practices_code_lenders.pdf",
+      "page_number": 5,
+      "section": "Regulatory Framework / Clause",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2015-07-01",
+      "circular_no": "RBI/2015-16/16 DNBR (PD) CC.No.054/03.10.119/2015-16",
+      "text": "[rbi_fair_practices_code_lenders.pdf | Page 5 | Regulatory Framework / Clause | Status: current]\nof lending institutions' functionaries \nare heard and disposed of at least at the next higher level. The Board of Directors \nshould also provide for periodical review of the compliance of the Fair Practices \nCode and the functioning of the grievances redressal mechanism at various levels \nof management. A consolidated report of such reviews may be submitted to the \nBoard at regular intervals, as may be prescribed by it. 2 Inserted vide DNBS(PD).CC. No. 399/03.10.42 /2014-15 dated July 14, 2014",
+      "char_length": 595,
+      "word_count": 91,
+      "chunk_id": 339,
+      "chunk_index": 19,
+      "similarity": 0.7066062688827515,
+      "score": 0.7303359626194497,
+      "dense_rank": 4,
+      "bm25_rank": 14,
+      "dense_similarity": 0.7066062688827515,
+      "bm25_score": 0.7659305032244971,
+      "rrf_score": 0.029138513513513514,
+      "blended_score": 0.7303359626194497,
+      "reranker_score": 0.4157482690986499
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 56.27733219997026,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}
