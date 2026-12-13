@@ -1,0 +1,23 @@
+{
+  "method": "Manual comparison with benchmark facts and cited retrieved passages. Correctness is strict all-facts coverage for the benchmark's corpus, not a determination of current law. Citation accuracy assesses whether attached claims are supported by the recorded cited chunks. Refusals have no citation denominator.",
+  "judgments": {
+    "Q01_baseline": {"answer_correctness": 1, "citation_accuracy": 1, "note": "Page 6 supports the 5% cap in the superseded source. The application flags supersession."},
+    "Q01_agentic": {"answer_correctness": 0, "citation_accuracy": null, "note": "Refused. The available DLG source is superseded and no eligible replacement was retrieved."},
+    "Q02_baseline": {"answer_correctness": 1, "citation_accuracy": 0, "note": "Covers both expected prohibitions, but the cited page 4 chunk does not explicitly establish that the penalty must be a separate penal charge."},
+    "Q02_agentic": {"answer_correctness": 0, "citation_accuracy": 1, "note": "Cited page 6 supports the stated capitalization prohibition. The answer omits the separate prohibition on adding penal interest to the rate."},
+    "Q03_baseline": {"answer_correctness": 1, "citation_accuracy": 1, "note": "The cited consumer-credit clause contains both weights and the 25 percentage-point increase."},
+    "Q03_agentic": {"answer_correctness": 0, "citation_accuracy": null, "note": "Refused after evidence was deemed sufficient. The saved output does not distinguish a model refusal from a failed final claim check."},
+    "Q04_baseline": {"answer_correctness": 1, "citation_accuracy": 1, "note": "The cited superseded passage supplies both the three-day minimum and seven-day tenor condition. The application flags supersession."},
+    "Q04_agentic": {"answer_correctness": 0, "citation_accuracy": null, "note": "Refused because the eligible evidence did not cover the cooling-off rule from the superseded source."},
+    "Q05_baseline": {"answer_correctness": 1, "citation_accuracy": 1, "note": "The cited page and section prefix identify the historical restrictions on the listed resources."},
+    "Q05_agentic": {"answer_correctness": 0, "citation_accuracy": null, "note": "Refused with no eligible evidence after filtering superseded material."},
+    "Q06_baseline": {"answer_correctness": 1, "citation_accuracy": 1, "note": "All three forms appear in the cited section and page of the superseded DLG source."},
+    "Q06_agentic": {"answer_correctness": 0, "citation_accuracy": null, "note": "Refused with no eligible evidence after filtering superseded material."},
+    "Q07_baseline": {"answer_correctness": 0, "citation_accuracy": 1, "note": "The cited passage supports the 120-day maximum. The answer omits the borrower-payment qualification required by the strict benchmark label."},
+    "Q07_agentic": {"answer_correctness": 0, "citation_accuracy": null, "note": "Refused with no eligible current evidence for the invocation timeline."},
+    "Q08_baseline": {"answer_correctness": 0, "citation_accuracy": 0, "note": "The citation exists and the text is accurate for bank credit to NBFCs. It does not support the answer about consumer retail exposures asked for here."},
+    "Q08_agentic": {"answer_correctness": 0, "citation_accuracy": null, "note": "Corrective retrieval surfaced chunk 18 containing the expected exclusions, but the verifier accepted no clauses and the workflow refused after the retry budget."},
+    "Q09_baseline": {"answer_correctness": 1, "citation_accuracy": 1, "note": "The cited page 10 paragraph supports the comparative limit for non-business individual borrowers."},
+    "Q09_agentic": {"answer_correctness": 1, "citation_accuracy": 1, "note": "The answer matches baseline and is supported by verified chunk 505."}
+  }
+}

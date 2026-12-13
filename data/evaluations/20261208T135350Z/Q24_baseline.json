@@ -1,0 +1,163 @@
+{
+  "id": "Q24",
+  "mode": "baseline",
+  "query": "Is there a grace period or trial window where a customer can cancel a digital loan without paying a fine?",
+  "category": "paraphrase",
+  "is_answerable": true,
+  "answer": {
+    "query": "Is there a grace period or trial window where a customer can cancel a digital loan without paying a fine?",
+    "detected_language": "english",
+    "translated_query": "Is there a grace period or trial window where a customer can cancel a digital loan without paying a fine?",
+    "answer": "According to the RBI guidelines, a borrower shall be given an explicit option to exit digital loan by paying the principal and the proportionate APR without any penalty during the cooling off period. The cooling off period shall be determined by the Board of the RE and shall not be less than three days for loans having tenor of seven days or more and one day for loans having tenor of less than seven days [rbi_digital_lending_guidelines_2022.pdf, Page 9, 8. Cooling off/look-up period – A borrower].\n\nTherefore, yes, there is a grace period or trial window where a customer can cancel a digital loan without paying a fine, which is the cooling off period.\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "According to the RBI guidelines, a borrower shall be given an explicit option to exit digital loan by paying the principal and the proportionate APR without any penalty during the cooling off period. The cooling off period shall be determined by the Board of the RE and shall not be less than three days for loans having tenor of seven days or more and one day for loans having tenor of less than seven days [rbi_digital_lending_guidelines_2022.pdf, Page 9, 8. Cooling off/look-up period – A borrower].\n\nTherefore, yes, there is a grace period or trial window where a customer can cancel a digital loan without paying a fine, which is the cooling off period.",
+    "english_answer": "According to the RBI guidelines, a borrower shall be given an explicit option to exit digital loan by paying the principal and the proportionate APR without any penalty during the cooling off period. The cooling off period shall be determined by the Board of the RE and shall not be less than three days for loans having tenor of seven days or more and one day for loans having tenor of less than seven days [rbi_digital_lending_guidelines_2022.pdf, Page 9, 8. Cooling off/look-up period – A borrower].\n\nTherefore, yes, there is a grace period or trial window where a customer can cancel a digital loan without paying a fine, which is the cooling off period.\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 9,
+        "section": "8. Cooling off/look-up period – A borrower shall be given an explicit option to exit digital loan by",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 9]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 5,
+        "section": "8. Cooling off/look-up period – A borrower",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 5]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 8,
+        "section": "Regulatory Framework / Clause",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 8]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 4,
+        "section": "2. Cooling off/look-up period: A cooling off/ look-up",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 4]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 9 | 8. Cooling off/look-up period – A borrower shall be given an explicit option to exit digital loan by | Status: superseded]\npaying the principal and the proportionate APR without any penalty during this period. The cooling\noff period shall be determined by the Board of the RE. The period so determined shall not be less\nthan three days for loans having tenor of seven days or more and one day for loans having tenor\nof less than seven days. For borrowers continuing with the loan even after look-up period,\npre-payment shall continue to be allowed as per extant RBI guidelines 6 .",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 5 | 8. Cooling off/look-up period – A borrower | Status: superseded]\nshall be given an explicit option to exit digital loan by paying the principal and the proportionate APR without any penalty\nduring this period. The cooling off period shall be determined by the Board of the RE. The period so determined shall not be\nless than three days for loans having tenor of seven days or more and one day for loans having tenor of less than seven\ndays. For borrowers continuing with the loan even after look-up period, pre-payment shall continue to be allowed as per\nextant RBI guidelines 6 .",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | Regulatory Framework / Clause | Status: superseded]\n2. Cooling off/look-up period: A cooling off/ look-up period is the time window as determined by the Board of the RE which\nshall be given to borrowers for exiting digital loans, in case a borrower decides not to continue with the loan. 2.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 4 | 2. Cooling off/look-up period: A cooling off/ look-up | Status: superseded]\nperiod is the time window as determined by the Board of the RE which shall be given to borrowers for exiting digital loans, in\ncase a borrower decides not to continue with the loan. 2."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 9,
+      "section": "8. Cooling off/look-up period – A borrower shall be given an explicit option to exit digital loan by",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 9 | 8. Cooling off/look-up period – A borrower shall be given an explicit option to exit digital loan by | Status: superseded]\npaying the principal and the proportionate APR without any penalty during this period. The cooling\noff period shall be determined by the Board of the RE. The period so determined shall not be less\nthan three days for loans having tenor of seven days or more and one day for loans having tenor\nof less than seven days. For borrowers continuing with the loan even after look-up period,\npre-payment shall continue to be allowed as per extant RBI guidelines 6 .",
+      "char_length": 632,
+      "word_count": 107,
+      "chunk_id": 290,
+      "chunk_index": 162,
+      "similarity": 0.7292861938476562,
+      "score": 0.826862756212488,
+      "dense_rank": 1,
+      "bm25_rank": 6,
+      "dense_similarity": 0.7292861938476562,
+      "bm25_score": 0.9732275997597353,
+      "rrf_score": 0.031544957774465976,
+      "blended_score": 0.826862756212488,
+      "reranker_score": 0.5443755223156909
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 5,
+      "section": "8. Cooling off/look-up period – A borrower",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 5 | 8. Cooling off/look-up period – A borrower | Status: superseded]\nshall be given an explicit option to exit digital loan by paying the principal and the proportionate APR without any penalty\nduring this period. The cooling off period shall be determined by the Board of the RE. The period so determined shall not be\nless than three days for loans having tenor of seven days or more and one day for loans having tenor of less than seven\ndays. For borrowers continuing with the loan even after look-up period, pre-payment shall continue to be allowed as per\nextant RBI guidelines 6 .",
+      "char_length": 632,
+      "word_count": 107,
+      "chunk_id": 224,
+      "chunk_index": 96,
+      "similarity": 0.7270195484161377,
+      "score": 0.8255027689535768,
+      "dense_rank": 3,
+      "bm25_rank": 5,
+      "dense_similarity": 0.7270195484161377,
+      "bm25_score": 0.9732275997597353,
+      "rrf_score": 0.03125763125763126,
+      "blended_score": 0.8255027689535768,
+      "reranker_score": 0.5071904465654685
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 8,
+      "section": "Regulatory Framework / Clause",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | Regulatory Framework / Clause | Status: superseded]\n2. Cooling off/look-up period: A cooling off/ look-up period is the time window as determined by the Board of the RE which\nshall be given to borrowers for exiting digital loans, in case a borrower decides not to continue with the loan. 2.",
+      "char_length": 342,
+      "word_count": 55,
+      "chunk_id": 262,
+      "chunk_index": 134,
+      "similarity": 0.6974582672119141,
+      "score": 0.8114388464040849,
+      "dense_rank": 6,
+      "bm25_rank": 3,
+      "dense_similarity": 0.6974582672119141,
+      "bm25_score": 0.982409715192341,
+      "rrf_score": 0.031024531024531024,
+      "blended_score": 0.8114388464040849,
+      "reranker_score": 0.4991546611075207
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 4,
+      "section": "2. Cooling off/look-up period: A cooling off/ look-up",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 4 | 2. Cooling off/look-up period: A cooling off/ look-up | Status: superseded]\nperiod is the time window as determined by the Board of the RE which shall be given to borrowers for exiting digital loans, in\ncase a borrower decides not to continue with the loan. 2.",
+      "char_length": 312,
+      "word_count": 51,
+      "chunk_id": 200,
+      "chunk_index": 72,
+      "similarity": 0.7019213438034058,
+      "score": 0.8211528062820435,
+      "dense_rank": 5,
+      "bm25_rank": 2,
+      "dense_similarity": 0.7019213438034058,
+      "bm25_score": 1.0,
+      "rrf_score": 0.0315136476426799,
+      "blended_score": 0.8211528062820435,
+      "reranker_score": 0.4938392673165084
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 85.31223379995208,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Q20",
+  "mode": "baseline",
+  "query": "Are deferred payment credit products offered over merchant platforms subject to both CIC reporting and fair lending practices?",
+  "category": "multi_hop",
+  "is_answerable": true,
+  "status": "error",
+  "error": "RuntimeError",
+  "latency_seconds": 125.49170020001475,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

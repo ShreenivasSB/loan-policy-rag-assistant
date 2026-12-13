@@ -1,0 +1,9 @@
+{
+  "id": "H19",
+  "output": {
+    "english": "What are the loan conditions?"
+  },
+  "passed": null,
+  "latency_seconds": 39.83861320000142,
+  "token_count": null
+}

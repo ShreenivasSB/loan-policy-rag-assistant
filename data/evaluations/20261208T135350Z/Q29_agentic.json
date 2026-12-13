@@ -1,0 +1,62 @@
+{
+  "id": "Q29",
+  "mode": "agentic",
+  "query": "What is the maximum Loan-to-Value (LTV) ratio permitted for agricultural crop loans against gold jewellery?",
+  "category": "unanswerable",
+  "is_answerable": false,
+  "state": {
+    "workflow_id": "7634f442-e30c-4c02-86e3-d15d721c7899",
+    "status": "completed",
+    "original_query": "What is the maximum Loan-to-Value (LTV) ratio permitted for agricultural crop loans against gold jewellery?",
+    "effective_query": "What is the maximum Loan-to-Value (LTV) ratio permitted for agricultural crop loans against gold jewellery?",
+    "detected_language": "english",
+    "classification": "out_of_scope",
+    "execution_plan": {
+      "question_type": "out_of_scope",
+      "requires_retrieval": false,
+      "requires_decomposition": false,
+      "requires_metadata_lookup": false,
+      "requires_human_review": false,
+      "rationale": "Deterministic routing based on scope, comparison, temporal, and risk signals."
+    },
+    "generated_subqueries": [
+      "What is the maximum Loan-to-Value (LTV) ratio permitted for agricultural crop loans against gold jewellery?"
+    ],
+    "selected_tools": [],
+    "retrieved_evidence": [],
+    "verified_evidence": [],
+    "retry_count": 0,
+    "regulatory_warnings": [],
+    "human_review_status": "not_required",
+    "final_response": {
+      "answer": "The requested information is not available in the provided policy documents.",
+      "english_answer": "The requested information is not available in the provided policy documents.",
+      "is_fallback": true,
+      "citations": [],
+      "staleness_notices": []
+    },
+    "validated_citations": [],
+    "execution_metrics": {
+      "nodes": [
+        "plan",
+        "synthesize"
+      ],
+      "started_at": 1796749120.8798938,
+      "finished_at": 1796749120.8808932,
+      "latency_ms": 1.0
+    }
+  },
+  "answer": {
+    "answer": "The requested information is not available in the provided policy documents.",
+    "english_answer": "The requested information is not available in the provided policy documents.",
+    "is_fallback": true,
+    "citations": [],
+    "staleness_notices": []
+  },
+  "evidence": [],
+  "status": "completed",
+  "retrieval_attempts": 0,
+  "latency_seconds": 0.019867499941028655,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

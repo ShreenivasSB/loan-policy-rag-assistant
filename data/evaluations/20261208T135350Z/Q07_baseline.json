@@ -1,0 +1,163 @@
+{
+  "id": "Q07",
+  "mode": "baseline",
+  "query": "What is the maximum timeline for a Regulated Entity to invoke a DLG guarantee following a borrower default?",
+  "category": "factual",
+  "is_answerable": true,
+  "answer": {
+    "query": "What is the maximum timeline for a Regulated Entity to invoke a DLG guarantee following a borrower default?",
+    "detected_language": "english",
+    "translated_query": "What is the maximum timeline for a Regulated Entity to invoke a DLG guarantee following a borrower default?",
+    "answer": "The maximum timeline for a Regulated Entity to invoke a DLG guarantee following a borrower default is 120 days [rbi_default_loss_guarantee_dlg_2023.pdf, Page 2, 9. Invocation of DLG: The RE shall ].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "The maximum timeline for a Regulated Entity to invoke a DLG guarantee following a borrower default is 120 days [rbi_default_loss_guarantee_dlg_2023.pdf, Page 2, 9. Invocation of DLG: The RE shall ].",
+    "english_answer": "The maximum timeline for a Regulated Entity to invoke a DLG guarantee following a borrower default is 120 days [rbi_default_loss_guarantee_dlg_2023.pdf, Page 2, 9. Invocation of DLG: The RE shall ].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 6,
+        "section": "9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days,",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 6]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 3,
+        "section": "9. Invocation of DLG: The RE shall invoke DLG within a",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 3]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 2,
+        "section": "9. Invocation of DLG: The RE shall invoke DLG within a",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 2]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 2,
+        "section": "Regulatory Framework / Clause",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 2]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 6 | 9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days, | Status: superseded]\nunless made good by the borrower before that.",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 9. Invocation of DLG: The RE shall invoke DLG within a | Status: superseded]\nmaximum overdue period of 120 days, unless made good by the borrower before that.",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 2 | 9. Invocation of DLG: The RE shall invoke DLG within a | Status: superseded]\nmaximum overdue period of 120 days, unless made good by the borrower before that.",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 2 | Regulatory Framework / Clause | Status: superseded]\nin which DLG cover is to be maintained with the RE Timeline for DLG invocation Disclosure requirements as under"
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 6,
+      "section": "9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days,",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 6 | 9. Invocation of DLG: The RE shall invoke DLG within a maximum overdue period of 120 days, | Status: superseded]\nunless made good by the borrower before that.",
+      "char_length": 210,
+      "word_count": 33,
+      "chunk_id": 113,
+      "chunk_index": 81,
+      "similarity": 0.8091291189193726,
+      "score": 0.8854774713516236,
+      "dense_rank": 3,
+      "bm25_rank": 3,
+      "dense_similarity": 0.8091291189193726,
+      "bm25_score": 1.0,
+      "rrf_score": 0.031746031746031744,
+      "blended_score": 0.8854774713516236,
+      "reranker_score": 0.8250951895427275
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 3,
+      "section": "9. Invocation of DLG: The RE shall invoke DLG within a",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 9. Invocation of DLG: The RE shall invoke DLG within a | Status: superseded]\nmaximum overdue period of 120 days, unless made good by the borrower before that.",
+      "char_length": 210,
+      "word_count": 33,
+      "chunk_id": 82,
+      "chunk_index": 50,
+      "similarity": 0.8102959394454956,
+      "score": 0.8861775636672974,
+      "dense_rank": 2,
+      "bm25_rank": 2,
+      "dense_similarity": 0.8102959394454956,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03225806451612903,
+      "blended_score": 0.8861775636672974,
+      "reranker_score": 0.8141805623640316
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 2,
+      "section": "9. Invocation of DLG: The RE shall invoke DLG within a",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 2 | 9. Invocation of DLG: The RE shall invoke DLG within a | Status: superseded]\nmaximum overdue period of 120 days, unless made good by the borrower before that.",
+      "char_length": 210,
+      "word_count": 33,
+      "chunk_id": 51,
+      "chunk_index": 19,
+      "similarity": 0.8103917837142944,
+      "score": 0.8862350702285766,
+      "dense_rank": 1,
+      "bm25_rank": 1,
+      "dense_similarity": 0.8103917837142944,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03278688524590164,
+      "blended_score": 0.8862350702285766,
+      "reranker_score": 0.8098289881650365
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 2,
+      "section": "Regulatory Framework / Clause",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 2 | Regulatory Framework / Clause | Status: superseded]\nin which DLG cover is to be maintained with the RE Timeline for DLG invocation Disclosure requirements as under",
+      "char_length": 215,
+      "word_count": 31,
+      "chunk_id": 45,
+      "chunk_index": 13,
+      "similarity": 0.7613367438316345,
+      "score": 0.7526685653415912,
+      "dense_rank": 13,
+      "bm25_rank": 9,
+      "dense_similarity": 0.7613367438316345,
+      "bm25_score": 0.7396662976065262,
+      "rrf_score": 0.02819138376017471,
+      "blended_score": 0.7526685653415912,
+      "reranker_score": 0.6519351871949659
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 61.882538600009866,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

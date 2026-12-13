@@ -1,0 +1,163 @@
+{
+  "id": "Q23",
+  "mode": "baseline",
+  "query": "How much default protection or loan loss guarantee can a fintech give to an NBFC partner?",
+  "category": "paraphrase",
+  "is_answerable": true,
+  "answer": {
+    "query": "How much default protection or loan loss guarantee can a fintech give to an NBFC partner?",
+    "detected_language": "english",
+    "translated_query": "How much default protection or loan loss guarantee can a fintech give to an NBFC partner?",
+    "answer": "Under the RBI regulatory framework, the total Default Loss Guarantee (DLG/FLDG) cover on any outstanding digital lending portfolio shall not exceed five per cent (5%) of that loan portfolio [rbi_default_loss_guarantee_dlg_2023.pdf, Page 2, 6. Cap on DLG].\n\nNote: The requested information is solely based on the provided context and does not exceed the 5% cap on default loss guarantee.\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "Under the RBI regulatory framework, the total Default Loss Guarantee (DLG/FLDG) cover on any outstanding digital lending portfolio shall not exceed five per cent (5%) of that loan portfolio [rbi_default_loss_guarantee_dlg_2023.pdf, Page 2, 6. Cap on DLG].\n\nNote: The requested information is solely based on the provided context and does not exceed the 5% cap on default loss guarantee.",
+    "english_answer": "Under the RBI regulatory framework, the total Default Loss Guarantee (DLG/FLDG) cover on any outstanding digital lending portfolio shall not exceed five per cent (5%) of that loan portfolio [rbi_default_loss_guarantee_dlg_2023.pdf, Page 2, 6. Cap on DLG].\n\nNote: The requested information is solely based on the provided context and does not exceed the 5% cap on default loss guarantee.\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 4,
+        "section": "2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 4]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 3,
+        "section": "1. Default Loss Guarantee (DLG): A",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 3]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 3,
+        "section": "2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 3]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 3,
+        "section": "Regulatory Framework / Clause",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 3]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 4 | 2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or | Status: superseded]\nbetween two REs involving default loss guarantee (DLG), commonly known as FLDG, has since\nbeen examined by the Bank and it has been decided to permit such arrangements subject to the\nguidelines laid down in the Annex to this circular. DLG arrangements conforming to these\nguidelines shall not be treated as ‘synthetic securitisation’ 1 and/or shall also not attract the\nprovisions of ‘loan participation’ 2 .",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 1. Default Loss Guarantee (DLG): A | Status: superseded]\ncontractual arrangement, called by whatever name, between the Regulated Entity (RE) and an entity meeting the criteria\nlaid down at para 3 of these guidelines, under which the latter guarantees to compensate the RE, loss due to default up to a\ncertain percentage of the loan portfolio 2 of the RE, specified upfront. Any other implicit guarantee of similar nature linked to\nthe performance of the loan portfolio of the RE and specified upfront, shall also be covered under the definition of DLG. 2.",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two | Status: superseded]\nREs involving default loss guarantee (DLG), commonly known as FLDG, has since been examined by the Bank and it has\nbeen decided to permit such arrangements subject to the guidelines laid down in the Annex to this circular. DLG\narrangements conforming to these guidelines shall not be treated as ‘synthetic securitisation’ 1 and/or shall also not attract\nthe provisions of ‘loan participation’ 2 .",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | Regulatory Framework / Clause | Status: superseded]\nFinancial Companies (including Housing Finance Companies) Madam/ Dear Sir, Guidelines on Default Loss Guarantee\n(DLG) in Digital Lending A reference is invited to Para (3.4.3.1) of Section C of Annex-II to the RBI Press Release\n“Recommendations of the Working group on Digital Lending – Implementation” dated August 10, 2022 in terms of which it\nwas stated that the recommendation pertaining to First Loss Default Guarantee (FLDG) was under examination with the\nReserve Bank."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 4,
+      "section": "2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 4 | 2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or | Status: superseded]\nbetween two REs involving default loss guarantee (DLG), commonly known as FLDG, has since\nbeen examined by the Bank and it has been decided to permit such arrangements subject to the\nguidelines laid down in the Annex to this circular. DLG arrangements conforming to these\nguidelines shall not be treated as ‘synthetic securitisation’ 1 and/or shall also not attract the\nprovisions of ‘loan participation’ 2 .",
+      "char_length": 571,
+      "word_count": 86,
+      "chunk_id": 96,
+      "chunk_index": 64,
+      "similarity": 0.6805810928344727,
+      "score": 0.7125878957808841,
+      "dense_rank": 16,
+      "bm25_rank": 15,
+      "dense_similarity": 0.6805810928344727,
+      "bm25_score": 0.7605981002005012,
+      "rrf_score": 0.02649122807017544,
+      "blended_score": 0.7125878957808841,
+      "reranker_score": 0.3324884417244842
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 3,
+      "section": "1. Default Loss Guarantee (DLG): A",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 1. Default Loss Guarantee (DLG): A | Status: superseded]\ncontractual arrangement, called by whatever name, between the Regulated Entity (RE) and an entity meeting the criteria\nlaid down at para 3 of these guidelines, under which the latter guarantees to compensate the RE, loss due to default up to a\ncertain percentage of the loan portfolio 2 of the RE, specified upfront. Any other implicit guarantee of similar nature linked to\nthe performance of the loan portfolio of the RE and specified upfront, shall also be covered under the definition of DLG. 2.",
+      "char_length": 607,
+      "word_count": 98,
+      "chunk_id": 73,
+      "chunk_index": 41,
+      "similarity": 0.6788840293884277,
+      "score": 0.7649846651905718,
+      "dense_rank": 17,
+      "bm25_rank": 5,
+      "dense_similarity": 0.6788840293884277,
+      "bm25_score": 0.8941356188937879,
+      "rrf_score": 0.028371628371628373,
+      "blended_score": 0.7649846651905718,
+      "reranker_score": 0.33242889040305595
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 3,
+      "section": "2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 2. Arrangements between Regulated Entities (REs) and Lending Service Providers (LSPs) or between two | Status: superseded]\nREs involving default loss guarantee (DLG), commonly known as FLDG, has since been examined by the Bank and it has\nbeen decided to permit such arrangements subject to the guidelines laid down in the Annex to this circular. DLG\narrangements conforming to these guidelines shall not be treated as ‘synthetic securitisation’ 1 and/or shall also not attract\nthe provisions of ‘loan participation’ 2 .",
+      "char_length": 571,
+      "word_count": 86,
+      "chunk_id": 66,
+      "chunk_index": 34,
+      "similarity": 0.6809378862380981,
+      "score": 0.7128019718230594,
+      "dense_rank": 15,
+      "bm25_rank": 14,
+      "dense_similarity": 0.6809378862380981,
+      "bm25_score": 0.7605981002005012,
+      "rrf_score": 0.02684684684684685,
+      "blended_score": 0.7128019718230594,
+      "reranker_score": 0.326953810671523
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 3,
+      "section": "Regulatory Framework / Clause",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | Regulatory Framework / Clause | Status: superseded]\nFinancial Companies (including Housing Finance Companies) Madam/ Dear Sir, Guidelines on Default Loss Guarantee\n(DLG) in Digital Lending A reference is invited to Para (3.4.3.1) of Section C of Annex-II to the RBI Press Release\n“Recommendations of the Working group on Digital Lending – Implementation” dated August 10, 2022 in terms of which it\nwas stated that the recommendation pertaining to First Loss Default Guarantee (FLDG) was under examination with the\nReserve Bank.",
+      "char_length": 579,
+      "word_count": 85,
+      "chunk_id": 65,
+      "chunk_index": 33,
+      "similarity": 0.6826823353767395,
+      "score": 0.7012801112209992,
+      "dense_rank": 11,
+      "bm25_rank": 17,
+      "dense_similarity": 0.6826823353767395,
+      "bm25_score": 0.7291767749873889,
+      "rrf_score": 0.027071520029266508,
+      "blended_score": 0.7012801112209992,
+      "reranker_score": 0.32604260581990957
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 53.555842100060545,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

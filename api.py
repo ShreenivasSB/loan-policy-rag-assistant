@@ -10,10 +10,11 @@ Features:
 """
 
 import os
+import hmac
 import requests
 from contextlib import asynccontextmanager
-from typing import List, Dict, Any, Optional
-from fastapi import FastAPI, HTTPException, Query as FastAPIQuery, status
+from typing import List, Dict, Any, Optional, Literal
+from fastapi import FastAPI, HTTPException, Header, Query as FastAPIQuery, status
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
@@ -27,6 +28,7 @@ from src.generation import (
     LLM_MODEL,
     SUPERSEDED_CATALOG
 )
+from src.agentic import get_agentic_workflow
 
 # ---------------------------------------------------------------------------
 # Pydantic Schemas for Input Validation & Data Contracts
@@ -95,6 +97,13 @@ class DocumentItem(BaseModel):
     year: int
     status: str
     superseded_by: Optional[str] = None
+
+class AgenticQueryRequest(QueryRequest):
+    workflow_id: Optional[str] = Field(default=None, max_length=100)
+
+class HumanReviewRequest(BaseModel):
+    decision: Literal["approve", "reject", "research_more"]
+    comment: str = Field(default="", max_length=1000)
 
 # ---------------------------------------------------------------------------
 # Lifespan Management (Singleton Pipeline Loading)
@@ -165,6 +174,9 @@ def root_info():
         "health_check": "/health",
         "endpoints": {
             "POST /query": "Submit a regulatory question for grounded synthesis with citations",
+            "POST /agentic/query": "Start a LangGraph agentic regulatory workflow",
+            "GET /agentic/workflows/{workflow_id}": "Read persisted workflow status and trace",
+            "POST /agentic/workflows/{workflow_id}/review": "Submit authorized human-review decision",
             "GET /health": "Verify operational readiness of the pipeline and inference engine",
             "GET /documents": "List cataloged RBI circulars with regulatory lifecycle status"
         }
@@ -274,6 +286,37 @@ def query_policy(request: QueryRequest):
         staleness_notices=staleness_notices,
         retrieval_count=len(final_context)
     )
+
+@app.post("/agentic/query", tags=["Agentic RAG"])
+def agentic_query(request: AgenticQueryRequest):
+    """Starts the stateful LangGraph workflow; ambiguous/high-risk questions pause for review."""
+    try:
+        return get_agentic_workflow().run(request.query.strip(), request.workflow_id)
+    except Exception as exc:
+        raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail="Agentic workflow is unavailable; verify local dependencies and checkpoint storage.") from exc
+
+@app.get("/agentic/workflows/{workflow_id}", tags=["Agentic RAG"])
+def agentic_workflow_status(workflow_id: str):
+    try:
+        result = get_agentic_workflow().status(workflow_id)
+    except Exception as exc:
+        raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail="Workflow store is unavailable.") from exc
+    if result["status"] == "not_found":
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Workflow not found.")
+    return result
+
+@app.post("/agentic/workflows/{workflow_id}/review", tags=["Agentic RAG"])
+def submit_human_review(workflow_id: str, review: HumanReviewRequest, x_reviewer_token: Optional[str] = Header(default=None)):
+    """Resumes an interrupted workflow. A reviewer token must be configured in the environment."""
+    expected_token = os.getenv("REVIEWER_TOKEN")
+    if not expected_token:
+        raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail="Human review is not configured.")
+    if not x_reviewer_token or not hmac.compare_digest(x_reviewer_token.encode(), expected_token.encode()):
+        raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Reviewer authorization failed.")
+    try:
+        return get_agentic_workflow().resume(workflow_id, review.model_dump())
+    except Exception as exc:
+        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail="Workflow could not be resumed.") from exc
 
 @app.get("/documents", response_model=List[DocumentItem], tags=["Documents"])
 def list_regulatory_documents():

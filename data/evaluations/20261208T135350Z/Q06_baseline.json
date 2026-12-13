@@ -1,0 +1,163 @@
+{
+  "id": "Q06",
+  "mode": "baseline",
+  "query": "What forms of Default Loss Guarantee (DLG) are acceptable under the RBI guidelines?",
+  "category": "factual",
+  "is_answerable": true,
+  "answer": {
+    "query": "What forms of Default Loss Guarantee (DLG) are acceptable under the RBI guidelines?",
+    "detected_language": "english",
+    "translated_query": "What forms of Default Loss Guarantee (DLG) are acceptable under the RBI guidelines?",
+    "answer": "Under the RBI guidelines, the RE shall accept Default Loss Guarantee (DLG) only in one or more of the following forms:\n\n* Cash deposited with the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DLG]\n* Fixed Deposits maintained with a Scheduled Commercial Bank with a lien marked in favour of the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DLG]\n* Bank Guarantee in favour of the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DLG]\n\nNote: The above answer is based solely on the provided context and does not extrapolate beyond the provided text.\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "Under the RBI guidelines, the RE shall accept Default Loss Guarantee (DLG) only in one or more of the following forms:\n\n* Cash deposited with the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DLG]\n* Fixed Deposits maintained with a Scheduled Commercial Bank with a lien marked in favour of the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DLG]\n* Bank Guarantee in favour of the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DLG]\n\nNote: The above answer is based solely on the provided context and does not extrapolate beyond the provided text.",
+    "english_answer": "Under the RBI guidelines, the RE shall accept Default Loss Guarantee (DLG) only in one or more of the following forms:\n\n* Cash deposited with the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DLG]\n* Fixed Deposits maintained with a Scheduled Commercial Bank with a lien marked in favour of the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DLG]\n* Bank Guarantee in favour of the RE [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 5. Forms of DLG: RE shall accept DLG]\n\nNote: The above answer is based solely on the provided context and does not extrapolate beyond the provided text.\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 6,
+        "section": "5. Forms of DLG: RE shall accept DLG only in one or more of the following forms:",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 6]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 3,
+        "section": "5. Forms of DLG: RE shall accept DLG only in one or more of the following forms: Cash deposited with",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 3]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 2,
+        "section": "5. Forms of DLG: RE shall accept DLG only in one or more of the following forms: Cash deposited with",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 2]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 4,
+        "section": "14. Exceptions Guarantees covered under the following",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 4]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 6 | 5. Forms of DLG: RE shall accept DLG only in one or more of the following forms: | Status: superseded]\nCash deposited with the RE\nFixed Deposits maintained with a Scheduled Commercial Bank with a lien marked in favour of the RE\nBank Guarantee in favour of the RE",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 5. Forms of DLG: RE shall accept DLG only in one or more of the following forms: Cash deposited with | Status: superseded]\nthe RE Fixed Deposits maintained with a Scheduled Commercial Bank with a lien marked in favour of the RE Bank\nGuarantee in favour of the RE",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 2 | 5. Forms of DLG: RE shall accept DLG only in one or more of the following forms: Cash deposited with | Status: superseded]\nthe RE Fixed Deposits maintained with a Scheduled Commercial Bank with a lien marked in favour of the RE Bank\nGuarantee in favour of the RE",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 4 | 14. Exceptions Guarantees covered under the following | Status: superseded]\nschemes/ entities shall not be covered within the definition of DLG: 14."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 6,
+      "section": "5. Forms of DLG: RE shall accept DLG only in one or more of the following forms:",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 6 | 5. Forms of DLG: RE shall accept DLG only in one or more of the following forms: | Status: superseded]\nCash deposited with the RE\nFixed Deposits maintained with a Scheduled Commercial Bank with a lien marked in favour of the RE\nBank Guarantee in favour of the RE",
+      "char_length": 314,
+      "word_count": 54,
+      "chunk_id": 109,
+      "chunk_index": 77,
+      "similarity": 0.8756327629089355,
+      "score": 0.9253796577453614,
+      "dense_rank": 13,
+      "bm25_rank": 3,
+      "dense_similarity": 0.8756327629089355,
+      "bm25_score": 1.0,
+      "rrf_score": 0.029571646010002173,
+      "blended_score": 0.9253796577453614,
+      "reranker_score": 0.9120544744460886
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 3,
+      "section": "5. Forms of DLG: RE shall accept DLG only in one or more of the following forms: Cash deposited with",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | 5. Forms of DLG: RE shall accept DLG only in one or more of the following forms: Cash deposited with | Status: superseded]\nthe RE Fixed Deposits maintained with a Scheduled Commercial Bank with a lien marked in favour of the RE Bank\nGuarantee in favour of the RE",
+      "char_length": 314,
+      "word_count": 54,
+      "chunk_id": 78,
+      "chunk_index": 46,
+      "similarity": 0.8806271553039551,
+      "score": 0.928376293182373,
+      "dense_rank": 6,
+      "bm25_rank": 2,
+      "dense_similarity": 0.8806271553039551,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03128054740957967,
+      "blended_score": 0.928376293182373,
+      "reranker_score": 0.9101886283244252
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 2,
+      "section": "5. Forms of DLG: RE shall accept DLG only in one or more of the following forms: Cash deposited with",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 2 | 5. Forms of DLG: RE shall accept DLG only in one or more of the following forms: Cash deposited with | Status: superseded]\nthe RE Fixed Deposits maintained with a Scheduled Commercial Bank with a lien marked in favour of the RE Bank\nGuarantee in favour of the RE",
+      "char_length": 314,
+      "word_count": 54,
+      "chunk_id": 47,
+      "chunk_index": 15,
+      "similarity": 0.8800899982452393,
+      "score": 0.9280539989471436,
+      "dense_rank": 7,
+      "bm25_rank": 1,
+      "dense_similarity": 0.8800899982452393,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03131881575727918,
+      "blended_score": 0.9280539989471436,
+      "reranker_score": 0.9071253799517786
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 4,
+      "section": "14. Exceptions Guarantees covered under the following",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 4 | 14. Exceptions Guarantees covered under the following | Status: superseded]\nschemes/ entities shall not be covered within the definition of DLG: 14.",
+      "char_length": 200,
+      "word_count": 27,
+      "chunk_id": 89,
+      "chunk_index": 57,
+      "similarity": 0.8769931793212891,
+      "score": 0.8338650510631442,
+      "dense_rank": 10,
+      "bm25_rank": 8,
+      "dense_similarity": 0.8769931793212891,
+      "bm25_score": 0.7691728586759269,
+      "rrf_score": 0.028991596638655463,
+      "blended_score": 0.8338650510631442,
+      "reranker_score": 0.9050683198312479
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 49.10337179992348,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

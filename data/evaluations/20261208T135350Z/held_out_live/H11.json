@@ -1,0 +1,14 @@
+{
+  "id": "H11",
+  "output": {
+    "relevant_ids": [],
+    "sufficient": false,
+    "contradictions": [],
+    "missing_information": [
+      "limit for Product A"
+    ]
+  },
+  "passed": true,
+  "latency_seconds": 70.08623600006104,
+  "token_count": 201
+}

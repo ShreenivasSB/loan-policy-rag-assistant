@@ -1,0 +1,163 @@
+{
+  "id": "Q28",
+  "mode": "baseline",
+  "query": "Are lenders required to give borrowers a written document itemizing all loan charges and APR upfront?",
+  "category": "paraphrase",
+  "is_answerable": true,
+  "answer": {
+    "query": "Are lenders required to give borrowers a written document itemizing all loan charges and APR upfront?",
+    "detected_language": "english",
+    "translated_query": "Are lenders required to give borrowers a written document itemizing all loan charges and APR upfront?",
+    "answer": "According to the RBI guidelines, lenders are required to disclose the all-inclusive cost of digital loans for the borrower upfront, which shall be a part of the Key Fact Statement [rbi_digital_lending_guidelines_2022.pdf, Page 5, 1. Annual Percentage Rate (APR) - A]. This disclosure shall include the Annual Percentage Rate (APR) as the effective annualised rate charged to the borrower of a digital loan [rbi_digital_lending_guidelines_2022.pdf, Page 8, 1. Annual Percentage Rate (APR): AP].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "According to the RBI guidelines, lenders are required to disclose the all-inclusive cost of digital loans for the borrower upfront, which shall be a part of the Key Fact Statement [rbi_digital_lending_guidelines_2022.pdf, Page 5, 1. Annual Percentage Rate (APR) - A]. This disclosure shall include the Annual Percentage Rate (APR) as the effective annualised rate charged to the borrower of a digital loan [rbi_digital_lending_guidelines_2022.pdf, Page 8, 1. Annual Percentage Rate (APR): AP].",
+    "english_answer": "According to the RBI guidelines, lenders are required to disclose the all-inclusive cost of digital loans for the borrower upfront, which shall be a part of the Key Fact Statement [rbi_digital_lending_guidelines_2022.pdf, Page 5, 1. Annual Percentage Rate (APR) - A]. This disclosure shall include the Annual Percentage Rate (APR) as the effective annualised rate charged to the borrower of a digital loan [rbi_digital_lending_guidelines_2022.pdf, Page 8, 1. Annual Percentage Rate (APR): AP].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 5,
+        "section": "1. Annual Percentage Rate (APR) - APR as",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 5]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 2,
+        "section": "1. Annual Percentage Rate (APR) - APR as",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 2]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 8,
+        "section": "1. Annual Percentage Rate (APR): APR is the effective annualised rate charged to the borrower of a digital loan. APR",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 8]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 8,
+        "section": "Regulatory Framework / Clause",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 8]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 5 | 1. Annual Percentage Rate (APR) - APR as | Status: superseded]\nall-inclusive cost of digital loans for the borrower shall be disclosed upfront by REs and shall also be a part of the Key Fact\nStatement. 5.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 2 | 1. Annual Percentage Rate (APR) - APR as | Status: superseded]\nall-inclusive cost of digital loans for the borrower shall be disclosed upfront by REs and shall also be a part of the Key Fact\nStatement. 5.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | 1. Annual Percentage Rate (APR): APR is the effective annualised rate charged to the borrower of a digital loan. APR | Status: superseded]\nshall be based on an all-inclusive cost and margin including cost of funds, credit cost and operating cost, processing fee,\nverification charges, maintenance charges, etc., and exclude contingent charges like penal charges, late payment charges,\netc. 2.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | Regulatory Framework / Clause | Status: superseded]\n1. Annual Percentage Rate (APR) - APR as all-inclusive cost of digital loans for the borrower shall be disclosed upfront by\nREs and shall also be a part of the Key Fact Statement. 5."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 5,
+      "section": "1. Annual Percentage Rate (APR) - APR as",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 5 | 1. Annual Percentage Rate (APR) - APR as | Status: superseded]\nall-inclusive cost of digital loans for the borrower shall be disclosed upfront by REs and shall also be a part of the Key Fact\nStatement. 5.",
+      "char_length": 256,
+      "word_count": 42,
+      "chunk_id": 209,
+      "chunk_index": 81,
+      "similarity": 0.7560278177261353,
+      "score": 0.8536166906356811,
+      "dense_rank": 1,
+      "bm25_rank": 2,
+      "dense_similarity": 0.7560278177261353,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03252247488101534,
+      "blended_score": 0.8536166906356811,
+      "reranker_score": 0.6845039320571488
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 2,
+      "section": "1. Annual Percentage Rate (APR) - APR as",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 2 | 1. Annual Percentage Rate (APR) - APR as | Status: superseded]\nall-inclusive cost of digital loans for the borrower shall be disclosed upfront by REs and shall also be a part of the Key Fact\nStatement. 5.",
+      "char_length": 256,
+      "word_count": 42,
+      "chunk_id": 148,
+      "chunk_index": 20,
+      "similarity": 0.7545993328094482,
+      "score": 0.852759599685669,
+      "dense_rank": 2,
+      "bm25_rank": 1,
+      "dense_similarity": 0.7545993328094482,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03252247488101534,
+      "blended_score": 0.852759599685669,
+      "reranker_score": 0.6606623340274324
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 8,
+      "section": "1. Annual Percentage Rate (APR): APR is the effective annualised rate charged to the borrower of a digital loan. APR",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | 1. Annual Percentage Rate (APR): APR is the effective annualised rate charged to the borrower of a digital loan. APR | Status: superseded]\nshall be based on an all-inclusive cost and margin including cost of funds, credit cost and operating cost, processing fee,\nverification charges, maintenance charges, etc., and exclude contingent charges like penal charges, late payment charges,\netc. 2.",
+      "char_length": 444,
+      "word_count": 65,
+      "chunk_id": 261,
+      "chunk_index": 133,
+      "similarity": 0.7544865608215332,
+      "score": 0.8169932561454709,
+      "dense_rank": 3,
+      "bm25_rank": 7,
+      "dense_similarity": 0.7544865608215332,
+      "bm25_score": 0.9107532991313774,
+      "rrf_score": 0.030798389007344232,
+      "blended_score": 0.8169932561454709,
+      "reranker_score": 0.6490376696862273
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 8,
+      "section": "Regulatory Framework / Clause",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 8 | Regulatory Framework / Clause | Status: superseded]\n1. Annual Percentage Rate (APR) - APR as all-inclusive cost of digital loans for the borrower shall be disclosed upfront by\nREs and shall also be a part of the Key Fact Statement. 5.",
+      "char_length": 286,
+      "word_count": 46,
+      "chunk_id": 272,
+      "chunk_index": 144,
+      "similarity": 0.7301105260848999,
+      "score": 0.8301103736623385,
+      "dense_rank": 11,
+      "bm25_rank": 4,
+      "dense_similarity": 0.7301105260848999,
+      "bm25_score": 0.9801101450284965,
+      "rrf_score": 0.029709507042253523,
+      "blended_score": 0.8301103736623385,
+      "reranker_score": 0.6176957291849928
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 68.2581627999898,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

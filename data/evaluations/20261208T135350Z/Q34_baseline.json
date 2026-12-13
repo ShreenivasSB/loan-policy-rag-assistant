@@ -1,0 +1,169 @@
+{
+  "id": "Q34",
+  "mode": "baseline",
+  "query": "What is the minimum Liquidity Coverage Ratio (LCR) requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees?",
+  "category": "unanswerable",
+  "is_answerable": false,
+  "answer": {
+    "query": "What is the minimum Liquidity Coverage Ratio (LCR) requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees?",
+    "detected_language": "english",
+    "translated_query": "What is the minimum Liquidity Coverage Ratio (LCR) requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees?",
+    "answer": "The minimum Liquidity Coverage Ratio (LCR) requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees is not available in the provided policy documents.\n\n(Note: I did not find any information on the minimum LCR requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees in the provided policy documents. The question cannot be answered completely and truthfully using only the provided context.)",
+    "raw_model_answer": "The minimum Liquidity Coverage Ratio (LCR) requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees is not available in the provided policy documents.\n\n(Note: I did not find any information on the minimum LCR requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees in the provided policy documents. The question cannot be answered completely and truthfully using only the provided context.)",
+    "english_answer": "The minimum Liquidity Coverage Ratio (LCR) requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees is not available in the provided policy documents.\n\n(Note: I did not find any information on the minimum LCR requirement for Tier 4 Primary Urban Co-operative Banks with deposits exceeding 10,000 crore rupees in the provided policy documents. The question cannot be answered completely and truthfully using only the provided context.)",
+    "is_fallback": true,
+    "citations": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 7,
+        "section": "2. Primary (Urban) Co-operative Banks, State Co-operative Banks, District Central Co-operative Banks; and",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 7]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 4,
+        "section": "2. Primary (Urban) Co-operative",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 4]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 5,
+        "section": "2. Primary (Urban) Co-operative Banks, State Co-operative Banks, Central Co-operative Banks; and",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 5]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 1,
+        "section": "2. Primary (Urban) Co-operative",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 1]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 7 | 2. Primary (Urban) Co-operative Banks, State Co-operative Banks, District Central Co-operative Banks; and | Status: superseded]\n1.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 4 | 2. Primary (Urban) Co-operative | Status: superseded]\nBanks, State Co-operative Banks, District Central Co-operative Banks; and 1.",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 5 | 2. Primary (Urban) Co-operative Banks, State Co-operative Banks, Central Co-operative Banks; and | Status: superseded]\n1.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 1 | 2. Primary (Urban) Co-operative | Status: superseded]\nBanks, State Co-operative Banks, District Central Co-operative Banks; and 1."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 7,
+      "section": "2. Primary (Urban) Co-operative Banks, State Co-operative Banks, District Central Co-operative Banks; and",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 7 | 2. Primary (Urban) Co-operative Banks, State Co-operative Banks, District Central Co-operative Banks; and | Status: superseded]\n1.",
+      "char_length": 182,
+      "word_count": 22,
+      "chunk_id": 259,
+      "chunk_index": 131,
+      "similarity": 0.6997341513633728,
+      "score": 0.7926663522258904,
+      "dense_rank": 2,
+      "bm25_rank": 4,
+      "dense_similarity": 0.6997341513633728,
+      "bm25_score": 0.9320646535196669,
+      "rrf_score": 0.031754032258064516,
+      "blended_score": 0.7926663522258904,
+      "reranker_score": 0.5277902385760674
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 4,
+      "section": "2. Primary (Urban) Co-operative",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 4 | 2. Primary (Urban) Co-operative | Status: superseded]\nBanks, State Co-operative Banks, District Central Co-operative Banks; and 1.",
+      "char_length": 182,
+      "word_count": 22,
+      "chunk_id": 197,
+      "chunk_index": 69,
+      "similarity": 0.7014968395233154,
+      "score": 0.8208981037139893,
+      "dense_rank": 1,
+      "bm25_rank": 1,
+      "dense_similarity": 0.7014968395233154,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03278688524590164,
+      "blended_score": 0.8208981037139893,
+      "reranker_score": 0.5221230025426572
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 5,
+      "section": "2. Primary (Urban) Co-operative Banks, State Co-operative Banks, Central Co-operative Banks; and",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 5 | 2. Primary (Urban) Co-operative Banks, State Co-operative Banks, Central Co-operative Banks; and | Status: superseded]\n1.",
+      "char_length": 173,
+      "word_count": 21,
+      "chunk_id": 102,
+      "chunk_index": 70,
+      "similarity": 0.6973011493682861,
+      "score": 0.7912065510288384,
+      "dense_rank": 4,
+      "bm25_rank": 2,
+      "dense_similarity": 0.6973011493682861,
+      "bm25_score": 0.9320646535196669,
+      "rrf_score": 0.031754032258064516,
+      "blended_score": 0.7912065510288384,
+      "reranker_score": 0.5069112220866115
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 1,
+      "section": "2. Primary (Urban) Co-operative",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 1 | 2. Primary (Urban) Co-operative | Status: superseded]\nBanks, State Co-operative Banks, District Central Co-operative Banks; and 1.",
+      "char_length": 182,
+      "word_count": 22,
+      "chunk_id": 136,
+      "chunk_index": 8,
+      "similarity": 0.6988687515258789,
+      "score": 0.7921471123233941,
+      "dense_rank": 3,
+      "bm25_rank": 3,
+      "dense_similarity": 0.6988687515258789,
+      "bm25_score": 0.9320646535196669,
+      "rrf_score": 0.031746031746031744,
+      "blended_score": 0.7921471123233941,
+      "reranker_score": 0.4802878091067363
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 61.703615300008096,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

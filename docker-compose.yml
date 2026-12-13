@@ -18,12 +18,16 @@ services:
       context: .
       dockerfile: Dockerfile
     container_name: loan-policy-api
+    volumes:
+      - agent-checkpoints:/app/checkpoints
     ports:
       - "8000:8000"
     environment:
       - OLLAMA_BASE_URL=http://host.docker.internal:11434
       - LLM_MODEL=llama3:latest
       - EMBEDDING_MODEL=nomic-embed-text
+      - AGENT_CHECKPOINT_PATH=/app/checkpoints/workflows.sqlite
+      - REVIEWER_TOKEN=${REVIEWER_TOKEN:-}
     extra_hosts:
       - "host.docker.internal:host-gateway"
     restart: unless-stopped
@@ -35,13 +39,26 @@ services:
       context: .
       dockerfile: Dockerfile
     container_name: loan-policy-ui
+    volumes:
+      - agent-checkpoints:/app/checkpoints
     ports:
       - "8501:8501"
     environment:
       - OLLAMA_BASE_URL=http://host.docker.internal:11434
       - LLM_MODEL=llama3:latest
       - EMBEDDING_MODEL=nomic-embed-text
+      - AGENT_CHECKPOINT_PATH=/app/checkpoints/workflows.sqlite
+      - REVIEWER_TOKEN=${REVIEWER_TOKEN:-}
     extra_hosts:
       - "host.docker.internal:host-gateway"
     restart: unless-stopped
     command: ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      start_period: 40s
+      retries: 3
+
+volumes:
+  agent-checkpoints:

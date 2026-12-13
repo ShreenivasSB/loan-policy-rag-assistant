@@ -1,0 +1,131 @@
+{
+  "verified_on": "2026-12-08",
+  "purpose": "Official RBI source inventory for the separate expanded-corpus experiment. The running v1 benchmark does not read this file.",
+  "snapshot_directory": "docs/rbi_source_snapshots",
+  "withdrawal_date_null_meaning": "The exact circular number was not found in the official withdrawal register checked on verified_on. This is not a guarantee against amendments or later withdrawal.",
+  "predecessor_withdrawal_dates_in_checked_notices": {
+    "RBI/2022-23/111": "2025-05-08",
+    "RBI/2023-24/41": "2025-05-08",
+    "RBI/2025-26/36": "2025-11-28",
+    "DOR.STR.REC.57/21.06.001/2023-24": "2025-11-28",
+    "DoR.MCS.REC.28/01.01.001/2023-24": "2025-11-28",
+    "DNBR.(PD).CC.No.054/03.10.119/2015-16": "2025-11-28"
+  },
+  "original_corpus_sha256": "d11d3446629f7a68d0446122c273d14ff5ca699da3ae6ad7f225450942d2edb9",
+  "withdrawal_notice": {
+    "id": "RBI/2025-26/100",
+    "date": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13170&Mode=0",
+    "annex_url": "https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx",
+    "verified_register_entries": [
+      "DOR.STR.REC.19/21.07.001/2025-26",
+      "DOR.STR.REC.57/21.06.001/2023-24",
+      "DoR.MCS.REC.28/01.01.001/2023-24",
+      "DNBR.(PD).CC.No.054/03.10.119/2015-16"
+    ]
+  },
+  "historical_transition": {
+    "id": "RBI/2025-26/36",
+    "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12848",
+    "issued": "2025-05-08",
+    "default_effective": "2025-05-08",
+    "effective_exceptions": {"6": "2025-11-01", "17": "2025-06-15"},
+    "withdrawn": "2025-11-28",
+    "repealed_at_issuance": ["RBI/2022-23/111", "RBI/2023-24/41"],
+    "authority": "Paragraphs 2 and 30 and Annex III. The November withdrawal register lists this direction."
+  },
+  "successor_candidates": [
+    {
+      "id": "RBI/DOR/2025-26/154",
+      "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13156",
+      "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/154MD.PDF",
+      "snapshot": "154md.pdf",
+      "sha256": "7af28442c871e05e7d144c5708fd6ccd2b736554b4705e8a50b47c5a645d4f45",
+      "entity": "commercial bank",
+      "applicability": "Commercial banks as defined in paragraph 3. Excludes small finance banks, payments banks and local area banks.",
+      "topic": "digital lending and DLG",
+      "issued": "2025-11-28",
+      "effective_date_default": "2025-11-28",
+      "withdrawal_date": null,
+      "version_displayed": "2026-10-01",
+      "locator": "Chapter III. Paragraph 2 gives immediate commencement unless indicated otherwise."
+    },
+    {
+      "id": "RBI/DOR/2025-26/347",
+      "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12957",
+      "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/347MD5CC21D3597C04354B67A42A1A4CB439C.PDF",
+      "snapshot": "347md5cc21d3597c04354b67a42a1a4cb439c.pdf",
+      "sha256": "0b5f49f8de6cc832e17de1298fd705764c907b819d9e2db97b4af3b909b5ccb7",
+      "entity": "NBFC",
+      "applicability": "NBFC classes listed in paragraph 3, including HFCs. Partial applicability and exclusions apply to selected classes and layers.",
+      "topic": "digital lending and DLG",
+      "issued": "2025-11-28",
+      "effective_date_default": "2025-11-28",
+      "withdrawal_date": null,
+      "version_displayed": "2026-07-15",
+      "locator": "Chapter III. Paragraphs 2 and 3 define commencement and entity applicability with exceptions."
+    },
+    {
+      "id": "RBI/DOR/2025-26/151",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13159",
+      "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/151MD.PDF",
+      "snapshot": "151md.pdf",
+      "sha256": "206b2dc8d970b002282f7e6e9b544bdb4bea76d25a1a69ae7d8a7051b0dbb548",
+      "entity": "commercial bank",
+      "applicability": "Commercial banks as defined in paragraph 3, with exposure-specific rules in the risk-weight provisions.",
+      "topic": "consumer credit and capital adequacy",
+      "issued": "2025-11-28",
+      "effective_date_default": "2025-11-28",
+      "withdrawal_date": null,
+      "version_displayed": "2026-10-07",
+      "locator": "Chapter IV, including paragraph 71. Paragraph 2 gives commencement upon issuance."
+    },
+    {
+      "id": "RBI/DOR/2025-26/345",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12959",
+      "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/345MDAB71EF5B2D534D7B92C654742BDF9A77.PDF",
+      "snapshot": "345mdab71ef5b2d534d7b92c654742bdf9a77.pdf",
+      "sha256": "2083b2cccd8f8ade565f9a6706ffe24323b69c1271481bd635c5ea7db237f450",
+      "entity": "NBFC",
+      "applicability": "NBFC classes and layers covered by paragraph 3. Some classes have only partial applicability and others are excluded.",
+      "topic": "consumer credit and capital adequacy",
+      "issued": "2025-11-28",
+      "effective_date_default": "2025-11-28",
+      "withdrawal_date": null,
+      "version_displayed": "2026-07-01",
+      "locator": "Chapter III consumer credit entries. Paragraphs 2 and 3 give commencement and layer-specific applicability."
+    },
+    {
+      "id": "RBI/2025-26/170",
+      "pdf_id": "RBI/DOR/2025-26/170",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140",
+      "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/170MD.PDF",
+      "snapshot": "170md.pdf",
+      "sha256": "7352c4e12185215788d22cbd53390ca86a13527fa74d5349590d8437aa4f01cb",
+      "entity": "commercial bank",
+      "applicability": "Commercial banks under paragraph 3. Individual provisions can specify different transaction coverage and dates.",
+      "topic": "responsible lending conduct and penal charges",
+      "issued": "2025-11-28",
+      "effective_date_default": "2025-11-28",
+      "withdrawal_date": null,
+      "version_displayed": "2026-10-01",
+      "locator": "Chapter VIII, including paragraph 351. Transaction applicability dates require clause-level checks."
+    },
+    {
+      "id": "RBI/DOR/2025-26/362",
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12942",
+      "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/362MD26CA543937BA439A97E1BCFC08CF5808.PDF",
+      "snapshot": "362md26ca543937ba439a97e1bcfc08cf5808.pdf",
+      "sha256": "783413a9bbc8e0090b88ed0d2bfe039d2c2b2e54c23851b8bdbd819fe4c6f111",
+      "entity": "NBFC",
+      "applicability": "NBFC classes covered by Chapter I, subject to scope by layer and provision. The general Fair Practices Code provisions apply to NBFCs with a customer interface.",
+      "topic": "fair practices, disclosures and penal charges",
+      "issued": "2025-11-28",
+      "effective_date_default": "2025-11-28",
+      "withdrawal_date": null,
+      "version_displayed": "2026-07-01",
+      "locator": "Chapter III A to C. Paragraph 2 gives effectiveness on issuance unless indicated otherwise."
+    }
+  ],
+  "coverage_limitations": "The inventory covers the commercial-bank and NBFC successors identified for the original topics. It is not a complete inventory for all regulated entity classes. Verify paragraph-level amendment and transaction applicability when acquiring snapshots. A page's consolidated update date is not the effective date of each provision."
+}

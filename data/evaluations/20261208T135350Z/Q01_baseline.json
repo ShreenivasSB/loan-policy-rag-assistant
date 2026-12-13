@@ -1,0 +1,163 @@
+{
+  "id": "Q01",
+  "mode": "baseline",
+  "query": "What is the maximum cap on Default Loss Guarantee (FLDG) in digital lending under RBI guidelines?",
+  "category": "factual",
+  "is_answerable": true,
+  "answer": {
+    "query": "What is the maximum cap on Default Loss Guarantee (FLDG) in digital lending under RBI guidelines?",
+    "detected_language": "english",
+    "translated_query": "What is the maximum cap on Default Loss Guarantee (FLDG) in digital lending under RBI guidelines?",
+    "answer": "Under the RBI regulatory framework, the total Default Loss Guarantee (DLG/FLDG) cover on any outstanding digital lending portfolio shall not exceed five per cent (5%) of that loan portfolio [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 6. Cap on DLG: RE shall ensure that].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "Under the RBI regulatory framework, the total Default Loss Guarantee (DLG/FLDG) cover on any outstanding digital lending portfolio shall not exceed five per cent (5%) of that loan portfolio [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 6. Cap on DLG: RE shall ensure that].",
+    "english_answer": "Under the RBI regulatory framework, the total Default Loss Guarantee (DLG/FLDG) cover on any outstanding digital lending portfolio shall not exceed five per cent (5%) of that loan portfolio [rbi_default_loss_guarantee_dlg_2023.pdf, Page 6, 6. Cap on DLG: RE shall ensure that].\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 3,
+        "section": "Para 9(e) of the Reserve Bank of India (Transfer of Loan Exposures) Directions, 2021",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 3]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 1,
+        "section": "Para 9(e) of the Reserve Bank of India (Transfer of Loan Exposures) Directions, 2021",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 1]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 3,
+        "section": "Regulatory Framework / Clause",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 3]"
+      },
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "page_number": 6,
+        "section": "6. Cap on DLG: RE shall ensure that total amount of DLG cover on any outstanding portfolio which",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_default_loss_guarantee_dlg_2023.pdf, Page 6]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | Para 9(e) of the Reserve Bank of India (Transfer of Loan Exposures) Directions, 2021 | Status: superseded]\ndated September 24, 2021 . Annex Guidelines on Default Loss Guarantee (DLG) in Digital Lending",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 1 | Para 9(e) of the Reserve Bank of India (Transfer of Loan Exposures) Directions, 2021 | Status: superseded]\ndated September 24, 2021 . Annex Guidelines on Default Loss Guarantee (DLG) in Digital Lending",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | Regulatory Framework / Clause | Status: superseded]\nFinancial Companies (including Housing Finance Companies) Madam/ Dear Sir, Guidelines on Default Loss Guarantee\n(DLG) in Digital Lending A reference is invited to Para (3.4.3.1) of Section C of Annex-II to the RBI Press Release\n“Recommendations of the Working group on Digital Lending – Implementation” dated August 10, 2022 in terms of which it\nwas stated that the recommendation pertaining to First Loss Default Guarantee (FLDG) was under examination with the\nReserve Bank.",
+      "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 6 | 6. Cap on DLG: RE shall ensure that total amount of DLG cover on any outstanding portfolio which | Status: superseded]\nis specified upfront shall not exceed five per cent of the amount of that loan portfolio. In case of\nimplicit guarantee arrangements, the DLG Provider shall not bear performance risk of more than\nthe equivalent amount of five per cent of the underlying loan portfolio."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 3,
+      "section": "Para 9(e) of the Reserve Bank of India (Transfer of Loan Exposures) Directions, 2021",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | Para 9(e) of the Reserve Bank of India (Transfer of Loan Exposures) Directions, 2021 | Status: superseded]\ndated September 24, 2021 . Annex Guidelines on Default Loss Guarantee (DLG) in Digital Lending",
+      "char_length": 253,
+      "word_count": 37,
+      "chunk_id": 70,
+      "chunk_index": 38,
+      "similarity": 0.84244304895401,
+      "score": 0.7673920444231155,
+      "dense_rank": 4,
+      "bm25_rank": 19,
+      "dense_similarity": 0.84244304895401,
+      "bm25_score": 0.6548155376267735,
+      "rrf_score": 0.028283227848101264,
+      "blended_score": 0.7673920444231155,
+      "reranker_score": 0.8382487234121737
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 1,
+      "section": "Para 9(e) of the Reserve Bank of India (Transfer of Loan Exposures) Directions, 2021",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 1 | Para 9(e) of the Reserve Bank of India (Transfer of Loan Exposures) Directions, 2021 | Status: superseded]\ndated September 24, 2021 . Annex Guidelines on Default Loss Guarantee (DLG) in Digital Lending",
+      "char_length": 253,
+      "word_count": 37,
+      "chunk_id": 38,
+      "chunk_index": 6,
+      "similarity": 0.842718243598938,
+      "score": 0.7675571612100722,
+      "dense_rank": 3,
+      "bm25_rank": 18,
+      "dense_similarity": 0.842718243598938,
+      "bm25_score": 0.6548155376267735,
+      "rrf_score": 0.028693528693528692,
+      "blended_score": 0.7675571612100722,
+      "reranker_score": 0.8305244653907141
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 3,
+      "section": "Regulatory Framework / Clause",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 3 | Regulatory Framework / Clause | Status: superseded]\nFinancial Companies (including Housing Finance Companies) Madam/ Dear Sir, Guidelines on Default Loss Guarantee\n(DLG) in Digital Lending A reference is invited to Para (3.4.3.1) of Section C of Annex-II to the RBI Press Release\n“Recommendations of the Working group on Digital Lending – Implementation” dated August 10, 2022 in terms of which it\nwas stated that the recommendation pertaining to First Loss Default Guarantee (FLDG) was under examination with the\nReserve Bank.",
+      "char_length": 579,
+      "word_count": 85,
+      "chunk_id": 65,
+      "chunk_index": 33,
+      "similarity": 0.8438885807991028,
+      "score": 0.9063331484794617,
+      "dense_rank": 2,
+      "bm25_rank": 1,
+      "dense_similarity": 0.8438885807991028,
+      "bm25_score": 1.0,
+      "rrf_score": 0.03252247488101534,
+      "blended_score": 0.9063331484794617,
+      "reranker_score": 0.830057319378449
+    },
+    {
+      "doc_name": "rbi_default_loss_guarantee_dlg_2023.pdf",
+      "page_number": 6,
+      "section": "6. Cap on DLG: RE shall ensure that total amount of DLG cover on any outstanding portfolio which",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2023-06-08",
+      "circular_no": "RBI/2023-24/41 DOR.CRE.REC.21/21.07.001/2023-24",
+      "text": "[rbi_default_loss_guarantee_dlg_2023.pdf | Page 6 | 6. Cap on DLG: RE shall ensure that total amount of DLG cover on any outstanding portfolio which | Status: superseded]\nis specified upfront shall not exceed five per cent of the amount of that loan portfolio. In case of\nimplicit guarantee arrangements, the DLG Provider shall not bear performance risk of more than\nthe equivalent amount of five per cent of the underlying loan portfolio.",
+      "char_length": 439,
+      "word_count": 71,
+      "chunk_id": 110,
+      "chunk_index": 78,
+      "similarity": 0.8274160027503967,
+      "score": 0.8220153178062224,
+      "dense_rank": 12,
+      "bm25_rank": 8,
+      "dense_similarity": 0.8274160027503967,
+      "bm25_score": 0.813914290389961,
+      "rrf_score": 0.028594771241830064,
+      "blended_score": 0.8220153178062224,
+      "reranker_score": 0.8124956702739754
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 69.16127340006642,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}

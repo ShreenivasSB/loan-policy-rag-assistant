@@ -1,0 +1,163 @@
+{
+  "id": "Q17",
+  "mode": "baseline",
+  "query": "How do the requirements on non-coercive recovery practices in Fair Practices Code align with LSP conduct under Digital Lending Guidelines?",
+  "category": "multi_hop",
+  "is_answerable": true,
+  "answer": {
+    "query": "How do the requirements on non-coercive recovery practices in Fair Practices Code align with LSP conduct under Digital Lending Guidelines?",
+    "detected_language": "english",
+    "translated_query": "How do the requirements on non-coercive recovery practices in Fair Practices Code align with LSP conduct under Digital Lending Guidelines?",
+    "answer": "The requirements on non-coercive recovery practices in Fair Practices Code align with LSP conduct under Digital Lending Guidelines in the following manner: As specified in the NBFC-MFIs (Reserve Bank) Directions, 2011, recovery should normally be made only at a central designated place [rbi_fair_practices_code_lenders.pdf, Page 10, Regulatory Framework / Clause]. Similarly, under the Digital Lending Guidelines, REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and ensure that they comply with the extant instructions in this regard [rbi_digital_lending_guidelines_2022.pdf, Page 10, 3. REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and]. This alignment ensures that both Fair Practices Code and Digital Lending Guidelines emphasize the importance of non-coercive recovery practices.\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "raw_model_answer": "The requirements on non-coercive recovery practices in Fair Practices Code align with LSP conduct under Digital Lending Guidelines in the following manner: As specified in the NBFC-MFIs (Reserve Bank) Directions, 2011, recovery should normally be made only at a central designated place [rbi_fair_practices_code_lenders.pdf, Page 10, Regulatory Framework / Clause]. Similarly, under the Digital Lending Guidelines, REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and ensure that they comply with the extant instructions in this regard [rbi_digital_lending_guidelines_2022.pdf, Page 10, 3. REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and]. This alignment ensures that both Fair Practices Code and Digital Lending Guidelines emphasize the importance of non-coercive recovery practices.",
+    "english_answer": "The requirements on non-coercive recovery practices in Fair Practices Code align with LSP conduct under Digital Lending Guidelines in the following manner: As specified in the NBFC-MFIs (Reserve Bank) Directions, 2011, recovery should normally be made only at a central designated place [rbi_fair_practices_code_lenders.pdf, Page 10, Regulatory Framework / Clause]. Similarly, under the Digital Lending Guidelines, REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and ensure that they comply with the extant instructions in this regard [rbi_digital_lending_guidelines_2022.pdf, Page 10, 3. REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and]. This alignment ensures that both Fair Practices Code and Digital Lending Guidelines emphasize the importance of non-coercive recovery practices.\n\n> ⚠️ **Regulatory Staleness Notice**: [Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]",
+    "is_fallback": false,
+    "citations": [
+      {
+        "doc_name": "rbi_fair_practices_code_lenders.pdf",
+        "page_number": 11,
+        "section": "Regulatory Framework / Clause",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_fair_practices_code_lenders.pdf, Page 11]"
+      },
+      {
+        "doc_name": "rbi_fair_practices_code_lenders.pdf",
+        "page_number": 10,
+        "section": "Regulatory Framework / Clause",
+        "status": "current",
+        "is_superseded": false,
+        "citation_label": "[rbi_fair_practices_code_lenders.pdf, Page 10]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 10,
+        "section": "3. REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 10]"
+      },
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "page_number": 2,
+        "section": "1. REs must conduct enhanced",
+        "status": "superseded",
+        "is_superseded": true,
+        "citation_label": "[rbi_digital_lending_guidelines_2022.pdf, Page 2]"
+      }
+    ],
+    "staleness_notices": [
+      {
+        "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+        "status": "superseded",
+        "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+        "note": "[Note: this circular was superseded by Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025) - verify current applicability]"
+      }
+    ],
+    "context_used": [
+      "[rbi_fair_practices_code_lenders.pdf | Page 11 | Regulatory Framework / Clause | Status: current]\non areas of service and borrower satisfaction than merely the number of loans \nmobilized and the rate of recovery. Penalties may also be imposed in cases of non-\ncompliance by field staff with the Code of conduct. Generally only employees and \nnot out sourced recovery agents be used for recovery in sensitive areas.",
+      "[rbi_fair_practices_code_lenders.pdf | Page 10 | Regulatory Framework / Clause | Status: current]\nfull consent of the borrowers and \nfee structure shall be communicated in the loan card itself, \nvi. All entries in the Loan Card should be in the vernacular language. (iii) Non-Coercive Methods of Recovery \nAs specified in the NBFC-MFIs (Reserve Bank) Directions, 2011, recovery should \nnormally be made only at a central designated place. Field staff shall be allowed to \nmake recovery at the place of residence or work of the borrower only if borrower fails \nto appear at central designated place on two or more successive occasions.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 10 | 3. REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and | Status: superseded]\nensure that they comply with the extant instructions 7 in this regard.",
+      "[rbi_digital_lending_guidelines_2022.pdf | Page 2 | 1. REs must conduct enhanced | Status: superseded]\ndue diligence before entering into a partnership with a LSP for digital lending, taking into account its technical abilities, data\nprivacy policies and storage systems, fairness in conduct with borrowers and ability to comply with regulations and statutes."
+    ]
+  },
+  "evidence": [
+    {
+      "doc_name": "rbi_fair_practices_code_lenders.pdf",
+      "page_number": 11,
+      "section": "Regulatory Framework / Clause",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2015-07-01",
+      "circular_no": "RBI/2015-16/16 DNBR (PD) CC.No.054/03.10.119/2015-16",
+      "text": "[rbi_fair_practices_code_lenders.pdf | Page 11 | Regulatory Framework / Clause | Status: current]\non areas of service and borrower satisfaction than merely the number of loans \nmobilized and the rate of recovery. Penalties may also be imposed in cases of non-\ncompliance by field staff with the Code of conduct. Generally only employees and \nnot out sourced recovery agents be used for recovery in sensitive areas.",
+      "char_length": 414,
+      "word_count": 65,
+      "chunk_id": 365,
+      "chunk_index": 45,
+      "similarity": 0.7292197942733765,
+      "score": 0.8375318765640258,
+      "dense_rank": 9,
+      "bm25_rank": 1,
+      "dense_similarity": 0.7292197942733765,
+      "bm25_score": 1.0,
+      "rrf_score": 0.030886196246139225,
+      "blended_score": 0.8375318765640258,
+      "reranker_score": 0.6113393398863698
+    },
+    {
+      "doc_name": "rbi_fair_practices_code_lenders.pdf",
+      "page_number": 10,
+      "section": "Regulatory Framework / Clause",
+      "status": "current",
+      "superseded_by": null,
+      "effective_date": "2015-07-01",
+      "circular_no": "RBI/2015-16/16 DNBR (PD) CC.No.054/03.10.119/2015-16",
+      "text": "[rbi_fair_practices_code_lenders.pdf | Page 10 | Regulatory Framework / Clause | Status: current]\nfull consent of the borrowers and \nfee structure shall be communicated in the loan card itself, \nvi. All entries in the Loan Card should be in the vernacular language. (iii) Non-Coercive Methods of Recovery \nAs specified in the NBFC-MFIs (Reserve Bank) Directions, 2011, recovery should \nnormally be made only at a central designated place. Field staff shall be allowed to \nmake recovery at the place of residence or work of the borrower only if borrower fails \nto appear at central designated place on two or more successive occasions.",
+      "char_length": 634,
+      "word_count": 100,
+      "chunk_id": 362,
+      "chunk_index": 42,
+      "similarity": 0.7494785785675049,
+      "score": 0.7874762466868188,
+      "dense_rank": 3,
+      "bm25_rank": 4,
+      "dense_similarity": 0.7494785785675049,
+      "bm25_score": 0.8444727488657899,
+      "rrf_score": 0.03149801587301587,
+      "blended_score": 0.7874762466868188,
+      "reranker_score": 0.5967781613283081
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 10,
+      "section": "3. REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 10 | 3. REs shall impart necessary guidance to LSPs acting as recovery agents to discharge their duties responsibly and | Status: superseded]\nensure that they comply with the extant instructions 7 in this regard.",
+      "char_length": 260,
+      "word_count": 38,
+      "chunk_id": 294,
+      "chunk_index": 166,
+      "similarity": 0.7508708238601685,
+      "score": 0.45052249431610103,
+      "dense_rank": 2,
+      "bm25_rank": 999,
+      "dense_similarity": 0.7508708238601685,
+      "bm25_score": 0.0,
+      "rrf_score": 0.01707331932133175,
+      "blended_score": 0.45052249431610103,
+      "reranker_score": 0.5535984169705317
+    },
+    {
+      "doc_name": "rbi_digital_lending_guidelines_2022.pdf",
+      "page_number": 2,
+      "section": "1. REs must conduct enhanced",
+      "status": "superseded",
+      "superseded_by": "Reserve Bank of India (Digital Lending) Directions, 2025 (May 8, 2025)",
+      "effective_date": "2022-09-02",
+      "circular_no": "RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23",
+      "text": "[rbi_digital_lending_guidelines_2022.pdf | Page 2 | 1. REs must conduct enhanced | Status: superseded]\ndue diligence before entering into a partnership with a LSP for digital lending, taking into account its technical abilities, data\nprivacy policies and storage systems, fairness in conduct with borrowers and ability to comply with regulations and statutes.",
+      "char_length": 359,
+      "word_count": 51,
+      "chunk_id": 164,
+      "chunk_index": 36,
+      "similarity": 0.7700204849243164,
+      "score": 0.46201229095458984,
+      "dense_rank": 1,
+      "bm25_rank": 999,
+      "dense_similarity": 0.7700204849243164,
+      "bm25_score": 0.0,
+      "rrf_score": 0.017337729686218054,
+      "blended_score": 0.46201229095458984,
+      "reranker_score": 0.5351143177244925
+    }
+  ],
+  "status": "completed",
+  "retrieval_attempts": 1,
+  "latency_seconds": 48.66071079997346,
+  "answer_correctness": null,
+  "citation_accuracy": null
+}
